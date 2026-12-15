@@ -1,0 +1,842 @@
+[
+  {
+    "id": "esportes-fera-003",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No atletismo de 2024, qual a extensão da área de troca do bastão no revezamento de 4 × 100 m?",
+    "resposta": "30 metros"
+  },
+  {
+    "id": "esportes-fera-004",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No atletismo de 2024, qual parte do corpo conta para determinar a ordem na linha de chegada?",
+    "resposta": "Torso"
+  },
+  {
+    "id": "esportes-fera-005",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era o limite de vento favorável para homologar um recorde na prova dos cem rasos em 2024?",
+    "resposta": "2 m/s"
+  },
+  {
+    "id": "esportes-fera-006",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Nos 3.000 m com obstáculos de 2024, quantas vezes o corredor passa pelo fosso de água?",
+    "resposta": "7"
+  },
+  {
+    "id": "esportes-fera-007",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era a massa do implemento no arremesso de peso masculino adulto pelas regras de 2024?",
+    "resposta": "7,26 kg"
+  },
+  {
+    "id": "esportes-fera-008",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual diâmetro interno o círculo de lançamento de disco deveria ter em 2024?",
+    "resposta": "2,50 m"
+  },
+  {
+    "id": "esportes-fera-009",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era a largura nominal de uma raia nas provas rasas de até quatrocentos metros em 2024?",
+    "resposta": "1,22 m"
+  },
+  {
+    "id": "esportes-fera-010",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual atleta marcou 8,90 m no salto em distância masculino nos Jogos de 1968?",
+    "resposta": "Bob Beamon"
+  },
+  {
+    "id": "esportes-fera-011",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual campeão de 1968 popularizou a técnica de cruzar o sarrafo de costas?",
+    "resposta": "Dick Fosbury"
+  },
+  {
+    "id": "esportes-fera-012",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual brasileira venceu o salto em distância feminino nos Jogos de Pequim em 2008?",
+    "resposta": "Maurren Maggi"
+  },
+  {
+    "id": "esportes-fera-013",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual estilo abre o medley individual segundo as regras da World Aquatics de 2024?",
+    "resposta": "Borboleta"
+  },
+  {
+    "id": "esportes-fera-014",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No regulamento aquático de 2024, qual estilo de nado fecha o revezamento medley?",
+    "resposta": "Livre"
+  },
+  {
+    "id": "esportes-fera-015",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na World Aquatics de 2024, até que distância da parede o nadador de costas podia ficar totalmente submerso?",
+    "resposta": "15 metros"
+  },
+  {
+    "id": "esportes-fera-016",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No nado peito de 2024, o toque da chegada precisa ser feito simultaneamente com o quê?",
+    "resposta": "As duas mãos"
+  },
+  {
+    "id": "esportes-fera-017",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era o comprimento da piscina do Mundial de pista curta de 2024?",
+    "resposta": "25 metros"
+  },
+  {
+    "id": "esportes-fera-018",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Nos saltos ornamentais, como se chama a posição com quadris dobrados e joelhos estendidos?",
+    "resposta": "Carpada"
+  },
+  {
+    "id": "esportes-fera-019",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Nos saltos ornamentais, como se chama a posição com joelhos e quadris dobrados junto ao corpo?",
+    "resposta": "Grupada"
+  },
+  {
+    "id": "esportes-fera-020",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em Paris 2024, a partir de que altura eram feitos os saltos sincronizados na plataforma?",
+    "resposta": "10 metros"
+  },
+  {
+    "id": "esportes-fera-021",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era o limite de posse em um ataque de polo aquático pelas regras vigentes em julho de 2024?",
+    "resposta": "30 segundos"
+  },
+  {
+    "id": "esportes-fera-022",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual nome recebe a infração de sair do bloco antes do sinal na natação competitiva?",
+    "resposta": "Saída falsa"
+  },
+  {
+    "id": "esportes-fera-023",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No ciclismo de pista, como se chama a prova em que uma moto marca o ritmo inicial?",
+    "resposta": "Keirin"
+  },
+  {
+    "id": "esportes-fera-024",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual prova de pista é disputada em duplas que se alternam e passam o impulso de mão em mão?",
+    "resposta": "Madison"
+  },
+  {
+    "id": "esportes-fera-025",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual prova múltipla de pista reúne scratch, tempo, eliminação e corrida por pontos?",
+    "resposta": "Omnium"
+  },
+  {
+    "id": "esportes-fera-026",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No BMX de Paris 2024, quantos atletas disputavam a bateria de última chance após as quartas?",
+    "resposta": "8"
+  },
+  {
+    "id": "esportes-fera-027",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em qual prova de pista o último a cruzar a linha em sprints intermediários deixa a corrida?",
+    "resposta": "Eliminação"
+  },
+  {
+    "id": "esportes-fera-028",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na corrida por pontos da UCI, quantos pontos rende ganhar uma volta sobre o pelotão principal?",
+    "resposta": "20"
+  },
+  {
+    "id": "esportes-fera-029",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em qual prova da UCI dois ciclistas largam de lados opostos do velódromo e tentam alcançar um ao outro?",
+    "resposta": "Perseguição individual"
+  },
+  {
+    "id": "esportes-fera-030",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No ciclismo de estrada, como se chama a prova em que cada atleta larga separado e compete contra o relógio?",
+    "resposta": "Contrarrelógio individual"
+  },
+  {
+    "id": "esportes-fera-031",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Que uniforme listrado identifica o campeão mundial da UCI nas provas da disciplina do título?",
+    "resposta": "Camisa arco-íris"
+  },
+  {
+    "id": "esportes-fera-032",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual é o desafio de pista em que se mede a maior distância pedalada em 60 minutos?",
+    "resposta": "Recorde da hora"
+  },
+  {
+    "id": "esportes-fera-033",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No curling, qual nome em inglês indica a vantagem de lançar a última pedra de uma rodada?",
+    "resposta": "Hammer"
+  },
+  {
+    "id": "esportes-fera-034",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No curling, como se chama em inglês o apoio do pé usado no início de um lançamento?",
+    "resposta": "Hack"
+  },
+  {
+    "id": "esportes-fera-035",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em inglês, como se chama a jogada de curling em que a pedra para encostada em outra sem removê-la?",
+    "resposta": "Freeze"
+  },
+  {
+    "id": "esportes-fera-036",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No curling, qual nome em inglês recebe uma rodada em que ninguém consegue pontuar?",
+    "resposta": "Blank end"
+  },
+  {
+    "id": "esportes-fera-037",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Segundo a IBU, quanto tempo é acrescentado por alvo não acertado na prova individual clássica de biatlo?",
+    "resposta": "1 minuto"
+  },
+  {
+    "id": "esportes-fera-038",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Segundo a IBU, quantos metros tem a volta de punição do biatlo sprint por alvo não acertado?",
+    "resposta": "150"
+  },
+  {
+    "id": "esportes-fera-039",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No biatlo, quantos disparos extras cada atleta de um revezamento da IBU pode usar por série?",
+    "resposta": "3"
+  },
+  {
+    "id": "esportes-fera-040",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na patinação artística, qual salto começa de frente em vez de costas?",
+    "resposta": "Axel"
+  },
+  {
+    "id": "esportes-fera-041",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual salto da patinação artística leva o sobrenome do campeão mundial sueco Ulrich?",
+    "resposta": "Salchow"
+  },
+  {
+    "id": "esportes-fera-042",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No hóquei de gelo da IIHF, como se chama o reinício em que o árbitro solta o disco entre dois atletas?",
+    "resposta": "Face-off"
+  },
+  {
+    "id": "esportes-fera-043",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na bocha paralímpica, que classe usa rampa e pode contar com um operador para lançar as bolas?",
+    "resposta": "BC3"
+  },
+  {
+    "id": "esportes-fera-044",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome inglês da bola-alvo branca na bocha paralímpica?",
+    "resposta": "Jack"
+  },
+  {
+    "id": "esportes-fera-045",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Nas provas paralímpicas da classe B do ciclismo, qual tipo de bicicleta é usado por atleta e piloto?",
+    "resposta": "Tandem"
+  },
+  {
+    "id": "esportes-fera-046",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na natação paralímpica, como se chama em inglês quem dá o aviso tátil de aproximação da parede?",
+    "resposta": "Tapper"
+  },
+  {
+    "id": "esportes-fera-047",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Pelas regras de 2026 da natação paralímpica, em qual classe do nado livre o aviso tátil era obrigatório?",
+    "resposta": "S11"
+  },
+  {
+    "id": "esportes-fera-048",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome inglês do elo que une o atleta da classe T11 ao guia em uma prova de pista?",
+    "resposta": "Tether"
+  },
+  {
+    "id": "esportes-fera-049",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Pelas regras de 2025 do rúgbi em cadeira de rodas, qual é o limite inicial de posse para marcar um try?",
+    "resposta": "40 segundos"
+  },
+  {
+    "id": "esportes-fera-050",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No rúgbi em cadeira de rodas, qual a pontuação individual máxima de classificação funcional?",
+    "resposta": "3,5"
+  },
+  {
+    "id": "esportes-fera-051",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No rúgbi de 15, qual jogada vale pontos quando a bola quica antes do chute que passa pelas traves?",
+    "resposta": "Drop goal"
+  },
+  {
+    "id": "esportes-fera-052",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Pelas leis de rúgbi de 15 de 2024, quanto vale o chute de bônus bem-sucedido depois de um try?",
+    "resposta": "2 pontos"
+  },
+  {
+    "id": "esportes-fera-053",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), quais posições numeradas formam a linha de trás?",
+    "resposta": "1, 5 e 6"
+  },
+  {
+    "id": "esportes-fera-054",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No quinto set do vôlei da FIVB (2025–2028), com quantos pontos do líder os times trocam de lado?",
+    "resposta": "8"
+  },
+  {
+    "id": "esportes-fera-055",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei, que haste delimita lateralmente a passagem da bola por cima da rede?",
+    "resposta": "Antena"
+  },
+  {
+    "id": "esportes-fera-056",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), quem da equipe pode jogar a bola primeiro após ela voltar do bloqueio?",
+    "resposta": "Qualquer jogador"
+  },
+  {
+    "id": "esportes-fera-057",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), em que sentido a equipe gira ao recuperar o direito de sacar?",
+    "resposta": "Horário"
+  },
+  {
+    "id": "esportes-fera-058",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), que parte do corpo determina a posição do jogador no chão na recepção?",
+    "resposta": "Pés"
+  },
+  {
+    "id": "esportes-fera-059",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), a que distância do eixo central fica a borda mais distante da linha de ataque?",
+    "resposta": "3 metros"
+  },
+  {
+    "id": "esportes-fera-060",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, quantos segundos o time tem para levar a bola da defesa ao ataque?",
+    "resposta": "8"
+  },
+  {
+    "id": "esportes-fera-061",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, para quanto volta o relógio de arremesso no rebote ofensivo após a bola tocar o aro?",
+    "resposta": "14 segundos"
+  },
+  {
+    "id": "esportes-fera-062",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, que mecanismo decide quem repõe a bola após o árbitro marcar bola presa?",
+    "resposta": "Seta de posse alternada"
+  },
+  {
+    "id": "esportes-fera-063",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, que violação é tocar o arremesso em descida, acima do nível do aro, antes de tocá-lo?",
+    "resposta": "Goaltending"
+  },
+  {
+    "id": "esportes-fera-064",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, após cometer quantas faltas no jogo um jogador deve ser substituído?",
+    "resposta": "5"
+  },
+  {
+    "id": "esportes-fera-065",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, quanto dura cada período extra para desempatar a partida?",
+    "resposta": "5 minutos"
+  },
+  {
+    "id": "esportes-fera-066",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, qual é o raio do arco de arremessos de três pontos, medido do centro da cesta no piso?",
+    "resposta": "6,75 metros"
+  },
+  {
+    "id": "esportes-fera-067",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No judô, que comando interrompe a contagem quando o atleta escapa da imobilização?",
+    "resposta": "Toketa"
+  },
+  {
+    "id": "esportes-fera-068",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Como se chama no judô o conjunto de técnicas para cair sem se machucar?",
+    "resposta": "Ukemi"
+  },
+  {
+    "id": "esportes-fera-069",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No judô, como se chama a família de técnicas de projeção do adversário?",
+    "resposta": "Nage-waza"
+  },
+  {
+    "id": "esportes-fera-070",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No judô, que comando o árbitro usa para interromper temporariamente o combate?",
+    "resposta": "Mate"
+  },
+  {
+    "id": "esportes-fera-071",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na esgrima, em qual arma um toque duplo pode dar um ponto a cada atleta?",
+    "resposta": "Espada"
+  },
+  {
+    "id": "esportes-fera-072",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No florete elétrico, de que cor é a luz que indica um toque fora da área válida?",
+    "resposta": "Branca"
+  },
+  {
+    "id": "esportes-fera-073",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na esgrima, qual arma permite marcar com a lateral da lâmina, e não apenas com a ponta?",
+    "resposta": "Sabre"
+  },
+  {
+    "id": "esportes-fera-074",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na luta olímpica, que termo francês designa a posição em que o combate prossegue no chão?",
+    "resposta": "Par terre"
+  },
+  {
+    "id": "esportes-fera-075",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na luta olímpica, qual vitória ocorre quando o atleta fixa os dois ombros do rival no tapete?",
+    "resposta": "Encostamento (touché)"
+  },
+  {
+    "id": "esportes-fera-076",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No taekwondo da WT de 2023, qual penalidade valia um ponto para o adversário?",
+    "resposta": "Gam-jeom"
+  },
+  {
+    "id": "esportes-fera-077",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No taekwondo da WT de 2023, quantos pontos valia um chute giratório válido na cabeça?",
+    "resposta": "5"
+  },
+  {
+    "id": "esportes-fera-078",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No caratê esportivo da WKF de 2024, como se chama a pontuação de um chute válido na altura da cabeça?",
+    "resposta": "Ippon"
+  },
+  {
+    "id": "esportes-fera-079",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No kumite da WKF de 2024, qual é o nome da pontuação básica de um soco válido contra um rival em pé?",
+    "resposta": "Yuko"
+  },
+  {
+    "id": "esportes-fera-080",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No handebol da IHF de 2025, qual linha limita o avanço do goleiro na cobrança de sete metros?",
+    "resposta": "Marca dos 4 m"
+  },
+  {
+    "id": "esportes-fera-081",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No handebol da IHF de 2025, quantos passes se permitem após o aviso de jogo passivo, em regra?",
+    "resposta": "4"
+  },
+  {
+    "id": "esportes-fera-082",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No handebol da IHF de 2025, qual é o raio do círculo usado para a saída de centro?",
+    "resposta": "2 metros"
+  },
+  {
+    "id": "esportes-fera-083",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No handebol da IHF de 2025, a que distância do gol fica a linha tracejada de tiro livre?",
+    "resposta": "9 metros"
+  },
+  {
+    "id": "esportes-fera-084",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No badminton da BWF de 2024, qual a altura máxima da peteca inteira no momento do saque?",
+    "resposta": "1,15 metro"
+  },
+  {
+    "id": "esportes-fera-085",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No badminton, quantas penas compõem a peteca oficial do tipo natural?",
+    "resposta": "16"
+  },
+  {
+    "id": "esportes-fera-086",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No squash da WSF de 2025, que anteparo baixo da parede frontal a bola não pode tocar?",
+    "resposta": "Tin"
+  },
+  {
+    "id": "esportes-fera-087",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No squash da WSF de 2025, em que parte do piso ao menos um pé deve estar ao bater o saque?",
+    "resposta": "Quadrado de serviço"
+  },
+  {
+    "id": "esportes-fera-088",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tênis da ITF de 2026, qual é a altura da rede no centro da quadra?",
+    "resposta": "0,914 metro"
+  },
+  {
+    "id": "esportes-fera-089",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tênis da ITF de 2026, quem pode receber o primeiro saque de um set para a dupla que começa recebendo?",
+    "resposta": "Qualquer um dos dois"
+  },
+  {
+    "id": "esportes-fera-090",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tênis da ITF de 2026, de qual lado da linha central se saca no primeiro ponto de um game?",
+    "resposta": "Direito"
+  },
+  {
+    "id": "esportes-fera-091",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No futsal das regras da Copa de 2021, a que distância do gol ficava a segunda marca penal?",
+    "resposta": "10 metros"
+  },
+  {
+    "id": "esportes-fera-092",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na Copa de Futsal de 2021, sem gol após expulsão, qual era a espera para repor o atleta?",
+    "resposta": "2 minutos"
+  },
+  {
+    "id": "esportes-fera-093",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual é o termo em inglês para a reposição lateral do rúgbi disputada entre duas filas de atletas?",
+    "resposta": "Lineout"
+  },
+  {
+    "id": "esportes-fera-094",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No rúgbi de 15, qual o nome em inglês do reinício em que os times se encaixam para disputar a bola?",
+    "resposta": "Scrum"
+  },
+  {
+    "id": "esportes-fera-095",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Pelas regras de golfe de 2023, quantos tacos no máximo um jogador pode levar para começar uma rodada?",
+    "resposta": "14"
+  },
+  {
+    "id": "esportes-fera-096",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No golfe, como se chama o resultado de fechar um buraco duas tacadas abaixo do par?",
+    "resposta": "Eagle"
+  },
+  {
+    "id": "esportes-fera-097",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No golfe de 2023, que recurso pode ser jogado quando há suspeita de que a tacada saiu dos limites?",
+    "resposta": "Bola provisória"
+  },
+  {
+    "id": "esportes-fera-098",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No golfe, que formato de disputa decide o vencedor pela diferença de buracos ganhos em vez de tacadas?",
+    "resposta": "Match play"
+  },
+  {
+    "id": "esportes-fera-099",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No beisebol, como se chama obter rebatidas simples, dupla, tripla e home run no mesmo jogo?",
+    "resposta": "Ciclo"
+  },
+  {
+    "id": "esportes-fera-100",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual feito no beisebol é terminar uma partida sem permitir que nenhum adversário chegue a uma base?",
+    "resposta": "Jogo perfeito"
+  },
+  {
+    "id": "esportes-fera-101",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual termo do beisebol indica o movimento ilegal do arremessador capaz de avançar corredores?",
+    "resposta": "Balk"
+  },
+  {
+    "id": "esportes-fera-102",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Como é chamada em inglês a rebatida aérea eliminada que permite a um corredor marcar?",
+    "resposta": "Sacrifice fly"
+  },
+  {
+    "id": "esportes-fera-103",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No código de críquete de 2017, quantos arremessos válidos completam um over?",
+    "resposta": "6"
+  },
+  {
+    "id": "esportes-fera-104",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No críquete, qual eliminação pode ocorrer quando a perna bloqueia a bola que atingiria os tocos?",
+    "resposta": "Leg before wicket"
+  },
+  {
+    "id": "esportes-fera-105",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No críquete, o que se marca se todo o pé dianteiro aterrissa mais perto do rebatedor que a linha de entrega?",
+    "resposta": "No ball"
+  },
+  {
+    "id": "esportes-fera-106",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Segundo o MCC, como se chama a entrega tão fora do alcance do rebatedor que rende uma corrida extra?",
+    "resposta": "Wide"
+  },
+  {
+    "id": "esportes-fera-107",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No remo, como se chama a técnica em que cada atleta usa um par de pás, uma em cada mão?",
+    "resposta": "Sculling"
+  },
+  {
+    "id": "esportes-fera-108",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No remo, qual nome em inglês indica a técnica em que cada atleta usa apenas uma pá?",
+    "resposta": "Sweep"
+  },
+  {
+    "id": "esportes-fera-109",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual integrante de uma tripulação de remo dirige o barco sem usar remos?",
+    "resposta": "Timoneiro"
+  },
+  {
+    "id": "esportes-fera-110",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual distância as regatas olímpicas tradicionais de remo em raia reta percorrem?",
+    "resposta": "2.000 metros"
+  },
+  {
+    "id": "esportes-fera-111",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na vela, como se chama em inglês a manobra em que a proa cruza a direção do vento?",
+    "resposta": "Tacking (tack)"
+  },
+  {
+    "id": "esportes-fera-112",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na vela, em que lado do barco o vento chega quando a embarcação navega com amuras a bombordo?",
+    "resposta": "Esquerdo"
+  },
+  {
+    "id": "esportes-fera-113",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na vela, qual lado da embarcação está protegido do vento que incide sobre o lado oposto?",
+    "resposta": "Sotavento"
+  },
+  {
+    "id": "esportes-fera-114",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na vela, como se chama o giro em que a popa, e não a proa, cruza a direção do vento?",
+    "resposta": "Jibe"
+  },
+  {
+    "id": "esportes-fera-115",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual distância de corrida fecha o triatlo de distância padrão da World Triathlon?",
+    "resposta": "10 km"
+  },
+  {
+    "id": "esportes-fera-116",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No triatlo, que área demarcada permite a troca de equipamento entre as três modalidades?",
+    "resposta": "Zona de transição"
+  },
+  {
+    "id": "esportes-fera-117",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tiro com arco recurvo adulto, a que distância fica o alvo da prova de qualificação individual?",
+    "resposta": "70 metros"
+  },
+  {
+    "id": "esportes-fera-118",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tiro com arco, qual é o nome do tipo que usa roldanas nas extremidades dos braços?",
+    "resposta": "Composto"
+  },
+  {
+    "id": "esportes-fera-119",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em escalada esportiva, que disciplina na parede de 15 m compara apenas o tempo até o topo?",
+    "resposta": "Velocidade"
+  },
+  {
+    "id": "esportes-fera-120",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na escalada esportiva, qual disciplina usa percursos curtos e colchões, sem corda de segurança?",
+    "resposta": "Boulder"
+  },
+  {
+    "id": "esportes-fera-121",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Que aparelho masculino da ginástica artística parece um banco cujos dois apoios semicirculares ficam no topo?",
+    "resposta": "Cavalo com alças"
+  },
+  {
+    "id": "esportes-fera-122",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na ginástica artística, que letra distingue a nota de dificuldade da nota de execução?",
+    "resposta": "D"
+  }
+]

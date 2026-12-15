@@ -1,0 +1,842 @@
+[
+  {
+    "id": "historia-fera-003",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da civilização hitita ficava perto da atual Boğazköy?",
+    "resposta": "Hatusa (Hattusa)"
+  },
+  {
+    "id": "historia-fera-004",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que acordo entre Ramsés II e Hatusil III tem versões em hieróglifos e em escrita cuneiforme?",
+    "resposta": "Tratado de Cades"
+  },
+  {
+    "id": "historia-fera-005",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "A que dinastia pertencia Dario I, que iniciou a construção de Persépolis?",
+    "resposta": "Aquemênida"
+  },
+  {
+    "id": "historia-fera-006",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Além do elamita e do persa antigo, qual língua aparece na inscrição trilíngue de Behistun?",
+    "resposta": "Babilônio"
+  },
+  {
+    "id": "historia-fera-007",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual soberano persa mandou registrar em um cilindro de argila sua entrada na Babilônia em 539 a.C.?",
+    "resposta": "Ciro II"
+  },
+  {
+    "id": "historia-fera-008",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em que língua foi escrita a maior parte da correspondência diplomática encontrada em Tell el-Amarna?",
+    "resposta": "Acádio"
+  },
+  {
+    "id": "historia-fera-009",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual faraó transferiu a corte egípcia para o local hoje conhecido como Tell el-Amarna?",
+    "resposta": "Akhenaton"
+  },
+  {
+    "id": "historia-fera-010",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual artefato retirado de um naufrágio perto de uma ilha grega usava engrenagens para prever eclipses?",
+    "resposta": "Mecanismo de Anticítera"
+  },
+  {
+    "id": "historia-fera-011",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual arquiteto britânico participou da decifração da escrita Linear B em 1952?",
+    "resposta": "Michael Ventris"
+  },
+  {
+    "id": "historia-fera-012",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que nome recebe a entrada monumental da cidadela de Micenas, com dois felinos sobre o lintel?",
+    "resposta": "Porta dos Leões"
+  },
+  {
+    "id": "historia-fera-013",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que cacos de cerâmica serviam de cédula no procedimento ateniense de banimento?",
+    "resposta": "Óstracos"
+  },
+  {
+    "id": "historia-fera-014",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade-estado liderou a Liga de Delos e recebeu seu tesouro em 454 a.C.?",
+    "resposta": "Atenas"
+  },
+  {
+    "id": "historia-fera-015",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual compilação tradicionalmente datada do século V a.C. marcou a publicação das primeiras leis de Roma?",
+    "resposta": "Doze Tábuas"
+  },
+  {
+    "id": "historia-fera-016",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual estrada romana foi aberta em 312 a.C. para ligar Roma a Cápua?",
+    "resposta": "Via Ápia"
+  },
+  {
+    "id": "historia-fera-017",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Quem enviou a Sulpícia Lepidina o convite de aniversário preservado numa tabuinha de Vindolanda?",
+    "resposta": "Cláudia Severa"
+  },
+  {
+    "id": "historia-fera-018",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que altar romano foi consagrado em 9 a.C. para celebrar a paz do principado?",
+    "resposta": "Ara Pacis"
+  },
+  {
+    "id": "historia-fera-019",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o conjunto de compilações jurídicas encomendadas por Justiniano no século VI?",
+    "resposta": "Corpus Juris Civilis"
+  },
+  {
+    "id": "historia-fera-020",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual imperatriz aparece em um mosaico de São Vital de Ravena diante do painel de Justiniano?",
+    "resposta": "Teodora"
+  },
+  {
+    "id": "historia-fera-021",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade pré-cerâmica do vale do Supe deixou plataformas monumentais na costa andina?",
+    "resposta": "Caral"
+  },
+  {
+    "id": "historia-fera-022",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade foi a capital de barro do reino chimú, perto da atual Trujillo?",
+    "resposta": "Chan Chan"
+  },
+  {
+    "id": "historia-fera-023",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual centro cerimonial pré-incaico abriga a Porta do Sol, perto do lago Titicaca?",
+    "resposta": "Tiwanaku"
+  },
+  {
+    "id": "historia-fera-024",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante maia foi sepultado no Templo das Inscrições, em Palenque?",
+    "resposta": "K'inich Janaab' Pakal"
+  },
+  {
+    "id": "historia-fera-025",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que civilização mesoamericana produziu as cabeças colossais de basalto de San Lorenzo?",
+    "resposta": "Olmeca"
+  },
+  {
+    "id": "historia-fera-026",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual povo fundou Monte Albán, centro político dos Vales Centrais de Oaxaca?",
+    "resposta": "Zapotecas"
+  },
+  {
+    "id": "historia-fera-027",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cultura norte-americana ergueu os grandes montes de terra de Cahokia?",
+    "resposta": "Mississipiana"
+  },
+  {
+    "id": "historia-fera-028",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade pré-colonial africana, célebre pelas muralhas sem argamassa, deu nome a um país moderno?",
+    "resposta": "Grande Zimbábue"
+  },
+  {
+    "id": "historia-fera-029",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino africano teve Napata e Meroé como centros políticos?",
+    "resposta": "Cuxe (Kush)"
+  },
+  {
+    "id": "historia-fera-030",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino africano erguia estelas monumentais e emitiu moedas com o nome de Ezana?",
+    "resposta": "Axum (Aksum)"
+  },
+  {
+    "id": "historia-fera-031",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei da dinastia Zagwe dá nome ao conjunto de igrejas etíopes escavadas na rocha?",
+    "resposta": "Lalibela"
+  },
+  {
+    "id": "historia-fera-032",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sultanato suaíli tinha o complexo palaciano de Husuni Kubwa no século XIV?",
+    "resposta": "Quíloa (Kilwa)"
+  },
+  {
+    "id": "historia-fera-033",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino da região do Limpopo deixou um rinoceronte revestido de ouro como vestígio da sua elite?",
+    "resposta": "Mapungubwe"
+  },
+  {
+    "id": "historia-fera-034",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dinastia governou a partir do complexo de ilhotas artificiais de Nan Madol?",
+    "resposta": "Saudeleur"
+  },
+  {
+    "id": "historia-fera-035",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Como se chamam as plataformas cerimoniais sobre as quais eram instalados moais de Rapa Nui?",
+    "resposta": "Ahu"
+  },
+  {
+    "id": "historia-fera-036",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei subiu ao trono de Bagan em 1044 e expandiu o primeiro grande reino birmanês daquela cidade?",
+    "resposta": "Anawrahta"
+  },
+  {
+    "id": "historia-fera-037",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei do Império Khmer mandou erguer o templo Bayon no centro de Angkor Thom?",
+    "resposta": "Jayavarman VII"
+  },
+  {
+    "id": "historia-fera-038",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual capital do Sião caiu em 1767 e foi sucedida pela sede do governo em Thonburi?",
+    "resposta": "Ayutthaya"
+  },
+  {
+    "id": "historia-fera-039",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dinastia javanesa patrocinou a construção do monumento budista de Borobudur?",
+    "resposta": "Sailendra"
+  },
+  {
+    "id": "historia-fera-040",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "A que reino pertencia o conjunto de santuários de Mỹ Sơn, construído no atual Vietnã?",
+    "resposta": "Champa"
+  },
+  {
+    "id": "historia-fera-041",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade harapiana na ilha de Khadir possuía um sistema elaborado de reservatórios?",
+    "resposta": "Dholavira"
+  },
+  {
+    "id": "historia-fera-042",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em qual universidade monástica na atual Índia o peregrino Xuanzang estudou no século VII?",
+    "resposta": "Nalanda"
+  },
+  {
+    "id": "historia-fera-043",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino coreano se aliou à dinastia Tang e unificou grande parte da península no século VII?",
+    "resposta": "Silla"
+  },
+  {
+    "id": "historia-fera-044",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que castelo japonês ficou conhecido como Garça Branca pelo aspecto de suas fachadas?",
+    "resposta": "Himeji"
+  },
+  {
+    "id": "historia-fera-045",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino deixou os castelos fortificados chamados gusuku nas ilhas do atual arquipélago de Okinawa?",
+    "resposta": "Ryukyu"
+  },
+  {
+    "id": "historia-fera-046",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em que complexo budista foi encontrada a célebre biblioteca selada de Dunhuang?",
+    "resposta": "Cavernas de Mogao"
+  },
+  {
+    "id": "historia-fera-047",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual soberano foi sepultado no complexo funerário que reúne o Exército de Terracota?",
+    "resposta": "Qin Shi Huang"
+  },
+  {
+    "id": "historia-fera-048",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade inglesa abrigou o centro do reino nórdico chamado Jórvík?",
+    "resposta": "York"
+  },
+  {
+    "id": "historia-fera-049",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei ostrogodo mandou erguer o mausoléu de cúpula monolítica preservado em Ravena?",
+    "resposta": "Teodorico"
+  },
+  {
+    "id": "historia-fera-050",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual califa abássida fundou a Cidade Redonda de Bagdá em 762?",
+    "resposta": "Almançor (Al-Mansur)"
+  },
+  {
+    "id": "historia-fera-051",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual califa omíada mandou construir a Cúpula da Rocha em Jerusalém no fim do século VII?",
+    "resposta": "Abd al-Malik"
+  },
+  {
+    "id": "historia-fera-052",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante do Império do Mali realizou a célebre peregrinação ao Cairo e a Meca em 1324?",
+    "resposta": "Mansa Musa"
+  },
+  {
+    "id": "historia-fera-053",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante assumiu o Império Songai em 1493 e estabeleceu uma nova dinastia?",
+    "resposta": "Ásquia Maomé I"
+  },
+  {
+    "id": "historia-fera-054",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual irmandade de cidades mercantes do norte europeu tinha Lübeck como seu principal centro?",
+    "resposta": "Liga Hanseática"
+  },
+  {
+    "id": "historia-fera-055",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual ordem religiosa adotou a Carta de Caridade para organizar seus mosteiros a partir de Cîteaux?",
+    "resposta": "Cisterciense"
+  },
+  {
+    "id": "historia-fera-056",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual mulher foi rainha consorte dos franceses com Luís VII e dos ingleses com Henrique II?",
+    "resposta": "Leonor da Aquitânia"
+  },
+  {
+    "id": "historia-fera-057",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dirigente veneziano chegou a Constantinopla com a Quarta Cruzada?",
+    "resposta": "Enrico Dandolo"
+  },
+  {
+    "id": "historia-fera-058",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual monarca escocês venceu em Bannockburn em 1314 e consolidou seu reinado?",
+    "resposta": "Roberto Bruce"
+  },
+  {
+    "id": "historia-fera-059",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual aliança dinástica de 1397 reuniu as coroas da Dinamarca, da Noruega e da Suécia?",
+    "resposta": "União de Kalmar"
+  },
+  {
+    "id": "historia-fera-060",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei húngaro do século XV reuniu em Buda uma célebre biblioteca de manuscritos renascentistas?",
+    "resposta": "Matias Corvino"
+  },
+  {
+    "id": "historia-fera-061",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual soberana polonesa se casou em 1386 com o grão-duque lituano Jogaila?",
+    "resposta": "Jadwiga"
+  },
+  {
+    "id": "historia-fera-062",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dinastia assumiu o trono inglês depois da vitória de Henrique VII em Bosworth?",
+    "resposta": "Tudor"
+  },
+  {
+    "id": "historia-fera-063",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reformador religioso de Zurique participou do Colóquio de Marburgo em 1529?",
+    "resposta": "Ulrico Zuínglio"
+  },
+  {
+    "id": "historia-fera-064",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual acordo de 1555 permitiu aos príncipes do Sacro Império escolher entre luteranismo e catolicismo?",
+    "resposta": "Paz de Augsburgo"
+  },
+  {
+    "id": "historia-fera-065",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual acordo de janeiro de 1648 levou a Espanha a reconhecer a independência das Províncias Unidas?",
+    "resposta": "Tratado de Münster"
+  },
+  {
+    "id": "historia-fera-066",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual revolta dos Países Baixos teve Guilherme de Orange como um dos líderes mais conhecidos?",
+    "resposta": "Guerra dos Oitenta Anos"
+  },
+  {
+    "id": "historia-fera-067",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Quais soberanos se casaram em 1469, aproximando os tronos de Castela e Aragão?",
+    "resposta": "Isabel e Fernando"
+  },
+  {
+    "id": "historia-fera-068",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei da Suécia apoiou a fundação do Banco de Estocolmo por Johan Palmstruch em 1656?",
+    "resposta": "Carlos X Gustavo"
+  },
+  {
+    "id": "historia-fera-069",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual soberano russo fundou São Petersburgo em 1703?",
+    "resposta": "Pedro, o Grande"
+  },
+  {
+    "id": "historia-fera-070",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rebelião de 1825 na Rússia tomou o nome do mês em que ocorreu?",
+    "resposta": "Revolta Dezembrista"
+  },
+  {
+    "id": "historia-fera-071",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder da Prússia conduziu as negociações que culminaram na unificação alemã em 1871?",
+    "resposta": "Otto von Bismarck"
+  },
+  {
+    "id": "historia-fera-072",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual pacto aduaneiro iniciado em 1834 uniu a Prússia a vários outros Estados de língua alemã?",
+    "resposta": "Zollverein"
+  },
+  {
+    "id": "historia-fera-073",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual príncipe austríaco presidiu o encontro de 1814–1815 que redesenhou a Europa pós-napoleônica?",
+    "resposta": "Metternich"
+  },
+  {
+    "id": "historia-fera-074",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual documento de 1689 limitou a Coroa inglesa e fortaleceu as prerrogativas do Parlamento?",
+    "resposta": "Bill of Rights"
+  },
+  {
+    "id": "historia-fera-075",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual monarca português fundou a Casa de Bragança no trono após a Restauração de 1640?",
+    "resposta": "Dom João IV"
+  },
+  {
+    "id": "historia-fera-076",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual regime de cinco dirigentes sucedeu a Convenção Nacional em 1795 na França?",
+    "resposta": "Diretório"
+  },
+  {
+    "id": "historia-fera-077",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sucessor de Vítor Emanuel II reinava na Itália quando foi assinado o Tratado da Tríplice Aliança?",
+    "resposta": "Humberto I"
+  },
+  {
+    "id": "historia-fera-078",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual imperador decretou a emancipação dos servos russos em 1861?",
+    "resposta": "Alexandre II"
+  },
+  {
+    "id": "historia-fera-079",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual carta de 1839 inaugurou o período otomano de reformas conhecido como Tanzimat?",
+    "resposta": "Édito de Gülhane"
+  },
+  {
+    "id": "historia-fera-080",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sultão otomano inaugurou o período constitucional com a carta de 1876?",
+    "resposta": "Abdulamide II"
+  },
+  {
+    "id": "historia-fera-081",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual era japonesa começou com a restauração do poder imperial em 1868?",
+    "resposta": "Meiji"
+  },
+  {
+    "id": "historia-fera-082",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual acordo de 1854 negociado por Matthew Perry assegurou a abertura de dois portos japoneses?",
+    "resposta": "Convenção de Kanagawa"
+  },
+  {
+    "id": "historia-fera-083",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dirigente vietnamita leu em Hanói a declaração de independência de setembro de 1945?",
+    "resposta": "Ho Chi Minh"
+  },
+  {
+    "id": "historia-fera-084",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual diplomata apresentou em 1947 o plano americano de recuperação econômica europeia?",
+    "resposta": "George Marshall"
+  },
+  {
+    "id": "historia-fera-085",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em que cidade se realizou em 1955 a conferência afro-asiática associada ao não alinhamento?",
+    "resposta": "Bandung"
+  },
+  {
+    "id": "historia-fera-086",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade sediou, em 1961, a primeira cúpula formal dos não alinhados?",
+    "resposta": "Belgrado"
+  },
+  {
+    "id": "historia-fera-087",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual primeiro-ministro indiano assinou com Zhou Enlai o acordo que enunciou o Panchsheel em 1954?",
+    "resposta": "Jawaharlal Nehru"
+  },
+  {
+    "id": "historia-fera-088",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual presidente egípcio anunciou a nacionalização da Companhia do Canal de Suez em 1956?",
+    "resposta": "Gamal Abdel Nasser"
+  },
+  {
+    "id": "historia-fera-089",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual liderança guarani simbolizou a resistência à transferência dos Sete Povos das Missões?",
+    "resposta": "Sepé Tiaraju"
+  },
+  {
+    "id": "historia-fera-090",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual revolta do início do século XVIII opôs senhores de Olinda a comerciantes do Recife?",
+    "resposta": "Guerra dos Mascates"
+  },
+  {
+    "id": "historia-fera-091",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder da Confederação do Equador havia redigido o jornal Typhis Pernambucano?",
+    "resposta": "Frei Caneca"
+  },
+  {
+    "id": "historia-fera-092",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual revolta levou seus participantes ao governo da província do Grão-Pará em 1835?",
+    "resposta": "Cabanagem"
+  },
+  {
+    "id": "historia-fera-093",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual médico liderou a revolta que proclamou uma república provisória em Salvador em 1837?",
+    "resposta": "Francisco Sabino"
+  },
+  {
+    "id": "historia-fera-094",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder da Balaiada reuniu pessoas escravizadas e fugitivas em uma comunidade no Maranhão?",
+    "resposta": "Cosme Bento"
+  },
+  {
+    "id": "historia-fera-095",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual levante de 1835 em Salvador foi organizado principalmente por africanos muçulmanos?",
+    "resposta": "Revolta dos Malês"
+  },
+  {
+    "id": "historia-fera-096",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual norma imperial de 1850 proibiu, em regra, a aquisição gratuita de imóveis devolutos?",
+    "resposta": "Lei de Terras"
+  },
+  {
+    "id": "historia-fera-097",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual medida de 1844 elevou os impostos de importação e ficou conhecida pelo nome do ministro da Fazenda?",
+    "resposta": "Tarifa Alves Branco"
+  },
+  {
+    "id": "historia-fera-098",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual empresário obteve a concessão da ferrovia inaugurada em 1854 entre o litoral fluminense e Fragoso?",
+    "resposta": "Barão de Mauá"
+  },
+  {
+    "id": "historia-fera-099",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual acordo entre três estados, firmado em 1906, propôs comprar excedentes para sustentar o preço do café?",
+    "resposta": "Convênio de Taubaté"
+  },
+  {
+    "id": "historia-fera-100",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em qual movimento rural de 1912 a 1916 o monge José Maria foi uma liderança inicial?",
+    "resposta": "Contestado"
+  },
+  {
+    "id": "historia-fera-101",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual levante cearense de 1914 pôs fim ao governo estadual de Franco Rabelo?",
+    "resposta": "Sedição de Juazeiro"
+  },
+  {
+    "id": "historia-fera-102",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual presidente brasileiro criou a rede de Escolas de Aprendizes Artífices em 1909?",
+    "resposta": "Nilo Peçanha"
+  },
+  {
+    "id": "historia-fera-103",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual legislação imperial de 1885 ficou conhecida pelo critério etário que usava para conceder alforrias?",
+    "resposta": "Lei dos Sexagenários"
+  },
+  {
+    "id": "historia-fera-104",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual pintora entregou Abaporu como presente em 1928, inspirando o movimento antropofágico?",
+    "resposta": "Tarsila do Amaral"
+  },
+  {
+    "id": "historia-fera-105",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual povoado industrial criado às margens do Tapajós em 1928 tentou produzir látex para uma montadora?",
+    "resposta": "Fordlândia"
+  },
+  {
+    "id": "historia-fera-106",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sigla identificava o órgão que centralizou propaganda e censura no Estado Novo a partir de 1939?",
+    "resposta": "DIP"
+  },
+  {
+    "id": "historia-fera-107",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sigla identificava o serviço federal de patrimônio dirigido inicialmente por Rodrigo Melo Franco?",
+    "resposta": "SPHAN"
+  },
+  {
+    "id": "historia-fera-108",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Como eram chamadas as mobilizações em que seringueiros impediam pacificamente a derrubada da floresta?",
+    "resposta": "Empates"
+  },
+  {
+    "id": "historia-fera-109",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Quais painéis de Portinari, instalados na sede da ONU, representam dois temas opostos?",
+    "resposta": "Guerra e Paz"
+  },
+  {
+    "id": "historia-fera-110",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual documento assinado em 1777 redefiniu fronteiras coloniais após a ocupação espanhola de Santa Catarina?",
+    "resposta": "Tratado de Santo Ildefonso"
+  },
+  {
+    "id": "historia-fera-111",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que empresa pública criada em 1941 tornou Volta Redonda um centro da indústria de aço?",
+    "resposta": "Companhia Siderúrgica Nacional"
+  },
+  {
+    "id": "historia-fera-112",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder proclamou a independência do Haiti em 1804 e foi coroado imperador no mesmo ano?",
+    "resposta": "Jean-Jacques Dessalines"
+  },
+  {
+    "id": "historia-fera-113",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual liderança promulgou a Constituição de São Domingos em 1801, antes da independência haitiana?",
+    "resposta": "Toussaint Louverture"
+  },
+  {
+    "id": "historia-fera-114",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual documento de 1821 propôs independência, religião e união como garantias na emancipação mexicana?",
+    "resposta": "Plano de Iguala"
+  },
+  {
+    "id": "historia-fera-115",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual documento de 1910 convocou a insurreição de Francisco Madero contra Porfirio Díaz?",
+    "resposta": "Plano de San Luis"
+  },
+  {
+    "id": "historia-fera-116",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual escritor que viria a presidir a Argentina publicou Facundo em 1845?",
+    "resposta": "Domingo F. Sarmiento"
+  },
+  {
+    "id": "historia-fera-117",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual assembleia aprovou a constituição de 1821 que estruturou a Grã-Colômbia?",
+    "resposta": "Congresso de Cúcuta"
+  },
+  {
+    "id": "historia-fera-118",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que documento de 1813 defendia uma federação e orientava os delegados da Banda Oriental?",
+    "resposta": "Instruções do Ano XIII"
+  },
+  {
+    "id": "historia-fera-119",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante liderou a criação da Confederação Peru-Boliviana em 1836?",
+    "resposta": "Andrés de Santa Cruz"
+  },
+  {
+    "id": "historia-fera-120",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dirigente da Revolução Liberal de 1895 impulsionou a ferrovia entre Quito e Guayaquil?",
+    "resposta": "Eloy Alfaro"
+  },
+  {
+    "id": "historia-fera-121",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante paraguaio de 1814 a 1840 ficou conhecido como El Supremo?",
+    "resposta": "José Gaspar Francia"
+  },
+  {
+    "id": "historia-fera-122",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder da independência sul-americana organizou a travessia dos Andes em direção ao Chile em 1817?",
+    "resposta": "José de San Martín"
+  }
+]

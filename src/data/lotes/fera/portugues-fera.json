@@ -1,0 +1,842 @@
+[
+  {
+    "id": "portugues-fera-003",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que classificação recebe a construção impessoal 'Havia bilhetes na gaveta' na análise sintática?",
+    "resposta": "Oração sem sujeito"
+  },
+  {
+    "id": "portugues-fera-004",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Consertaram o portão', sem saber quem fez o serviço, como se classifica o sujeito?",
+    "resposta": "Indeterminado"
+  },
+  {
+    "id": "portugues-fera-005",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Fala-se de mudanças no bairro', que função o 'se' exerce?",
+    "resposta": "Índice de indeterminação"
+  },
+  {
+    "id": "portugues-fera-006",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'A novidade surpreendeu a todos', que tipo de complemento é 'a todos'?",
+    "resposta": "Objeto direto preposicionado"
+  },
+  {
+    "id": "portugues-fera-007",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função tem 'aos colegas' em 'Aos colegas, não lhes revelei o segredo', com o pronome de retomada?",
+    "resposta": "Objeto indireto pleonástico"
+  },
+  {
+    "id": "portugues-fera-008",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função exerce 'de descanso' em 'A necessidade de descanso era evidente'?",
+    "resposta": "Complemento nominal"
+  },
+  {
+    "id": "portugues-fera-009",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'A carta de Elisa sumiu', que função tem o termo que indica a autora?",
+    "resposta": "Adjunto adnominal"
+  },
+  {
+    "id": "portugues-fera-010",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Quebrou o lacre com uma moeda', qual é o valor semântico da locução final?",
+    "resposta": "Instrumento"
+  },
+  {
+    "id": "portugues-fera-011",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual termo sintático é 'aliviada' em 'Sofia voltou aliviada da consulta'?",
+    "resposta": "Predicativo do sujeito"
+  },
+  {
+    "id": "portugues-fera-012",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função tem 'útil' em 'O júri considerou útil a proposta'?",
+    "resposta": "Predicativo do objeto"
+  },
+  {
+    "id": "portugues-fera-013",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual função tem 'pela comissão' em 'O texto foi revisado pela comissão'?",
+    "resposta": "Agente da passiva"
+  },
+  {
+    "id": "portugues-fera-014",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é a função de 'a capital federal' em 'Brasília, a capital federal, fica no Planalto Central'?",
+    "resposta": "Aposto explicativo"
+  },
+  {
+    "id": "portugues-fera-015",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Este é o bairro em que cresci', que função tem o relativo junto da preposição?",
+    "resposta": "Adjunto adverbial de lugar"
+  },
+  {
+    "id": "portugues-fera-016",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função tem o 'que' em 'A chave que sumiu era nova'?",
+    "resposta": "Sujeito"
+  },
+  {
+    "id": "portugues-fera-017",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação semântica 'ainda que' estabelece em 'Irei, ainda que chova'?",
+    "resposta": "Concessão"
+  },
+  {
+    "id": "portugues-fera-018",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'à medida que' expressa em 'A fila crescia à medida que anoitecia'?",
+    "resposta": "Proporção"
+  },
+  {
+    "id": "portugues-fera-019",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'conforme' estabelece em 'Montei a estante conforme o manual orientava'?",
+    "resposta": "Conformidade"
+  },
+  {
+    "id": "portugues-fera-020",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'para que' expressa em 'Anotei o código para que você o guardasse'?",
+    "resposta": "Finalidade"
+  },
+  {
+    "id": "portugues-fera-021",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'tanto que' estabelece em 'Ventou tanto que o toldo caiu'?",
+    "resposta": "Consequência"
+  },
+  {
+    "id": "portugues-fera-022",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Já que o ônibus atrasou, iremos a pé', que relação liga as orações?",
+    "resposta": "Causa"
+  },
+  {
+    "id": "portugues-fera-023",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'contanto que' expressa em 'Empresto a bicicleta contanto que você a devolva'?",
+    "resposta": "Condição"
+  },
+  {
+    "id": "portugues-fera-024",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se classifica a oração iniciada por 'logo' em 'O prazo acabou, logo encerraremos as inscrições'?",
+    "resposta": "Coordenada sindética conclusiva"
+  },
+  {
+    "id": "portugues-fera-025",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se classifica a oração iniciada por 'mas' em 'Cheguei cedo, mas perdi a senha'?",
+    "resposta": "Coordenada sindética adversativa"
+  },
+  {
+    "id": "portugues-fera-026",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Desejo que você melhore', qual é o tipo de oração iniciada pela conjunção integrante?",
+    "resposta": "Substantiva objetiva direta"
+  },
+  {
+    "id": "portugues-fera-027",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'É provável que ela volte cedo', que tipo de oração é 'que ela volte cedo'?",
+    "resposta": "Subordinada substantiva subjetiva"
+  },
+  {
+    "id": "portugues-fera-028",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Meu receio é que a tinta manche', que tipo de oração é 'que a tinta manche'?",
+    "resposta": "Subordinada substantiva predicativa"
+  },
+  {
+    "id": "portugues-fera-029",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Só peço isto: que me avisem', qual é o tipo de oração após os dois-pontos?",
+    "resposta": "Subordinada substantiva apositiva"
+  },
+  {
+    "id": "portugues-fera-030",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Insisto em que leiam o aviso', que tipo de oração começa na preposição?",
+    "resposta": "Substantiva objetiva indireta"
+  },
+  {
+    "id": "portugues-fera-031",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se classifica a oração entre vírgulas em 'A diretora, que chegou cedo, abriu as janelas'?",
+    "resposta": "Subordinada adjetiva explicativa"
+  },
+  {
+    "id": "portugues-fera-032",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que tipo de oração é 'que têm rachaduras' em 'As telhas que têm rachaduras serão retiradas'?",
+    "resposta": "Subordinada adjetiva restritiva"
+  },
+  {
+    "id": "portugues-fera-033",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Encerrada a reunião, todos saíram', em que forma nominal está o primeiro verbo?",
+    "resposta": "Particípio"
+  },
+  {
+    "id": "portugues-fera-034",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'É preciso levar documentos', em que forma nominal está o verbo da ação exigida?",
+    "resposta": "Infinitivo"
+  },
+  {
+    "id": "portugues-fera-035",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é a voz verbal em 'Os vizinhos se cumprimentaram' quando cada um cumprimenta o outro?",
+    "resposta": "Reflexiva recíproca"
+  },
+  {
+    "id": "portugues-fera-036",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é a voz verbal em 'Alugam-se salas comerciais', em que o verbo concorda com 'salas'?",
+    "resposta": "Passiva sintética"
+  },
+  {
+    "id": "portugues-fera-037",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que posição ocupa o pronome átono em 'O gerente não me avisou'?",
+    "resposta": "Próclise"
+  },
+  {
+    "id": "portugues-fera-038",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chama a colocação pronominal presente em 'Entregar-lhe-ei o formulário'?",
+    "resposta": "Mesóclise"
+  },
+  {
+    "id": "portugues-fera-039",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Avisaram-me sobre o atraso', qual é a posição do pronome átono?",
+    "resposta": "Ênclise"
+  },
+  {
+    "id": "portugues-fera-040",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma da primeira pessoa do singular completa 'Se eu ___ o acordo, aviso', com o verbo 'rever'?",
+    "resposta": "Revir"
+  },
+  {
+    "id": "portugues-fera-041",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma de 'intervir' completa 'Quando ela ___ na discussão, nos conte'?",
+    "resposta": "Intervier"
+  },
+  {
+    "id": "portugues-fera-042",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma de 'manter' completa 'Se nós ___ a calma amanhã, resolveremos tudo'?",
+    "resposta": "Mantivermos"
+  },
+  {
+    "id": "portugues-fera-043",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Com que forma de 'mediar' se completa 'Normalmente eu ___ as reuniões do grupo'?",
+    "resposta": "Medeio"
+  },
+  {
+    "id": "portugues-fera-044",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Com que forma se completa 'Quando ele ___ o sinal, avise', usando o verbo 'ver'?",
+    "resposta": "Vir"
+  },
+  {
+    "id": "portugues-fera-045",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como completar, com uma forma de 'fazer', a frase formal '___ dois meses que o relógio parou'?",
+    "resposta": "Faz"
+  },
+  {
+    "id": "portugues-fera-046",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma de 'haver' completa 'Ontem ___ problemas no portão' no padrão formal?",
+    "resposta": "Houve"
+  },
+  {
+    "id": "portugues-fera-047",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'A turma precisa de apoio', qual é a transitividade do verbo?",
+    "resposta": "Transitivo indireto"
+  },
+  {
+    "id": "portugues-fera-048",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'O leite ficou azedo', como se classifica o termo 'ficou' por sua função na frase?",
+    "resposta": "Verbo de ligação"
+  },
+  {
+    "id": "portugues-fera-049",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chama o processo que juntou 'plano' e 'alto' alterando a forma de um dos termos?",
+    "resposta": "Composição por aglutinação"
+  },
+  {
+    "id": "portugues-fera-050",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual processo de formação explica o substantivo 'pesca' quando derivado de 'pescar'?",
+    "resposta": "Derivação regressiva"
+  },
+  {
+    "id": "portugues-fera-051",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual processo forma 'envelhecer' pela adição simultânea de prefixo e sufixo a 'velho'?",
+    "resposta": "Derivação parassintética"
+  },
+  {
+    "id": "portugues-fera-052",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que processo ocorre quando 'sim' funciona como substantivo em 'O sim dela me surpreendeu'?",
+    "resposta": "Derivação imprópria"
+  },
+  {
+    "id": "portugues-fera-053",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual processo de formação junta 'passa' e 'tempo' sem suprimir nenhum som?",
+    "resposta": "Composição por justaposição"
+  },
+  {
+    "id": "portugues-fera-054",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função tem o 's' final em 'meninas', na análise da estrutura da palavra?",
+    "resposta": "Desinência de número"
+  },
+  {
+    "id": "portugues-fera-055",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Na palavra 'lavávamos', em que modo e tempo está o verbo?",
+    "resposta": "Pretérito imperfeito do indicativo"
+  },
+  {
+    "id": "portugues-fera-056",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é o modo verbal de 'partisse' em 'Se ele partisse cedo, evitaria o trânsito'?",
+    "resposta": "Subjuntivo"
+  },
+  {
+    "id": "portugues-fera-057",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que tipo de numeral é 'quíntuplo', que expressa cinco vezes uma quantidade?",
+    "resposta": "Multiplicativo"
+  },
+  {
+    "id": "portugues-fera-058",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual gentílico se aplica a quem nasce em São Luís, capital do Maranhão?",
+    "resposta": "Ludovicense"
+  },
+  {
+    "id": "portugues-fera-059",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que termo nomeia o sentido figurado de uma palavra, em oposição ao seu sentido literal?",
+    "resposta": "Conotação"
+  },
+  {
+    "id": "portugues-fera-060",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chama a relação entre sentidos diferentes, mas ligados, de um mesmo vocábulo?",
+    "resposta": "Polissemia"
+  },
+  {
+    "id": "portugues-fera-061",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual relação semântica tem 'animal' com 'cavalo', considerando o primeiro como termo geral?",
+    "resposta": "Hiperonímia"
+  },
+  {
+    "id": "portugues-fera-062",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chamam vocábulos de forma e pronúncia parecidas, como 'tráfego' e 'tráfico'?",
+    "resposta": "Parônimos"
+  },
+  {
+    "id": "portugues-fera-063",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é a relação entre 'cela' e 'sela' quanto à pronúncia?",
+    "resposta": "Homofonia"
+  },
+  {
+    "id": "portugues-fera-064",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual conectivo iniciado por E completa '___ haja neblina, o voo está mantido', com valor concessivo?",
+    "resposta": "Embora"
+  },
+  {
+    "id": "portugues-fera-065",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que forma completa 'Estas são tarefas ___ quais me refiro', com a contração exigida?",
+    "resposta": "Às"
+  },
+  {
+    "id": "portugues-fera-066",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relativo composto, com a preposição exigida, completa 'Esta é a regra ___ me referi ontem'?",
+    "resposta": "À qual"
+  },
+  {
+    "id": "portugues-fera-067",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Pela norma-padrão, que forma completa 'Voltaremos ___ meia-noite'?",
+    "resposta": "À"
+  },
+  {
+    "id": "portugues-fera-068",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que forma completa 'Não entendi o ___ do atraso', usando o substantivo da expressão interrogativa?",
+    "resposta": "Porquê"
+  },
+  {
+    "id": "portugues-fera-069",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma interrogativa completa 'Você desistiu ___', com a pausa imediatamente depois?",
+    "resposta": "Por quê"
+  },
+  {
+    "id": "portugues-fera-070",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual particípio de 'eleger' completa 'A nova diretora foi ___ pelos conselheiros'?",
+    "resposta": "Eleita"
+  },
+  {
+    "id": "portugues-fera-071",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual verbo com SS significa indenizar outra pessoa pelo prejuízo que sofreu?",
+    "resposta": "Ressarcir"
+  },
+  {
+    "id": "portugues-fera-072",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual substantivo iniciado em C e escrito com SS designa a transferência de um direito?",
+    "resposta": "Cessão"
+  },
+  {
+    "id": "portugues-fera-073",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual verbo grafado com SC significa cancelar um contrato antes do fim da vigência?",
+    "resposta": "Rescindir"
+  },
+  {
+    "id": "portugues-fera-074",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual verbo de oito letras, grafado com C antes de I, descreve o brilho intermitente das estrelas?",
+    "resposta": "Cintilar"
+  },
+  {
+    "id": "portugues-fera-075",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que verbo iniciado por D, com SC, se opõe a aumentar em 'O volume do rio começou a ___'?",
+    "resposta": "Decrescer"
+  },
+  {
+    "id": "portugues-fera-076",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual adjetivo com X indica alguém que está fora de si por alegria muito intensa?",
+    "resposta": "Extasiado"
+  },
+  {
+    "id": "portugues-fera-077",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que substantivo com CH designa uma dificuldade que impede a realização de algo?",
+    "resposta": "Empecilho"
+  },
+  {
+    "id": "portugues-fera-078",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual a grafia do adjetivo para quem se opõe à discriminação racial, com prefixo terminado em I?",
+    "resposta": "Antirracista"
+  },
+  {
+    "id": "portugues-fera-079",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual a grafia da etapa preliminar de uma pesquisa, com prefixo tônico que indica anterioridade?",
+    "resposta": "Pré-projeto"
+  },
+  {
+    "id": "portugues-fera-080",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual adjetivo com prefixo de intensidade indica capacidade intelectual muito acima da média?",
+    "resposta": "Superdotado"
+  },
+  {
+    "id": "portugues-fera-081",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se escreve o nome da obrigação que dois ou mais responsáveis assumem em conjunto?",
+    "resposta": "Corresponsabilidade"
+  },
+  {
+    "id": "portugues-fera-082",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual palavra com prefixo de pequenez nomeia um ser vivo que só se vê com forte ampliação?",
+    "resposta": "Micro-organismo (microrganismo)"
+  },
+  {
+    "id": "portugues-fera-083",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que adjetivo de dez letras, com X, descreve uma regra rígida que não admite exceções?",
+    "resposta": "Inflexível"
+  },
+  {
+    "id": "portugues-fera-084",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que palavra com SC designa o aumento gradual de volume na execução de um trecho musical?",
+    "resposta": "Crescendo"
+  },
+  {
+    "id": "portugues-fera-085",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual figura repete o fim das frases, como em 'Corri por nós, lutei por nós, decidi por nós'?",
+    "resposta": "Epífora"
+  },
+  {
+    "id": "portugues-fera-086",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual figura cruza a ordem das ideias em 'Aprendo para ensinar; para aprender, ensino'?",
+    "resposta": "Quiasmo"
+  },
+  {
+    "id": "portugues-fera-087",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual figura omite um termo já expresso em 'Lia pede chá; Caio, café'?",
+    "resposta": "Zeugma"
+  },
+  {
+    "id": "portugues-fera-088",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Empurrei, corri, cheguei', como se chama a omissão da conjunção na enumeração?",
+    "resposta": "Assíndeto"
+  },
+  {
+    "id": "portugues-fera-089",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'E corri, e cantei, e dancei', que figura usa a conjunção repetidamente?",
+    "resposta": "Polissíndeto"
+  },
+  {
+    "id": "portugues-fera-090",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'A gente saiu animados', como se chama a concordância com a ideia de plural?",
+    "resposta": "Silepse de número"
+  },
+  {
+    "id": "portugues-fera-091",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Dos vizinhos ouvi os conselhos', que figura altera a ordem habitual dos termos?",
+    "resposta": "Hipérbato"
+  },
+  {
+    "id": "portugues-fera-092",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual recurso deixa um termo solto na estrutura sintática em 'Essa música, fico feliz quando a ouço'?",
+    "resposta": "Anacoluto"
+  },
+  {
+    "id": "portugues-fera-093",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Na poesia, como se chama o verso de sete sílabas métricas?",
+    "resposta": "Redondilha maior"
+  },
+  {
+    "id": "portugues-fera-094",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chama, em métrica tradicional, o verso de doze sílabas com cesura após a sexta?",
+    "resposta": "Alexandrino clássico"
+  },
+  {
+    "id": "portugues-fera-095",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que nome recebe a rima no esquema ABBA?",
+    "resposta": "Interpolada (oposta)"
+  },
+  {
+    "id": "portugues-fera-096",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se classificam os versos que preservam o metro, mas não rimam?",
+    "resposta": "Brancos"
+  },
+  {
+    "id": "portugues-fera-097",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual livro de Aluísio Azevedo tem João Romão e Bertoleza na trama?",
+    "resposta": "O Cortiço"
+  },
+  {
+    "id": "portugues-fera-098",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu O Ateneu, romance narrado por Sérgio sobre seus anos de internato?",
+    "resposta": "Raul Pompeia"
+  },
+  {
+    "id": "portugues-fera-099",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de José de Alencar tem Aurélia Camargo e Fernando Seixas no centro da trama?",
+    "resposta": "Senhora"
+  },
+  {
+    "id": "portugues-fera-100",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de Machado de Assis começa com Rubião contemplando a enseada de Botafogo?",
+    "resposta": "Quincas Borba"
+  },
+  {
+    "id": "portugues-fera-101",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance é protagonizado pelos gêmeos Pedro e Paulo, que divergem até sobre o regime político?",
+    "resposta": "Esaú e Jacó"
+  },
+  {
+    "id": "portugues-fera-102",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual escritor criou Policarpo Quaresma, o patriota que propõe o tupi como língua oficial?",
+    "resposta": "Lima Barreto"
+  },
+  {
+    "id": "portugues-fera-103",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de Lima Barreto tem uma jovem suburbana enganada por Cassi Jones?",
+    "resposta": "Clara dos Anjos"
+  },
+  {
+    "id": "portugues-fera-104",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu Memórias de um Sargento de Milícias, romance em que aparecem Leonardo e Vidigal?",
+    "resposta": "Manuel Antônio de Almeida"
+  },
+  {
+    "id": "portugues-fera-105",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de Rachel de Queiroz retrata a seca nordestina de 1915?",
+    "resposta": "O Quinze"
+  },
+  {
+    "id": "portugues-fera-106",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de José Lins do Rego é narrado por Carlos de Melo e se passa no Santa Rosa?",
+    "resposta": "Menino de Engenho"
+  },
+  {
+    "id": "portugues-fera-107",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance reúne o mestre José Amaro, o capitão Vitorino e o coronel Lula de Holanda?",
+    "resposta": "Fogo Morto"
+  },
+  {
+    "id": "portugues-fera-108",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu Úrsula, romance abolicionista publicado em 1859?",
+    "resposta": "Maria Firmina dos Reis"
+  },
+  {
+    "id": "portugues-fera-109",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em qual romance de Júlia Lopes de Almeida a quebra dos negócios de Francisco Teodoro muda a família?",
+    "resposta": "A Falência"
+  },
+  {
+    "id": "portugues-fera-110",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual poema épico de Basílio da Gama se passa no contexto das missões jesuíticas no Sul?",
+    "resposta": "O Uraguai"
+  },
+  {
+    "id": "portugues-fera-111",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem é o autor do poema épico Caramuru, centrado em Diogo Álvares Correia?",
+    "resposta": "Santa Rita Durão"
+  },
+  {
+    "id": "portugues-fera-112",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual coletânea poética de Cruz e Sousa, publicada em 1893, ajuda a marcar o Simbolismo brasileiro?",
+    "resposta": "Broquéis"
+  },
+  {
+    "id": "portugues-fera-113",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual foi o único livro de poemas publicado por Augusto dos Anjos em vida?",
+    "resposta": "Eu"
+  },
+  {
+    "id": "portugues-fera-114",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual livro de Manuel Bandeira reúne os poemas 'Vou-me embora pra Pasárgada' e 'Pneumotórax'?",
+    "resposta": "Libertinagem"
+  },
+  {
+    "id": "portugues-fera-115",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em que livro Cecília Meireles reuniu poemas inspirados na conspiração mineira de 1789?",
+    "resposta": "Romanceiro da Inconfidência"
+  },
+  {
+    "id": "portugues-fera-116",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual escritor criou a dupla João Grilo e Chicó na peça Auto da Compadecida?",
+    "resposta": "Ariano Suassuna"
+  },
+  {
+    "id": "portugues-fera-117",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu O Pagador de Promessas, peça protagonizada por Zé do Burro?",
+    "resposta": "Dias Gomes"
+  },
+  {
+    "id": "portugues-fera-118",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual livro de Euclides da Cunha se divide em três partes: A Terra, O Homem e A Luta?",
+    "resposta": "Os Sertões"
+  },
+  {
+    "id": "portugues-fera-119",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em qual coletânea de Guimarães Rosa está a narrativa 'A terceira margem do rio'?",
+    "resposta": "Primeiras Estórias"
+  },
+  {
+    "id": "portugues-fera-120",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em que livro de estreia de Guimarães Rosa está a narrativa 'O burrinho pedrês'?",
+    "resposta": "Sagarana"
+  },
+  {
+    "id": "portugues-fera-121",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu Inocência, romance que tem a filha de Pereira e o forasteiro Cirino como par central?",
+    "resposta": "Visconde de Taunay"
+  },
+  {
+    "id": "portugues-fera-122",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual escritor estreou na poesia romântica com Suspiros Poéticos e Saudades?",
+    "resposta": "Gonçalves de Magalhães"
+  }
+]
