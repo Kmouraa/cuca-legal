@@ -10372,5 +10372,5843 @@
     "nivel": "sabichao",
     "pergunta": "O que significa a palavra \"lacônico\"?",
     "resposta": "Fala pouco (Breve)"
+  },
+  {
+    "id": "atualidades-fera-003",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome do reino fictício onde se passa a maior parte dos jogos da série Zelda?",
+    "resposta": "Hyrule"
+  },
+  {
+    "id": "atualidades-fera-004",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual cientista de óculos, herói silencioso do jogo Half-Life, trabalha no laboratório Black Mesa?",
+    "resposta": "Gordon Freeman"
+  },
+  {
+    "id": "atualidades-fera-005",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual jogo da Valve de 2007 tem uma IA chamada GLaDOS e a frase \"o bolo é uma mentira\"?",
+    "resposta": "Portal"
+  },
+  {
+    "id": "atualidades-fera-006",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual designer japonês da Nintendo criou os personagens Mario e Donkey Kong e a série Zelda?",
+    "resposta": "Shigeru Miyamoto (Miyamoto)"
+  },
+  {
+    "id": "atualidades-fera-007",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual foi o último console doméstico da Sega, lançado em 1998 no Japão?",
+    "resposta": "Dreamcast"
+  },
+  {
+    "id": "atualidades-fera-008",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual Pokémon, de tipo planta e veneno, é o número 001 da Pokédex Nacional?",
+    "resposta": "Bulbasaur"
+  },
+  {
+    "id": "atualidades-fera-009",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome do planeta onde se passa o jogo de computador World of Warcraft?",
+    "resposta": "Azeroth"
+  },
+  {
+    "id": "atualidades-fera-010",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Em qual console de 8 bits da Nintendo foi lançado Super Mario Bros., em 1985?",
+    "resposta": "NES (Famicom, Nintendinho)"
+  },
+  {
+    "id": "atualidades-fera-011",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual caçador de tesouros é o herói da série de jogos Uncharted, da Naughty Dog?",
+    "resposta": "Nathan Drake"
+  },
+  {
+    "id": "atualidades-fera-012",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual jogo de RPG de 2011 virou meme pela frase do guarda sobre uma flechada no joelho?",
+    "resposta": "Skyrim"
+  },
+  {
+    "id": "atualidades-fera-013",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual empresa japonesa lançou o fliperama Space Invaders, em 1978?",
+    "resposta": "Taito"
+  },
+  {
+    "id": "atualidades-fera-014",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual jogo de 1996 apresenta a arqueóloga britânica Lara Croft?",
+    "resposta": "Tomb Raider"
+  },
+  {
+    "id": "atualidades-fera-015",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual novela de 2012 da Globo tem a vilã Carminha, vivida por Adriana Esteves?",
+    "resposta": "Avenida Brasil"
+  },
+  {
+    "id": "atualidades-fera-016",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual novela de 1985 tem o coronel Sinhozinho Malta e a viúva Porcina?",
+    "resposta": "Roque Santeiro"
+  },
+  {
+    "id": "atualidades-fera-017",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual novela de 2007 tem as gêmeas Paula e Taís, interpretadas por Alessandra Negrini?",
+    "resposta": "Paraíso Tropical"
+  },
+  {
+    "id": "atualidades-fera-018",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual novela baseada em Jorge Amado traz uma mulher que volta rica a Santana do Agreste?",
+    "resposta": "Tieta"
+  },
+  {
+    "id": "atualidades-fera-019",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual novela de 1996 tem o pecuarista Bruno Mezenga, interpretado por Antonio Fagundes?",
+    "resposta": "O Rei do Gado"
+  },
+  {
+    "id": "atualidades-fera-020",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual humorista criou e viveu o Professor Raimundo, na Escolinha da Globo?",
+    "resposta": "Chico Anysio"
+  },
+  {
+    "id": "atualidades-fera-021",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual apresentador de auditório dizia \"Eu vim para confundir, não para explicar\"?",
+    "resposta": "Chacrinha (Abelardo Barbosa)"
+  },
+  {
+    "id": "atualidades-fera-022",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sitcom da Globo, gravada em teatro, tem os personagens Caco Antibes e Magda?",
+    "resposta": "Sai de Baixo"
+  },
+  {
+    "id": "atualidades-fera-023",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual série de comédia mostra o gerente Michael Scott na empresa de papel Dunder Mifflin?",
+    "resposta": "The Office"
+  },
+  {
+    "id": "atualidades-fera-024",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Em Doctor Who, como se chama a nave em forma de cabine policial azul?",
+    "resposta": "TARDIS"
+  },
+  {
+    "id": "atualidades-fera-025",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual série dos anos 90 traz os agentes do FBI Mulder e Scully investigando casos paranormais?",
+    "resposta": "Arquivo X (The X-Files)"
+  },
+  {
+    "id": "atualidades-fera-026",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual série criada por Gene Roddenberry tem a saudação \"vida longa e próspera\"?",
+    "resposta": "Star Trek (Jornada nas Estrelas)"
+  },
+  {
+    "id": "atualidades-fera-027",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual série da HBO de 2019 retrata o acidente nuclear ocorrido em 1986 na Ucrânia?",
+    "resposta": "Chernobyl"
+  },
+  {
+    "id": "atualidades-fera-028",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual série espanhola da Netflix tem assaltantes com máscaras de Salvador Dalí e macacões vermelhos?",
+    "resposta": "La Casa de Papel (Money Heist)"
+  },
+  {
+    "id": "atualidades-fera-029",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual série da Netflix retrata o reinado de Elizabeth II, da juventude à maturidade?",
+    "resposta": "The Crown"
+  },
+  {
+    "id": "atualidades-fera-030",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome do pequeno alienígena verde que acompanha o caçador de recompensas em The Mandalorian?",
+    "resposta": "Grogu"
+  },
+  {
+    "id": "atualidades-fera-031",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual filme de 1998 estrelado por Fernanda Montenegro mostra uma ex-professora que escreve cartas?",
+    "resposta": "Central do Brasil"
+  },
+  {
+    "id": "atualidades-fera-032",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual filme brasileiro de 2000 tem João Grilo e Chicó, baseado na peça de Ariano Suassuna?",
+    "resposta": "O Auto da Compadecida"
+  },
+  {
+    "id": "atualidades-fera-033",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual filme sul-coreano de 2019 foi o primeiro de língua não inglesa a vencer o Oscar de melhor filme?",
+    "resposta": "Parasita (Parasite)"
+  },
+  {
+    "id": "atualidades-fera-034",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual diretor britânico, mestre do suspense, fez Janela Indiscreta e Um Corpo que Cai?",
+    "resposta": "Alfred Hitchcock"
+  },
+  {
+    "id": "atualidades-fera-035",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual estúdio lançou em 1995 o primeiro longa-metragem totalmente feito em computação gráfica?",
+    "resposta": "Pixar"
+  },
+  {
+    "id": "atualidades-fera-036",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual foi o primeiro longa-metragem de animação da Disney, lançado em 1937?",
+    "resposta": "Branca de Neve"
+  },
+  {
+    "id": "atualidades-fera-037",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual animação japonesa de 1988 tem um ônibus em forma de gato e um espírito da floresta?",
+    "resposta": "Meu Amigo Totoro (Totoro)"
+  },
+  {
+    "id": "atualidades-fera-038",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual filme de 1982 de Ridley Scott mostra um caçador de androides na Los Angeles do futuro?",
+    "resposta": "Blade Runner"
+  },
+  {
+    "id": "atualidades-fera-039",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual filme de 1939 mostra Dorothy seguindo uma estrada de tijolos amarelos?",
+    "resposta": "O Mágico de Oz"
+  },
+  {
+    "id": "atualidades-fera-040",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual compositor criou as trilhas de Star Wars, Tubarão e Indiana Jones?",
+    "resposta": "John Williams"
+  },
+  {
+    "id": "atualidades-fera-041",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual saga criada por C. S. Lewis leva quatro irmãos por um guarda-roupa a uma terra mágica?",
+    "resposta": "As Crônicas de Nárnia"
+  },
+  {
+    "id": "atualidades-fera-042",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual filme de Orson Welles, de 1941, gira em torno da palavra \"Rosebud\"?",
+    "resposta": "Cidadão Kane"
+  },
+  {
+    "id": "atualidades-fera-043",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual compositor austríaco, criança prodígio, escreveu a ópera A Flauta Mágica?",
+    "resposta": "Mozart"
+  },
+  {
+    "id": "atualidades-fera-044",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual compositor italiano escreveu o concerto As Quatro Estações?",
+    "resposta": "Vivaldi"
+  },
+  {
+    "id": "atualidades-fera-045",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual banda britânica lançou o álbum The Dark Side of the Moon, com um prisma na capa?",
+    "resposta": "Pink Floyd"
+  },
+  {
+    "id": "atualidades-fera-046",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sanfoneiro pernambucano, o Rei do Baião, compôs Asa Branca com Humberto Teixeira?",
+    "resposta": "Luiz Gonzaga"
+  },
+  {
+    "id": "atualidades-fera-047",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual cantora gaúcha, apelidada de Pimentinha, gravou Como Nossos Pais e Água de Beber?",
+    "resposta": "Elis Regina"
+  },
+  {
+    "id": "atualidades-fera-048",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual compositor russo escreveu o balé O Lago dos Cisnes?",
+    "resposta": "Tchaikovsky (Tchaikóvski)"
+  },
+  {
+    "id": "atualidades-fera-049",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual instrumento indiano de cordas ficou famoso no Ocidente graças ao músico Ravi Shankar?",
+    "resposta": "Sitar"
+  },
+  {
+    "id": "atualidades-fera-050",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual compositor alemão do barroco escreveu a Paixão Segundo São Mateus?",
+    "resposta": "Bach (Johann Sebastian Bach)"
+  },
+  {
+    "id": "atualidades-fera-051",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual banda de Seattle lançou o álbum Nevermind, em 1991, com um bebê nadando na capa?",
+    "resposta": "Nirvana"
+  },
+  {
+    "id": "atualidades-fera-052",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual cantora americana, conhecida como a Rainha do Soul, gravou o sucesso Respect?",
+    "resposta": "Aretha Franklin"
+  },
+  {
+    "id": "atualidades-fera-053",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual festival de música de 1969, no estado de Nova York, reuniu cerca de 400 mil pessoas?",
+    "resposta": "Woodstock"
+  },
+  {
+    "id": "atualidades-fera-054",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual famoso festival de música britânico acontece numa fazenda em Somerset, desde 1970?",
+    "resposta": "Glastonbury"
+  },
+  {
+    "id": "atualidades-fera-055",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual cantora portuguesa, conhecida como a Rainha do Fado, gravou Estranha Forma de Vida?",
+    "resposta": "Amália Rodrigues"
+  },
+  {
+    "id": "atualidades-fera-056",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual cantor americano, apelidado de Ol' Blue Eyes, gravou a versão mais famosa de My Way?",
+    "resposta": "Frank Sinatra"
+  },
+  {
+    "id": "atualidades-fera-057",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual ator britânico criou o vagabundo Carlitos, de bigodinho, chapéu-coco e bengala?",
+    "resposta": "Charlie Chaplin"
+  },
+  {
+    "id": "atualidades-fera-058",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual desenhista e empresário americano criou o camundongo Mickey Mouse, em 1928?",
+    "resposta": "Walt Disney"
+  },
+  {
+    "id": "atualidades-fera-059",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual atriz de vestido preto e colar de pérolas ficou famosa em Bonequinha de Luxo?",
+    "resposta": "Audrey Hepburn"
+  },
+  {
+    "id": "atualidades-fera-060",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual cantora e atriz viveu a Sandy no filme Grease, de 1978?",
+    "resposta": "Olivia Newton-John"
+  },
+  {
+    "id": "atualidades-fera-061",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual ator americano interpretou Forrest Gump e o náufrago Chuck Noland?",
+    "resposta": "Tom Hanks"
+  },
+  {
+    "id": "atualidades-fera-062",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual ator britânico interpretou James Bond em 007 – Cassino Royale, de 2006?",
+    "resposta": "Daniel Craig"
+  },
+  {
+    "id": "atualidades-fera-063",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual diretor americano filmou E.T. – O Extraterrestre e Caçadores da Arca Perdida?",
+    "resposta": "Steven Spielberg"
+  },
+  {
+    "id": "atualidades-fera-064",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual princesa britânica, ex-mulher do príncipe Charles, ficou conhecida como a Princesa do Povo?",
+    "resposta": "Diana (Lady Di)"
+  },
+  {
+    "id": "atualidades-fera-065",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual dançarino e ator americano ficou famoso por dançar com um guarda-chuva em Cantando na Chuva?",
+    "resposta": "Gene Kelly"
+  },
+  {
+    "id": "atualidades-fera-066",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual ator americano interpretou o Homem de Ferro nos filmes da Marvel?",
+    "resposta": "Robert Downey Jr."
+  },
+  {
+    "id": "atualidades-fera-067",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual atriz de Hollywood se casou em 1956 e se tornou princesa de Mônaco?",
+    "resposta": "Grace Kelly"
+  },
+  {
+    "id": "atualidades-fera-068",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual atriz americana loira estrelou Quanto Mais Quente Melhor, de 1959?",
+    "resposta": "Marilyn Monroe"
+  },
+  {
+    "id": "atualidades-fera-069",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual cientista britânico inventou a World Wide Web em 1989?",
+    "resposta": "Tim Berners-Lee"
+  },
+  {
+    "id": "atualidades-fera-070",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sigla de quatro letras nomeia a linguagem usada para estruturar páginas da web?",
+    "resposta": "HTML"
+  },
+  {
+    "id": "atualidades-fera-071",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual navegador da Microsoft, lançado em 1995, ficou famoso pelo ícone de um \"e\" azul?",
+    "resposta": "Internet Explorer"
+  },
+  {
+    "id": "atualidades-fera-072",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual rede social do Google, lançada em 2004, foi febre no Brasil antes do Facebook?",
+    "resposta": "Orkut"
+  },
+  {
+    "id": "atualidades-fera-073",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual mensageiro instantâneo da Microsoft foi febre nos anos 2000 e tinha o recurso \"chamar atenção\"?",
+    "resposta": "MSN Messenger"
+  },
+  {
+    "id": "atualidades-fera-074",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual aplicativo, comprado pelo Twitter em 2012, popularizou vídeos de seis segundos em repetição?",
+    "resposta": "Vine"
+  },
+  {
+    "id": "atualidades-fera-075",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual site de comunidades, criado em 2005, se apresenta como a primeira página da internet?",
+    "resposta": "Reddit"
+  },
+  {
+    "id": "atualidades-fera-076",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual plataforma de conversa por voz e texto, com servidores e canais, é popular entre jogadores?",
+    "resposta": "Discord"
+  },
+  {
+    "id": "atualidades-fera-077",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual rede social criada em 2003 foi a mais visitada do mundo antes do Facebook?",
+    "resposta": "MySpace"
+  },
+  {
+    "id": "atualidades-fera-078",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual portal e buscador, fundado por Jerry Yang e David Filo, tem um ponto de exclamação no nome?",
+    "resposta": "Yahoo!"
+  },
+  {
+    "id": "atualidades-fera-079",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual rede de computadores dos anos 1960, criada nos EUA, foi a precursora da internet?",
+    "resposta": "ARPANET"
+  },
+  {
+    "id": "atualidades-fera-080",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sigla de cinco letras aparece no início do endereço de sites com conexão segura e cadeado?",
+    "resposta": "HTTPS"
+  },
+  {
+    "id": "atualidades-fera-081",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual rede social de inspirações organiza imagens em quadros e tem um logotipo vermelho?",
+    "resposta": "Pinterest"
+  },
+  {
+    "id": "atualidades-fera-082",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual empresa lançou o ChatGPT, em 2022?",
+    "resposta": "OpenAI"
+  },
+  {
+    "id": "atualidades-fera-083",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual formato de áudio comprimido popularizou os tocadores portáteis nos anos 2000?",
+    "resposta": "MP3"
+  },
+  {
+    "id": "atualidades-fera-084",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sigla de três letras nomeia o armazenamento sem partes móveis que substitui o HD?",
+    "resposta": "SSD"
+  },
+  {
+    "id": "atualidades-fera-085",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual tipo de bateria recarregável equipa a maioria dos celulares e notebooks atuais?",
+    "resposta": "Íons de lítio (Li-ion)"
+  },
+  {
+    "id": "atualidades-fera-086",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual disco óptico, criado nos anos 1990, substituiu a fita VHS para filmes?",
+    "resposta": "DVD"
+  },
+  {
+    "id": "atualidades-fera-087",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual celular, lançado pela Apple em 2007, popularizou os smartphones sem teclado físico?",
+    "resposta": "iPhone"
+  },
+  {
+    "id": "atualidades-fera-088",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sigla de quatro letras nomeia o formato de foto comprimida mais usado nas câmeras?",
+    "resposta": "JPEG (JPG)"
+  },
+  {
+    "id": "atualidades-fera-089",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sigla de quatro letras nomeia o cabo que leva imagem e som digitais de um console à TV?",
+    "resposta": "HDMI"
+  },
+  {
+    "id": "atualidades-fera-090",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sigla de três letras nomeia o chip que identifica a linha do celular?",
+    "resposta": "SIM"
+  },
+  {
+    "id": "atualidades-fera-091",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Em qual unidade, com o prefixo giga, se mede a frequência de um processador?",
+    "resposta": "Hertz (Hz)"
+  },
+  {
+    "id": "atualidades-fera-092",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sistema operacional do Google, com um robozinho verde de mascote, roda em milhões de celulares?",
+    "resposta": "Android"
+  },
+  {
+    "id": "atualidades-fera-093",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Quantos bits formam um byte?",
+    "resposta": "Oito (8)"
+  },
+  {
+    "id": "atualidades-fera-094",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sistema de numeração, só com 0 e 1, é a base da linguagem dos computadores?",
+    "resposta": "Binário"
+  },
+  {
+    "id": "atualidades-fera-095",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sigla de três letras nomeia a placa que cuida dos gráficos e dos jogos no computador?",
+    "resposta": "GPU"
+  },
+  {
+    "id": "atualidades-fera-096",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual gás de efeito estufa, liberado por aterros e pelo gado, é mais potente que o gás carbônico?",
+    "resposta": "Metano"
+  },
+  {
+    "id": "atualidades-fera-097",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual conferência da ONU sobre meio ambiente reuniu líderes no Brasil no início dos anos 1990?",
+    "resposta": "Eco-92 (Rio-92)"
+  },
+  {
+    "id": "atualidades-fera-098",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual animal branco do Ártico vive sobre o gelo do mar e virou símbolo do aquecimento global?",
+    "resposta": "Urso-polar"
+  },
+  {
+    "id": "atualidades-fera-099",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Que problema ambiental, causado pelo excesso de lâmpadas acesas, esconde as estrelas das cidades?",
+    "resposta": "Poluição luminosa"
+  },
+  {
+    "id": "atualidades-fera-100",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Como se chama o fenômeno em que o centro das cidades fica mais quente que o campo ao redor?",
+    "resposta": "Ilha de calor"
+  },
+  {
+    "id": "atualidades-fera-101",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual material biodegradável, feito de milho ou cana, substitui derivados de petróleo em sacolas?",
+    "resposta": "Bioplástico"
+  },
+  {
+    "id": "atualidades-fera-102",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual tipo de energia renovável vem da queima de matéria orgânica, como o bagaço de cana?",
+    "resposta": "Biomassa"
+  },
+  {
+    "id": "atualidades-fera-103",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual tratado de 1987 baniu os CFCs para proteger a camada de ozônio?",
+    "resposta": "Protocolo de Montreal"
+  },
+  {
+    "id": "atualidades-fera-104",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Em que dia e mês se comemora o Dia Mundial do Meio Ambiente?",
+    "resposta": "5 de junho"
+  },
+  {
+    "id": "atualidades-fera-105",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual iniciativa brasileira de conservação, criada em 1980, protege tartarugas marinhas no litoral?",
+    "resposta": "Projeto Tamar"
+  },
+  {
+    "id": "atualidades-fera-106",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual bioma frio, de florestas de coníferas, cobre grande parte do Canadá e da Sibéria?",
+    "resposta": "Taiga"
+  },
+  {
+    "id": "atualidades-fera-107",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual é a maior estrutura viva do planeta, formada por pólipos na costa da Austrália?",
+    "resposta": "Grande Barreira de Corais"
+  },
+  {
+    "id": "atualidades-fera-108",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual bióloga americana escreveu Primavera Silenciosa, livro de 1962 sobre pesticidas?",
+    "resposta": "Rachel Carson"
+  },
+  {
+    "id": "atualidades-fera-109",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual inventor húngaro criou a caneta esferográfica, patenteada em 1938?",
+    "resposta": "László Bíró (Biro)"
+  },
+  {
+    "id": "atualidades-fera-110",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual invenção, inspirada em carrapichos, fecha tênis e mochilas sem cadarço nem zíper?",
+    "resposta": "Velcro"
+  },
+  {
+    "id": "atualidades-fera-111",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual instrumento criado por Laennec, em 1816, permite ouvir os batimentos do coração?",
+    "resposta": "Estetoscópio"
+  },
+  {
+    "id": "atualidades-fera-112",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual invenção de um físico italiano, em 1800, foi a primeira fonte de corrente elétrica contínua?",
+    "resposta": "Pilha"
+  },
+  {
+    "id": "atualidades-fera-113",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual invenção dos irmãos Lumière projetou filmes para o público em 1895?",
+    "resposta": "Cinematógrafo"
+  },
+  {
+    "id": "atualidades-fera-114",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual instrumento de teclas, criado na Itália por volta de 1700, permite tocar suave ou forte?",
+    "resposta": "Piano"
+  },
+  {
+    "id": "atualidades-fera-115",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual cientista inglês criou a primeira vacina, contra a varíola, em 1796?",
+    "resposta": "Edward Jenner"
+  },
+  {
+    "id": "atualidades-fera-116",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual invenção, aperfeiçoada por James Watt e movida por água fervente, impulsionou a Revolução Industrial?",
+    "resposta": "Máquina a vapor"
+  },
+  {
+    "id": "atualidades-fera-117",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual sistema de pontos em relevo permite que pessoas cegas leiam com os dedos?",
+    "resposta": "Braille"
+  },
+  {
+    "id": "atualidades-fera-118",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual aparelho, criado por Willis Carrier em 1902, controla a temperatura e a umidade do ar?",
+    "resposta": "Ar-condicionado"
+  },
+  {
+    "id": "atualidades-fera-119",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual carro de Henry Ford, lançado em 1908, ficou famoso por ser barato e feito em grande escala?",
+    "resposta": "Modelo T"
+  },
+  {
+    "id": "atualidades-fera-120",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual material, criado em 1907 por Leo Baekeland, foi o primeiro plástico totalmente sintético?",
+    "resposta": "Baquelite"
+  },
+  {
+    "id": "atualidades-fera-121",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual invenção criada em 1920 por Earl Dickson para a esposa protege pequenos cortes na pele?",
+    "resposta": "Curativo adesivo (Band-Aid)"
+  },
+  {
+    "id": "atualidades-fera-122",
+    "tema": "atualidades",
+    "nivel": "fera",
+    "pergunta": "Qual cientista alemão descobriu os raios X em 1895?",
+    "resposta": "Wilhelm Röntgen (Röntgen)"
+  },
+  {
+    "id": "ciencias-fera-003",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Como se chama o osso achatado no meio do peito, ao qual se ligam as costelas?",
+    "resposta": "Esterno"
+  },
+  {
+    "id": "ciencias-fera-004",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o único osso móvel do crânio, que permite mastigar e falar?",
+    "resposta": "Mandíbula"
+  },
+  {
+    "id": "ciencias-fera-005",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual camada transparente cobre a frente do olho, como um vidro de relógio?",
+    "resposta": "Córnea"
+  },
+  {
+    "id": "ciencias-fera-006",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual parte colorida do olho regula o tamanho da pupila?",
+    "resposta": "Íris"
+  },
+  {
+    "id": "ciencias-fera-007",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual estrutura do ouvido interno, em forma de caracol, transforma o som em sinais nervosos?",
+    "resposta": "Cóclea"
+  },
+  {
+    "id": "ciencias-fera-008",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual hormônio, liberado em situações de susto, acelera o coração e prepara o corpo para fugir?",
+    "resposta": "Adrenalina"
+  },
+  {
+    "id": "ciencias-fera-009",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual glândula, em forma de borboleta no pescoço, regula o metabolismo do corpo?",
+    "resposta": "Tireoide"
+  },
+  {
+    "id": "ciencias-fera-010",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual tipo sanguíneo é chamado de doador universal?",
+    "resposta": "O negativo (O-)"
+  },
+  {
+    "id": "ciencias-fera-011",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual proteína do sangue transporta o oxigênio e lhe dá a cor vermelha?",
+    "resposta": "Hemoglobina"
+  },
+  {
+    "id": "ciencias-fera-012",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quantos pares de cromossomos tem uma célula humana comum?",
+    "resposta": "23 (vinte e três)"
+  },
+  {
+    "id": "ciencias-fera-013",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual parte do sistema nervoso, na nuca, coordena o equilíbrio e os movimentos finos?",
+    "resposta": "Cerebelo"
+  },
+  {
+    "id": "ciencias-fera-014",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é a maior artéria do corpo humano, que sai do coração?",
+    "resposta": "Aorta"
+  },
+  {
+    "id": "ciencias-fera-015",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quais fragmentos de células do sangue ajudam na coagulação?",
+    "resposta": "Plaquetas"
+  },
+  {
+    "id": "ciencias-fera-016",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual pequeno órgão em forma de pera, sob o fígado, guarda o líquido que digere gorduras?",
+    "resposta": "Vesícula biliar (vesícula)"
+  },
+  {
+    "id": "ciencias-fera-017",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual mamífero australiano coberto de espinhos também põe ovos?",
+    "resposta": "Equidna"
+  },
+  {
+    "id": "ciencias-fera-018",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual ave marinha tem a maior envergadura de asas do mundo, de mais de 3 metros?",
+    "resposta": "Albatroz-errante (albatroz)"
+  },
+  {
+    "id": "ciencias-fera-019",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é a ave mais rápida do mundo, que passa de 300 km/h em mergulho?",
+    "resposta": "Falcão-peregrino"
+  },
+  {
+    "id": "ciencias-fera-020",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual peixe de focinho em forma de tubo tem machos que carregam os filhotes numa bolsa?",
+    "resposta": "Cavalo-marinho"
+  },
+  {
+    "id": "ciencias-fera-021",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o maior réptil vivo do mundo?",
+    "resposta": "Crocodilo-marinho (de água salgada)"
+  },
+  {
+    "id": "ciencias-fera-022",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual animal australiano, além dos humanos e primatas, possui impressões digitais?",
+    "resposta": "Coala"
+  },
+  {
+    "id": "ciencias-fera-023",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual mamífero da Caatinga, de couraça de placas, se fecha completamente ao se enrolar?",
+    "resposta": "Tatu-bola"
+  },
+  {
+    "id": "ciencias-fera-024",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Como se chama o sono profundo, com metabolismo reduzido, de animais no inverno?",
+    "resposta": "Hibernação"
+  },
+  {
+    "id": "ciencias-fera-025",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Como se chama o processo em que as cobras trocam de pele?",
+    "resposta": "Ecdise (muda)"
+  },
+  {
+    "id": "ciencias-fera-026",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual ave marinha faz a maior migração conhecida, indo de um polo a outro todo ano?",
+    "resposta": "Trinta-réis-ártico"
+  },
+  {
+    "id": "ciencias-fera-027",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual animal tem o maior cérebro do planeta e mergulha fundo para caçar lulas gigantes?",
+    "resposta": "Cachalote"
+  },
+  {
+    "id": "ciencias-fera-028",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual grande ave de pescoço vermelho é símbolo do Pantanal?",
+    "resposta": "Tuiuiú (jaburu)"
+  },
+  {
+    "id": "ciencias-fera-029",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual baleia ártica tem um longo dente em espiral e é chamada de unicórnio-do-mar?",
+    "resposta": "Narval"
+  },
+  {
+    "id": "ciencias-fera-030",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual tecido da planta leva a seiva bruta, com água e sais, das raízes até as folhas?",
+    "resposta": "Xilema (lenho)"
+  },
+  {
+    "id": "ciencias-fera-031",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual tecido da planta leva a seiva elaborada, rica em açúcares, das folhas ao resto da planta?",
+    "resposta": "Floema (líber)"
+  },
+  {
+    "id": "ciencias-fera-032",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual parte masculina da flor produz o pólen?",
+    "resposta": "Estame (antera)"
+  },
+  {
+    "id": "ciencias-fera-033",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual parte da flor, na base do pistilo, guarda os óvulos e se transforma em fruto?",
+    "resposta": "Ovário"
+  },
+  {
+    "id": "ciencias-fera-034",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual hormônio vegetal, em forma de gás, estimula o amadurecimento dos frutos?",
+    "resposta": "Etileno"
+  },
+  {
+    "id": "ciencias-fera-035",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual grupo de plantas tem sementes nuas, sem frutos, como os pinheiros?",
+    "resposta": "Gimnospermas"
+  },
+  {
+    "id": "ciencias-fera-036",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual grupo de plantas pequenas, sem vasos condutores, forma tapetes verdes em lugares úmidos?",
+    "resposta": "Briófitas (musgos)"
+  },
+  {
+    "id": "ciencias-fera-037",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é a maior flor individual do mundo, de cheiro fétido, nas florestas da Indonésia?",
+    "resposta": "Rafflesia"
+  },
+  {
+    "id": "ciencias-fera-038",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual fruta, na verdade um conjunto de frutos unidos, tem casca áspera e uma coroa de folhas?",
+    "resposta": "Abacaxi"
+  },
+  {
+    "id": "ciencias-fera-039",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Como se chama o movimento de uma planta em direção à luz?",
+    "resposta": "Fototropismo"
+  },
+  {
+    "id": "ciencias-fera-040",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual planta, também chamada de dormideira, fecha as folhinhas quando é tocada?",
+    "resposta": "Sensitiva"
+  },
+  {
+    "id": "ciencias-fera-041",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual pigmento dá a cor vermelha ao tomate maduro?",
+    "resposta": "Licopeno"
+  },
+  {
+    "id": "ciencias-fera-042",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Como se chama o conjunto de pétalas de uma flor?",
+    "resposta": "Corola"
+  },
+  {
+    "id": "ciencias-fera-043",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o planeta mais distante do Sol no Sistema Solar?",
+    "resposta": "Netuno"
+  },
+  {
+    "id": "ciencias-fera-044",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o maior vulcão do Sistema Solar, localizado no planeta vermelho?",
+    "resposta": "Monte Olimpo (Olympus Mons)"
+  },
+  {
+    "id": "ciencias-fera-045",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual planeta gira praticamente deitado, com o eixo quase paralelo à sua órbita?",
+    "resposta": "Urano"
+  },
+  {
+    "id": "ciencias-fera-046",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é a maior lua de Saturno?",
+    "resposta": "Titã"
+  },
+  {
+    "id": "ciencias-fera-047",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual lua de Júpiter é o corpo mais vulcânico do Sistema Solar?",
+    "resposta": "Io"
+  },
+  {
+    "id": "ciencias-fera-048",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual anã vermelha é a estrela mais vizinha do Sol?",
+    "resposta": "Próxima Centauri"
+  },
+  {
+    "id": "ciencias-fera-049",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual unidade, usada em astronomia, equivale a cerca de 9,5 trilhões de quilômetros?",
+    "resposta": "Ano-luz"
+  },
+  {
+    "id": "ciencias-fera-050",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual telescópio espacial, lançado em 1990, leva o nome de um astrônomo americano?",
+    "resposta": "Hubble"
+  },
+  {
+    "id": "ciencias-fera-051",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual região entre Marte e Júpiter reúne milhares de rochas que orbitam o Sol?",
+    "resposta": "Cinturão de asteroides"
+  },
+  {
+    "id": "ciencias-fera-052",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual foi o primeiro satélite artificial da Terra, lançado pela União Soviética em 1957?",
+    "resposta": "Sputnik (Sputnik 1)"
+  },
+  {
+    "id": "ciencias-fera-053",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual missão da Nasa levou os primeiros humanos à Lua, em 1969?",
+    "resposta": "Apollo 11"
+  },
+  {
+    "id": "ciencias-fera-054",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual astronauta brasileiro foi o primeiro do país a ir ao espaço, em 2006?",
+    "resposta": "Marcos Pontes"
+  },
+  {
+    "id": "ciencias-fera-055",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual corpo celeste, descoberto em 1930, deixou de ser considerado planeta em 2006?",
+    "resposta": "Plutão"
+  },
+  {
+    "id": "ciencias-fera-056",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o elemento químico mais leve e mais abundante do universo?",
+    "resposta": "Hidrogênio"
+  },
+  {
+    "id": "ciencias-fera-057",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o símbolo químico da prata?",
+    "resposta": "Ag"
+  },
+  {
+    "id": "ciencias-fera-058",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o símbolo químico do potássio?",
+    "resposta": "K"
+  },
+  {
+    "id": "ciencias-fera-059",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual partícula, sem carga elétrica, fica no núcleo do átomo?",
+    "resposta": "Nêutron"
+  },
+  {
+    "id": "ciencias-fera-060",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o número atômico do carbono?",
+    "resposta": "6 (seis)"
+  },
+  {
+    "id": "ciencias-fera-061",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o valor do pH da água pura?",
+    "resposta": "7 (sete)"
+  },
+  {
+    "id": "ciencias-fera-062",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é a unidade de energia no Sistema Internacional?",
+    "resposta": "Joule"
+  },
+  {
+    "id": "ciencias-fera-063",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual unidade mede a resistência elétrica?",
+    "resposta": "Ohm"
+  },
+  {
+    "id": "ciencias-fera-064",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é a velocidade aproximada da luz no vácuo, em quilômetros por segundo?",
+    "resposta": "300 mil (300.000 km/s)"
+  },
+  {
+    "id": "ciencias-fera-065",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual cientista neozelandês descobriu o núcleo do átomo, em 1911?",
+    "resposta": "Ernest Rutherford (Rutherford)"
+  },
+  {
+    "id": "ciencias-fera-066",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual princípio de Newton diz que toda ação tem uma reação de mesma intensidade e sentido oposto?",
+    "resposta": "Terceira lei (3ª lei)"
+  },
+  {
+    "id": "ciencias-fera-067",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual processo transforma o vapor em gotinhas de água, como no espelho do banheiro?",
+    "resposta": "Condensação"
+  },
+  {
+    "id": "ciencias-fera-068",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual liga de cobre e zinco é usada em torneiras e instrumentos musicais?",
+    "resposta": "Latão"
+  },
+  {
+    "id": "ciencias-fera-069",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual fenômeno da luz faz um lápis parecer quebrado dentro de um copo com água?",
+    "resposta": "Refração"
+  },
+  {
+    "id": "ciencias-fera-070",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual nutriente, presente na cenoura e no fígado, é essencial para a visão?",
+    "resposta": "Vitamina A"
+  },
+  {
+    "id": "ciencias-fera-071",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual nutriente, presente em carnes e ovos e chamado de cobalamina, previne certo tipo de anemia?",
+    "resposta": "Vitamina B12 (B12)"
+  },
+  {
+    "id": "ciencias-fera-072",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual nutriente, presente em castanhas e óleos vegetais, atua como antioxidante?",
+    "resposta": "Vitamina E"
+  },
+  {
+    "id": "ciencias-fera-073",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual mineral, presente em frutos do mar e adicionado ao sal de cozinha, é essencial para a tireoide?",
+    "resposta": "Iodo"
+  },
+  {
+    "id": "ciencias-fera-074",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual doença, que deixa os ossos moles nas crianças, é causada pela falta de vitamina D?",
+    "resposta": "Raquitismo"
+  },
+  {
+    "id": "ciencias-fera-075",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual doença, causada pela falta de vitamina B1, era comum em dietas só de arroz polido?",
+    "resposta": "Beribéri"
+  },
+  {
+    "id": "ciencias-fera-076",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual açúcar do leite não é digerido por pessoas com intolerância?",
+    "resposta": "Lactose"
+  },
+  {
+    "id": "ciencias-fera-077",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual proteína do trigo, da cevada e do centeio deve ser evitada por pessoas celíacas?",
+    "resposta": "Glúten"
+  },
+  {
+    "id": "ciencias-fera-078",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual tipo de lipídio, comum em frituras e margarinas antigas, eleva o colesterol ruim?",
+    "resposta": "Gordura trans (trans)"
+  },
+  {
+    "id": "ciencias-fera-079",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual hormônio, produzido pela glândula pineal, regula o ciclo do sono?",
+    "resposta": "Melatonina"
+  },
+  {
+    "id": "ciencias-fera-080",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual elemento químico, adicionado à água tratada e ao creme dental, protege os dentes das cáries?",
+    "resposta": "Flúor"
+  },
+  {
+    "id": "ciencias-fera-081",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual vacina, dada ao nascer, protege contra formas graves da tuberculose?",
+    "resposta": "BCG"
+  },
+  {
+    "id": "ciencias-fera-082",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual doença, transmitida pelo mosquito Anopheles, é causada por um protozoário e provoca febre alta?",
+    "resposta": "Malária"
+  },
+  {
+    "id": "ciencias-fera-083",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual escala, de 1 a 5, classifica a intensidade dos furacões pela velocidade dos ventos?",
+    "resposta": "Saffir-Simpson"
+  },
+  {
+    "id": "ciencias-fera-084",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual escala mede a magnitude dos terremotos, criada por um sismólogo americano em 1935?",
+    "resposta": "Richter"
+  },
+  {
+    "id": "ciencias-fera-085",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual vento refrescante sopra, durante o dia, do oceano para o litoral?",
+    "resposta": "Brisa marítima"
+  },
+  {
+    "id": "ciencias-fera-086",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual tipo de nuvem, alta e fina como fios de algodão, é formada por cristais de gelo?",
+    "resposta": "Cirro (cirrus)"
+  },
+  {
+    "id": "ciencias-fera-087",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual tipo de nuvem baixa e cinzenta, parecida com um lençol, costuma trazer garoa?",
+    "resposta": "Estrato (stratus)"
+  },
+  {
+    "id": "ciencias-fera-088",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual fenômeno, oposto ao El Niño, esfria as águas do Pacífico equatorial?",
+    "resposta": "La Niña"
+  },
+  {
+    "id": "ciencias-fera-089",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual fenômeno, causado principalmente pela atração da Lua, faz o nível dos oceanos subir e descer?",
+    "resposta": "Marés (maré)"
+  },
+  {
+    "id": "ciencias-fera-090",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual camada da Terra, entre a crosta e o núcleo, é feita de rocha quente e pastosa?",
+    "resposta": "Manto"
+  },
+  {
+    "id": "ciencias-fera-091",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual tipo de rocha, como o mármore, se forma pela transformação de outras rochas sob calor e pressão?",
+    "resposta": "Metamórfica"
+  },
+  {
+    "id": "ciencias-fera-092",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual teoria explica o movimento de grandes blocos da crosta, que causa terremotos e vulcões?",
+    "resposta": "Tectônica de placas"
+  },
+  {
+    "id": "ciencias-fera-093",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual cientista alemão propôs a teoria da deriva continental, em 1912?",
+    "resposta": "Alfred Wegener (Wegener)"
+  },
+  {
+    "id": "ciencias-fera-094",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Como se chama o dia do ano com a noite mais longa em cada hemisfério?",
+    "resposta": "Solstício de inverno"
+  },
+  {
+    "id": "ciencias-fera-095",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual vento sazonal do sul da Ásia traz chuvas intensas no verão?",
+    "resposta": "Monção"
+  },
+  {
+    "id": "ciencias-fera-096",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual inventor e político americano criou o para-raios, em meados do século XVIII?",
+    "resposta": "Benjamin Franklin"
+  },
+  {
+    "id": "ciencias-fera-097",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual engenheiro alemão inventou, em 1892, o motor de combustão a que deu seu sobrenome?",
+    "resposta": "Rudolf Diesel"
+  },
+  {
+    "id": "ciencias-fera-098",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual inventor escocês fez a primeira demonstração pública de televisão, em 1926?",
+    "resposta": "John Logie Baird (Baird)"
+  },
+  {
+    "id": "ciencias-fera-099",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual arquiteto húngaro criou, em 1974, um quebra-cabeça em forma de cubo colorido?",
+    "resposta": "Ernő Rubik (Rubik)"
+  },
+  {
+    "id": "ciencias-fera-100",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual americano criou, em 1839, o processo de vulcanização da borracha?",
+    "resposta": "Charles Goodyear (Goodyear)"
+  },
+  {
+    "id": "ciencias-fera-101",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quais dois franceses, fabricantes de papel, lançaram o primeiro balão tripulado de ar quente, em 1783?",
+    "resposta": "Irmãos Montgolfier"
+  },
+  {
+    "id": "ciencias-fera-102",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual matemático inglês projetou a máquina analítica, precursora do computador?",
+    "resposta": "Charles Babbage (Babbage)"
+  },
+  {
+    "id": "ciencias-fera-103",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual matemática inglesa, filha de um famoso poeta, é lembrada como a primeira programadora?",
+    "resposta": "Ada Lovelace"
+  },
+  {
+    "id": "ciencias-fera-104",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual matemático britânico propôs a máquina teórica que deu base à computação moderna?",
+    "resposta": "Alan Turing (Turing)"
+  },
+  {
+    "id": "ciencias-fera-105",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual engenheiro inglês construiu a locomotiva a vapor Rocket, em 1829?",
+    "resposta": "George Stephenson"
+  },
+  {
+    "id": "ciencias-fera-106",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual cientista inglês usou o microscópio e batizou a célula, em 1665?",
+    "resposta": "Robert Hooke (Hooke)"
+  },
+  {
+    "id": "ciencias-fera-107",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual matemático francês, que dá nome a uma unidade de pressão, criou uma calculadora mecânica?",
+    "resposta": "Blaise Pascal (Pascal)"
+  },
+  {
+    "id": "ciencias-fera-108",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual cientista inglês descobriu a indução eletromagnética, em 1831?",
+    "resposta": "Michael Faraday (Faraday)"
+  },
+  {
+    "id": "ciencias-fera-109",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual cientista dinamarquês descobriu, em 1820, que a corrente elétrica cria um campo magnético?",
+    "resposta": "Hans Christian Ørsted (Ørsted)"
+  },
+  {
+    "id": "ciencias-fera-110",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Um tênis de R$ 80 tem desconto de 25%. Quanto passa a custar?",
+    "resposta": "R$ 60 (sessenta reais)"
+  },
+  {
+    "id": "ciencias-fera-111",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Um preço de R$ 200 sobe 10% e depois cai 10%. Quanto custa no final?",
+    "resposta": "R$ 198"
+  },
+  {
+    "id": "ciencias-fera-112",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quanto é 3/8 de 64?",
+    "resposta": "24 (vinte e quatro)"
+  },
+  {
+    "id": "ciencias-fera-113",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é a média das notas 4, 6, 8 e 10?",
+    "resposta": "7 (sete)"
+  },
+  {
+    "id": "ciencias-fera-114",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Um carro percorre 180 km em 2 horas. Qual é a velocidade média, em km/h?",
+    "resposta": "90 (noventa)"
+  },
+  {
+    "id": "ciencias-fera-115",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quantos minutos tem um dia inteiro?",
+    "resposta": "1440 (1.440)"
+  },
+  {
+    "id": "ciencias-fera-116",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quantos centímetros quadrados cabem em um metro quadrado?",
+    "resposta": "10.000 (dez mil)"
+  },
+  {
+    "id": "ciencias-fera-117",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quantos litros cabem em um cubo de 20 cm de aresta?",
+    "resposta": "8 (oito)"
+  },
+  {
+    "id": "ciencias-fera-118",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quanto é 2 elevado à décima potência?",
+    "resposta": "1024 (1.024)"
+  },
+  {
+    "id": "ciencias-fera-119",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é o mínimo múltiplo comum de 4 e 6?",
+    "resposta": "12 (doze)"
+  },
+  {
+    "id": "ciencias-fera-120",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quanto é 5 + 3 × 2?",
+    "resposta": "11 (onze)"
+  },
+  {
+    "id": "ciencias-fera-121",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Qual é a soma de todos os números inteiros de 1 a 10?",
+    "resposta": "55 (cinquenta e cinco)"
+  },
+  {
+    "id": "ciencias-fera-122",
+    "tema": "ciencias",
+    "nivel": "fera",
+    "pergunta": "Quanto é 1/2 + 1/3?",
+    "resposta": "5/6 (cinco sextos)"
+  },
+  {
+    "id": "esportes-fera-053",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), quais posições numeradas formam a linha de trás?",
+    "resposta": "1, 5 e 6"
+  },
+  {
+    "id": "esportes-fera-054",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No quinto set do vôlei da FIVB (2025–2028), com quantos pontos do líder os times trocam de lado?",
+    "resposta": "8"
+  },
+  {
+    "id": "esportes-fera-055",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei, que haste delimita lateralmente a passagem da bola por cima da rede?",
+    "resposta": "Antena"
+  },
+  {
+    "id": "esportes-fera-056",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), quem da equipe pode jogar a bola primeiro após ela voltar do bloqueio?",
+    "resposta": "Qualquer jogador"
+  },
+  {
+    "id": "esportes-fera-057",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), em que sentido a equipe gira ao recuperar o direito de sacar?",
+    "resposta": "Horário"
+  },
+  {
+    "id": "esportes-fera-058",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), que parte do corpo determina a posição do jogador no chão na recepção?",
+    "resposta": "Pés"
+  },
+  {
+    "id": "esportes-fera-059",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No vôlei da FIVB (2025–2028), a que distância do eixo central fica a borda mais distante da linha de ataque?",
+    "resposta": "3 metros"
+  },
+  {
+    "id": "esportes-fera-060",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, quantos segundos o time tem para levar a bola da defesa ao ataque?",
+    "resposta": "8"
+  },
+  {
+    "id": "esportes-fera-061",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, para quanto volta o relógio de arremesso no rebote ofensivo após a bola tocar o aro?",
+    "resposta": "14 segundos"
+  },
+  {
+    "id": "esportes-fera-062",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, que mecanismo decide quem repõe a bola após o árbitro marcar bola presa?",
+    "resposta": "Seta de posse alternada"
+  },
+  {
+    "id": "esportes-fera-063",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, que violação é tocar o arremesso em descida, acima do nível do aro, antes de tocá-lo?",
+    "resposta": "Goaltending"
+  },
+  {
+    "id": "esportes-fera-064",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, após cometer quantas faltas no jogo um jogador deve ser substituído?",
+    "resposta": "5"
+  },
+  {
+    "id": "esportes-fera-065",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, quanto dura cada período extra para desempatar a partida?",
+    "resposta": "5 minutos"
+  },
+  {
+    "id": "esportes-fera-066",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na FIBA de 2024, qual é o raio do arco de arremessos de três pontos, medido do centro da cesta no piso?",
+    "resposta": "6,75 metros"
+  },
+  {
+    "id": "esportes-fera-067",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No judô, que comando interrompe a contagem quando o atleta escapa da imobilização?",
+    "resposta": "Toketa"
+  },
+  {
+    "id": "esportes-fera-068",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Como se chama no judô o conjunto de técnicas para cair sem se machucar?",
+    "resposta": "Ukemi"
+  },
+  {
+    "id": "esportes-fera-069",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No judô, como se chama a família de técnicas de projeção do adversário?",
+    "resposta": "Nage-waza"
+  },
+  {
+    "id": "esportes-fera-070",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No judô, que comando o árbitro usa para interromper temporariamente o combate?",
+    "resposta": "Mate"
+  },
+  {
+    "id": "esportes-fera-071",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na esgrima, em qual arma um toque duplo pode dar um ponto a cada atleta?",
+    "resposta": "Espada"
+  },
+  {
+    "id": "esportes-fera-072",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No florete elétrico, de que cor é a luz que indica um toque fora da área válida?",
+    "resposta": "Branca"
+  },
+  {
+    "id": "esportes-fera-073",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na esgrima, qual arma permite marcar com a lateral da lâmina, e não apenas com a ponta?",
+    "resposta": "Sabre"
+  },
+  {
+    "id": "esportes-fera-074",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na luta olímpica, que termo francês designa a posição em que o combate prossegue no chão?",
+    "resposta": "Par terre"
+  },
+  {
+    "id": "esportes-fera-075",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na luta olímpica, qual vitória ocorre quando o atleta fixa os dois ombros do rival no tapete?",
+    "resposta": "Encostamento (touché)"
+  },
+  {
+    "id": "esportes-fera-076",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No taekwondo da WT de 2023, qual penalidade valia um ponto para o adversário?",
+    "resposta": "Gam-jeom"
+  },
+  {
+    "id": "esportes-fera-077",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No taekwondo da WT de 2023, quantos pontos valia um chute giratório válido na cabeça?",
+    "resposta": "5"
+  },
+  {
+    "id": "esportes-fera-078",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No caratê esportivo da WKF de 2024, como se chama a pontuação de um chute válido na altura da cabeça?",
+    "resposta": "Ippon"
+  },
+  {
+    "id": "esportes-fera-079",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No kumite da WKF de 2024, qual é o nome da pontuação básica de um soco válido contra um rival em pé?",
+    "resposta": "Yuko"
+  },
+  {
+    "id": "esportes-fera-080",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No handebol da IHF de 2025, qual linha limita o avanço do goleiro na cobrança de sete metros?",
+    "resposta": "Marca dos 4 m"
+  },
+  {
+    "id": "esportes-fera-081",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No handebol da IHF de 2025, quantos passes se permitem após o aviso de jogo passivo, em regra?",
+    "resposta": "4"
+  },
+  {
+    "id": "esportes-fera-082",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No handebol da IHF de 2025, qual é o raio do círculo usado para a saída de centro?",
+    "resposta": "2 metros"
+  },
+  {
+    "id": "esportes-fera-083",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No handebol da IHF de 2025, a que distância do gol fica a linha tracejada de tiro livre?",
+    "resposta": "9 metros"
+  },
+  {
+    "id": "esportes-fera-084",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No badminton da BWF de 2024, qual a altura máxima da peteca inteira no momento do saque?",
+    "resposta": "1,15 metro"
+  },
+  {
+    "id": "esportes-fera-085",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No badminton, quantas penas compõem a peteca oficial do tipo natural?",
+    "resposta": "16"
+  },
+  {
+    "id": "esportes-fera-086",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No squash da WSF de 2025, que anteparo baixo da parede frontal a bola não pode tocar?",
+    "resposta": "Tin"
+  },
+  {
+    "id": "esportes-fera-087",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No squash da WSF de 2025, em que parte do piso ao menos um pé deve estar ao bater o saque?",
+    "resposta": "Quadrado de serviço"
+  },
+  {
+    "id": "esportes-fera-088",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tênis da ITF de 2026, qual é a altura da rede no centro da quadra?",
+    "resposta": "0,914 metro"
+  },
+  {
+    "id": "esportes-fera-089",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tênis da ITF de 2026, quem pode receber o primeiro saque de um set para a dupla que começa recebendo?",
+    "resposta": "Qualquer um dos dois"
+  },
+  {
+    "id": "esportes-fera-090",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tênis da ITF de 2026, de qual lado da linha central se saca no primeiro ponto de um game?",
+    "resposta": "Direito"
+  },
+  {
+    "id": "esportes-fera-091",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No futsal das regras da Copa de 2021, a que distância do gol ficava a segunda marca penal?",
+    "resposta": "10 metros"
+  },
+  {
+    "id": "esportes-fera-092",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na Copa de Futsal de 2021, sem gol após expulsão, qual era a espera para repor o atleta?",
+    "resposta": "2 minutos"
+  },
+  {
+    "id": "esportes-fera-003",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No atletismo de 2024, qual a extensão da área de troca do bastão no revezamento de 4 × 100 m?",
+    "resposta": "30 metros"
+  },
+  {
+    "id": "esportes-fera-004",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No atletismo de 2024, qual parte do corpo conta para determinar a ordem na linha de chegada?",
+    "resposta": "Torso"
+  },
+  {
+    "id": "esportes-fera-005",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era o limite de vento favorável para homologar um recorde na prova dos cem rasos em 2024?",
+    "resposta": "2 m/s"
+  },
+  {
+    "id": "esportes-fera-006",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Nos 3.000 m com obstáculos de 2024, quantas vezes o corredor passa pelo fosso de água?",
+    "resposta": "7"
+  },
+  {
+    "id": "esportes-fera-007",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era a massa do implemento no arremesso de peso masculino adulto pelas regras de 2024?",
+    "resposta": "7,26 kg"
+  },
+  {
+    "id": "esportes-fera-008",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual diâmetro interno o círculo de lançamento de disco deveria ter em 2024?",
+    "resposta": "2,50 m"
+  },
+  {
+    "id": "esportes-fera-009",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era a largura nominal de uma raia nas provas rasas de até quatrocentos metros em 2024?",
+    "resposta": "1,22 m"
+  },
+  {
+    "id": "esportes-fera-010",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual atleta marcou 8,90 m no salto em distância masculino nos Jogos de 1968?",
+    "resposta": "Bob Beamon"
+  },
+  {
+    "id": "esportes-fera-011",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual campeão de 1968 popularizou a técnica de cruzar o sarrafo de costas?",
+    "resposta": "Dick Fosbury"
+  },
+  {
+    "id": "esportes-fera-012",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual brasileira venceu o salto em distância feminino nos Jogos de Pequim em 2008?",
+    "resposta": "Maurren Maggi"
+  },
+  {
+    "id": "esportes-fera-013",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual estilo abre o medley individual segundo as regras da World Aquatics de 2024?",
+    "resposta": "Borboleta"
+  },
+  {
+    "id": "esportes-fera-014",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No regulamento aquático de 2024, qual estilo de nado fecha o revezamento medley?",
+    "resposta": "Livre"
+  },
+  {
+    "id": "esportes-fera-015",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na World Aquatics de 2024, até que distância da parede o nadador de costas podia ficar totalmente submerso?",
+    "resposta": "15 metros"
+  },
+  {
+    "id": "esportes-fera-016",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No nado peito de 2024, o toque da chegada precisa ser feito simultaneamente com o quê?",
+    "resposta": "As duas mãos"
+  },
+  {
+    "id": "esportes-fera-017",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era o comprimento da piscina do Mundial de pista curta de 2024?",
+    "resposta": "25 metros"
+  },
+  {
+    "id": "esportes-fera-018",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Nos saltos ornamentais, como se chama a posição com quadris dobrados e joelhos estendidos?",
+    "resposta": "Carpada"
+  },
+  {
+    "id": "esportes-fera-019",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Nos saltos ornamentais, como se chama a posição com joelhos e quadris dobrados junto ao corpo?",
+    "resposta": "Grupada"
+  },
+  {
+    "id": "esportes-fera-020",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em Paris 2024, a partir de que altura eram feitos os saltos sincronizados na plataforma?",
+    "resposta": "10 metros"
+  },
+  {
+    "id": "esportes-fera-021",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual era o limite de posse em um ataque de polo aquático pelas regras vigentes em julho de 2024?",
+    "resposta": "30 segundos"
+  },
+  {
+    "id": "esportes-fera-022",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual nome recebe a infração de sair do bloco antes do sinal na natação competitiva?",
+    "resposta": "Saída falsa"
+  },
+  {
+    "id": "esportes-fera-023",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No ciclismo de pista, como se chama a prova em que uma moto marca o ritmo inicial?",
+    "resposta": "Keirin"
+  },
+  {
+    "id": "esportes-fera-024",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual prova de pista é disputada em duplas que se alternam e passam o impulso de mão em mão?",
+    "resposta": "Madison"
+  },
+  {
+    "id": "esportes-fera-025",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual prova múltipla de pista reúne scratch, tempo, eliminação e corrida por pontos?",
+    "resposta": "Omnium"
+  },
+  {
+    "id": "esportes-fera-026",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No BMX de Paris 2024, quantos atletas disputavam a bateria de última chance após as quartas?",
+    "resposta": "8"
+  },
+  {
+    "id": "esportes-fera-027",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em qual prova de pista o último a cruzar a linha em sprints intermediários deixa a corrida?",
+    "resposta": "Eliminação"
+  },
+  {
+    "id": "esportes-fera-028",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na corrida por pontos da UCI, quantos pontos rende ganhar uma volta sobre o pelotão principal?",
+    "resposta": "20"
+  },
+  {
+    "id": "esportes-fera-029",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em qual prova da UCI dois ciclistas largam de lados opostos do velódromo e tentam alcançar um ao outro?",
+    "resposta": "Perseguição individual"
+  },
+  {
+    "id": "esportes-fera-030",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No ciclismo de estrada, como se chama a prova em que cada atleta larga separado e compete contra o relógio?",
+    "resposta": "Contrarrelógio individual"
+  },
+  {
+    "id": "esportes-fera-031",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Que uniforme listrado identifica o campeão mundial da UCI nas provas da disciplina do título?",
+    "resposta": "Camisa arco-íris"
+  },
+  {
+    "id": "esportes-fera-032",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual é o desafio de pista em que se mede a maior distância pedalada em 60 minutos?",
+    "resposta": "Recorde da hora"
+  },
+  {
+    "id": "esportes-fera-033",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No curling, qual nome em inglês indica a vantagem de lançar a última pedra de uma rodada?",
+    "resposta": "Hammer"
+  },
+  {
+    "id": "esportes-fera-034",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No curling, como se chama em inglês o apoio do pé usado no início de um lançamento?",
+    "resposta": "Hack"
+  },
+  {
+    "id": "esportes-fera-035",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em inglês, como se chama a jogada de curling em que a pedra para encostada em outra sem removê-la?",
+    "resposta": "Freeze"
+  },
+  {
+    "id": "esportes-fera-036",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No curling, qual nome em inglês recebe uma rodada em que ninguém consegue pontuar?",
+    "resposta": "Blank end"
+  },
+  {
+    "id": "esportes-fera-037",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Segundo a IBU, quanto tempo é acrescentado por alvo não acertado na prova individual clássica de biatlo?",
+    "resposta": "1 minuto"
+  },
+  {
+    "id": "esportes-fera-038",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Segundo a IBU, quantos metros tem a volta de punição do biatlo sprint por alvo não acertado?",
+    "resposta": "150"
+  },
+  {
+    "id": "esportes-fera-039",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No biatlo, quantos disparos extras cada atleta de um revezamento da IBU pode usar por série?",
+    "resposta": "3"
+  },
+  {
+    "id": "esportes-fera-040",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na patinação artística, qual salto começa de frente em vez de costas?",
+    "resposta": "Axel"
+  },
+  {
+    "id": "esportes-fera-041",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual salto da patinação artística leva o sobrenome do campeão mundial sueco Ulrich?",
+    "resposta": "Salchow"
+  },
+  {
+    "id": "esportes-fera-042",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No hóquei de gelo da IIHF, como se chama o reinício em que o árbitro solta o disco entre dois atletas?",
+    "resposta": "Face-off"
+  },
+  {
+    "id": "esportes-fera-043",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na bocha paralímpica, que classe usa rampa e pode contar com um operador para lançar as bolas?",
+    "resposta": "BC3"
+  },
+  {
+    "id": "esportes-fera-044",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome inglês da bola-alvo branca na bocha paralímpica?",
+    "resposta": "Jack"
+  },
+  {
+    "id": "esportes-fera-045",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Nas provas paralímpicas da classe B do ciclismo, qual tipo de bicicleta é usado por atleta e piloto?",
+    "resposta": "Tandem"
+  },
+  {
+    "id": "esportes-fera-046",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na natação paralímpica, como se chama em inglês quem dá o aviso tátil de aproximação da parede?",
+    "resposta": "Tapper"
+  },
+  {
+    "id": "esportes-fera-047",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Pelas regras de 2026 da natação paralímpica, em qual classe do nado livre o aviso tátil era obrigatório?",
+    "resposta": "S11"
+  },
+  {
+    "id": "esportes-fera-048",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome inglês do elo que une o atleta da classe T11 ao guia em uma prova de pista?",
+    "resposta": "Tether"
+  },
+  {
+    "id": "esportes-fera-049",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Pelas regras de 2025 do rúgbi em cadeira de rodas, qual é o limite inicial de posse para marcar um try?",
+    "resposta": "40 segundos"
+  },
+  {
+    "id": "esportes-fera-050",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No rúgbi em cadeira de rodas, qual a pontuação individual máxima de classificação funcional?",
+    "resposta": "3,5"
+  },
+  {
+    "id": "esportes-fera-051",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No rúgbi de 15, qual jogada vale pontos quando a bola quica antes do chute que passa pelas traves?",
+    "resposta": "Drop goal"
+  },
+  {
+    "id": "esportes-fera-052",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Pelas leis de rúgbi de 15 de 2024, quanto vale o chute de bônus bem-sucedido depois de um try?",
+    "resposta": "2 pontos"
+  },
+  {
+    "id": "esportes-fera-093",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual é o termo em inglês para a reposição lateral do rúgbi disputada entre duas filas de atletas?",
+    "resposta": "Lineout"
+  },
+  {
+    "id": "esportes-fera-094",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No rúgbi de 15, qual o nome em inglês do reinício em que os times se encaixam para disputar a bola?",
+    "resposta": "Scrum"
+  },
+  {
+    "id": "esportes-fera-095",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Pelas regras de golfe de 2023, quantos tacos no máximo um jogador pode levar para começar uma rodada?",
+    "resposta": "14"
+  },
+  {
+    "id": "esportes-fera-096",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No golfe, como se chama o resultado de fechar um buraco duas tacadas abaixo do par?",
+    "resposta": "Eagle"
+  },
+  {
+    "id": "esportes-fera-097",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No golfe de 2023, que recurso pode ser jogado quando há suspeita de que a tacada saiu dos limites?",
+    "resposta": "Bola provisória"
+  },
+  {
+    "id": "esportes-fera-098",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No golfe, que formato de disputa decide o vencedor pela diferença de buracos ganhos em vez de tacadas?",
+    "resposta": "Match play"
+  },
+  {
+    "id": "esportes-fera-099",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No beisebol, como se chama obter rebatidas simples, dupla, tripla e home run no mesmo jogo?",
+    "resposta": "Ciclo"
+  },
+  {
+    "id": "esportes-fera-100",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual feito no beisebol é terminar uma partida sem permitir que nenhum adversário chegue a uma base?",
+    "resposta": "Jogo perfeito"
+  },
+  {
+    "id": "esportes-fera-101",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual termo do beisebol indica o movimento ilegal do arremessador capaz de avançar corredores?",
+    "resposta": "Balk"
+  },
+  {
+    "id": "esportes-fera-102",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Como é chamada em inglês a rebatida aérea eliminada que permite a um corredor marcar?",
+    "resposta": "Sacrifice fly"
+  },
+  {
+    "id": "esportes-fera-103",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No código de críquete de 2017, quantos arremessos válidos completam um over?",
+    "resposta": "6"
+  },
+  {
+    "id": "esportes-fera-104",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No críquete, qual eliminação pode ocorrer quando a perna bloqueia a bola que atingiria os tocos?",
+    "resposta": "Leg before wicket"
+  },
+  {
+    "id": "esportes-fera-105",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No críquete, o que se marca se todo o pé dianteiro aterrissa mais perto do rebatedor que a linha de entrega?",
+    "resposta": "No ball"
+  },
+  {
+    "id": "esportes-fera-106",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Segundo o MCC, como se chama a entrega tão fora do alcance do rebatedor que rende uma corrida extra?",
+    "resposta": "Wide"
+  },
+  {
+    "id": "esportes-fera-107",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No remo, como se chama a técnica em que cada atleta usa um par de pás, uma em cada mão?",
+    "resposta": "Sculling"
+  },
+  {
+    "id": "esportes-fera-108",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No remo, qual nome em inglês indica a técnica em que cada atleta usa apenas uma pá?",
+    "resposta": "Sweep"
+  },
+  {
+    "id": "esportes-fera-109",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual integrante de uma tripulação de remo dirige o barco sem usar remos?",
+    "resposta": "Timoneiro"
+  },
+  {
+    "id": "esportes-fera-110",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual distância as regatas olímpicas tradicionais de remo em raia reta percorrem?",
+    "resposta": "2.000 metros"
+  },
+  {
+    "id": "esportes-fera-111",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na vela, como se chama em inglês a manobra em que a proa cruza a direção do vento?",
+    "resposta": "Tacking (tack)"
+  },
+  {
+    "id": "esportes-fera-112",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na vela, em que lado do barco o vento chega quando a embarcação navega com amuras a bombordo?",
+    "resposta": "Esquerdo"
+  },
+  {
+    "id": "esportes-fera-113",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na vela, qual lado da embarcação está protegido do vento que incide sobre o lado oposto?",
+    "resposta": "Sotavento"
+  },
+  {
+    "id": "esportes-fera-114",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na vela, como se chama o giro em que a popa, e não a proa, cruza a direção do vento?",
+    "resposta": "Jibe"
+  },
+  {
+    "id": "esportes-fera-115",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Qual distância de corrida fecha o triatlo de distância padrão da World Triathlon?",
+    "resposta": "10 km"
+  },
+  {
+    "id": "esportes-fera-116",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No triatlo, que área demarcada permite a troca de equipamento entre as três modalidades?",
+    "resposta": "Zona de transição"
+  },
+  {
+    "id": "esportes-fera-117",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tiro com arco recurvo adulto, a que distância fica o alvo da prova de qualificação individual?",
+    "resposta": "70 metros"
+  },
+  {
+    "id": "esportes-fera-118",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "No tiro com arco, qual é o nome do tipo que usa roldanas nas extremidades dos braços?",
+    "resposta": "Composto"
+  },
+  {
+    "id": "esportes-fera-119",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Em escalada esportiva, que disciplina na parede de 15 m compara apenas o tempo até o topo?",
+    "resposta": "Velocidade"
+  },
+  {
+    "id": "esportes-fera-120",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na escalada esportiva, qual disciplina usa percursos curtos e colchões, sem corda de segurança?",
+    "resposta": "Boulder"
+  },
+  {
+    "id": "esportes-fera-121",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Que aparelho masculino da ginástica artística parece um banco cujos dois apoios semicirculares ficam no topo?",
+    "resposta": "Cavalo com alças"
+  },
+  {
+    "id": "esportes-fera-122",
+    "tema": "esportes",
+    "nivel": "fera",
+    "pergunta": "Na ginástica artística, que letra distingue a nota de dificuldade da nota de execução?",
+    "resposta": "D"
+  },
+  {
+    "id": "geografia-fera-003",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual relevo de calcário combina depressões fechadas, cavernas e drenagem subterrânea?",
+    "resposta": "Carste"
+  },
+  {
+    "id": "geografia-fera-004",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a depressão fechada que pode surgir pela dissolução do calcário?",
+    "resposta": "Dolina"
+  },
+  {
+    "id": "geografia-fera-005",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual depósito se abre em arco onde um riacho sai de uma garganta para uma área plana?",
+    "resposta": "Leque aluvial"
+  },
+  {
+    "id": "geografia-fera-006",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a crista de detritos que acompanha a margem de uma geleira?",
+    "resposta": "Morena lateral (moraina)"
+  },
+  {
+    "id": "geografia-fera-007",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o corpo d'água em ferradura que fica separado após um rio cortar uma curva?",
+    "resposta": "Lago de meandro"
+  },
+  {
+    "id": "geografia-fera-008",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual nome se dá aos sedimentos depositados por um curso d'água em seu leito ou na várzea?",
+    "resposta": "Aluvião"
+  },
+  {
+    "id": "geografia-fera-009",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual dobra geológica arqueada conserva as camadas mais antigas no núcleo?",
+    "resposta": "Anticlinal"
+  },
+  {
+    "id": "geografia-fera-010",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a fronteira tectônica em que blocos deslizam sem criar nem destruir crosta?",
+    "resposta": "Limite transformante"
+  },
+  {
+    "id": "geografia-fera-011",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o processo em que uma placa tectônica mergulha por baixo de outra?",
+    "resposta": "Subducção"
+  },
+  {
+    "id": "geografia-fera-012",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual unidade tectônica do Pacífico mergulha sob a margem ocidental da América do Sul?",
+    "resposta": "Placa de Nazca"
+  },
+  {
+    "id": "geografia-fera-013",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que cadeia submarina aflora na Islândia, onde duas placas se afastam?",
+    "resposta": "Dorsal Mesoatlântica"
+  },
+  {
+    "id": "geografia-fera-014",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que tipo de edifício eruptivo tem encostas suaves moldadas por derrames de lava muito fluida?",
+    "resposta": "Vulcão-escudo"
+  },
+  {
+    "id": "geografia-fera-015",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual tipo de vulcão alterna camadas de lava e outros materiais, como no caso do Fuji?",
+    "resposta": "Estratovulcão"
+  },
+  {
+    "id": "geografia-fera-016",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que estrutura tectônica em formação separa partes do continente africano na região de Afar?",
+    "resposta": "Rifte da África Oriental"
+  },
+  {
+    "id": "geografia-fera-017",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual fluxo oceânico leva águas quentes para o norte ao longo do leste dos Estados Unidos?",
+    "resposta": "Corrente do Golfo"
+  },
+  {
+    "id": "geografia-fera-018",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual fluxo oceânico frio desce pela margem oeste do mar situado entre Quebec e a Groenlândia?",
+    "resposta": "Corrente do Labrador"
+  },
+  {
+    "id": "geografia-fera-019",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que mecanismo move águas oceânicas por diferenças de densidade ligadas à salinidade e à temperatura?",
+    "resposta": "Circulação termoalina"
+  },
+  {
+    "id": "geografia-fera-020",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que ilha surgiu de erupções entre 1963 e 1967 ao sul do território islandês?",
+    "resposta": "Surtsey"
+  },
+  {
+    "id": "geografia-fera-021",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual reserva malgaxe é conhecida por agulhas calcárias acima do cânion do rio Manambolo?",
+    "resposta": "Tsingy de Bemaraha"
+  },
+  {
+    "id": "geografia-fera-022",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual parque neozelandês abriga Milford Sound, uma reentrância costeira escavada por geleiras?",
+    "resposta": "Fiordland"
+  },
+  {
+    "id": "geografia-fera-023",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que área protegida da Jordânia reúne arcos de arenito no deserto a leste de Aqaba?",
+    "resposta": "Wadi Rum"
+  },
+  {
+    "id": "geografia-fera-024",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que arquipélago iemenita fica no Índico, perto da entrada do Golfo de Áden?",
+    "resposta": "Socotra"
+  },
+  {
+    "id": "geografia-fera-025",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que planície inundável de Botsuana perde sua água nas areias do Calaári em vez de chegar ao mar?",
+    "resposta": "Delta do Okavango"
+  },
+  {
+    "id": "geografia-fera-026",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Em que deserto costeiro africano a neblina sustenta a vida entre dunas perto do Atlântico?",
+    "resposta": "Namibe"
+  },
+  {
+    "id": "geografia-fera-027",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual parque do Maranhão tem lagoas temporárias alimentadas pela chuva entre dunas costeiras?",
+    "resposta": "Lençóis Maranhenses"
+  },
+  {
+    "id": "geografia-fera-028",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual geleira da Patagônia fica na península de Magallanes, diante de um braço do Lago Argentino?",
+    "resposta": "Perito Moreno"
+  },
+  {
+    "id": "geografia-fera-029",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual lago dos Bálcãs dá nome a um patrimônio da UNESCO partilhado por Albânia e Macedônia do Norte?",
+    "resposta": "Ohrid"
+  },
+  {
+    "id": "geografia-fera-030",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que tipo de projeção preserva ângulos locais, mas pode deformar a área dos continentes?",
+    "resposta": "Conforme"
+  },
+  {
+    "id": "geografia-fera-031",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual projeção clássica de navegação representa rumos constantes por linhas retas?",
+    "resposta": "Mercator"
+  },
+  {
+    "id": "geografia-fera-032",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que propriedade caracteriza a projeção de Mollweide, apesar da deformação nas bordas?",
+    "resposta": "Preservação das áreas"
+  },
+  {
+    "id": "geografia-fera-033",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Em um mapa de relevo, o que indica a presença de curvas de nível muito juntas?",
+    "resposta": "Encosta íngreme"
+  },
+  {
+    "id": "geografia-fera-034",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a diferença de altitude entre duas curvas de nível consecutivas?",
+    "resposta": "Equidistância vertical"
+  },
+  {
+    "id": "geografia-fera-035",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Em uma carta de 1:50.000, que distância real corresponde a quatro centímetros?",
+    "resposta": "2 quilômetros"
+  },
+  {
+    "id": "geografia-fera-036",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Na projeção UTM, qual é a largura angular de um fuso normal, sem exceções regionais?",
+    "resposta": "6 graus"
+  },
+  {
+    "id": "geografia-fera-037",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Ao cruzar a Linha Internacional de Data do lado americano para o lado asiático, que ajuste é feito?",
+    "resposta": "Adianta-se um dia"
+  },
+  {
+    "id": "geografia-fera-038",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual rota é mais curta numa esfera entre duas cidades que não ficam em pontos opostos?",
+    "resposta": "Arco de círculo máximo"
+  },
+  {
+    "id": "geografia-fera-039",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o ângulo de uma direção medido em sentido horário a partir do norte?",
+    "resposta": "Azimute"
+  },
+  {
+    "id": "geografia-fera-040",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a faixa de ventos fortes em altitude que ajuda a conduzir frentes atmosféricas?",
+    "resposta": "Corrente de jato"
+  },
+  {
+    "id": "geografia-fera-041",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que nome recebe a faixa seca que se forma atrás de uma cordilheira em relação ao vento úmido?",
+    "resposta": "Sombra de chuva"
+  },
+  {
+    "id": "geografia-fera-042",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que situação favorece a retenção de poluentes quando o ar perto do solo está mais frio que acima?",
+    "resposta": "Inversão térmica"
+  },
+  {
+    "id": "geografia-fera-043",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual linha une pontos de mesma pressão atmosférica em um mapa meteorológico?",
+    "resposta": "Isóbara"
+  },
+  {
+    "id": "geografia-fera-044",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a encosta voltada para o lado de onde sopra o vento predominante?",
+    "resposta": "Barlavento"
+  },
+  {
+    "id": "geografia-fera-045",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o desvio aparente de ventos e correntes causado pela rotação da Terra?",
+    "resposta": "Efeito Coriolis"
+  },
+  {
+    "id": "geografia-fera-046",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a chegada de água profunda e rica em nutrientes à superfície do mar?",
+    "resposta": "Ressurgência"
+  },
+  {
+    "id": "geografia-fera-047",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual oscilação costeira tem amplitude maior por ocorrer perto das luas nova e cheia?",
+    "resposta": "Maré de sizígia"
+  },
+  {
+    "id": "geografia-fera-048",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que estrutura coralínea em anel cerca uma laguna depois que a ilha central submerge?",
+    "resposta": "Atol"
+  },
+  {
+    "id": "geografia-fera-049",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a desembocadura em que água doce e salgada se misturam sob influência das marés?",
+    "resposta": "Estuário"
+  },
+  {
+    "id": "geografia-fera-050",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que termo descreve uma bacia cujos rios terminam no interior do continente, sem saída para o mar?",
+    "resposta": "Endorreica"
+  },
+  {
+    "id": "geografia-fera-051",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome da união física das áreas urbanizadas de municípios vizinhos?",
+    "resposta": "Conurbação"
+  },
+  {
+    "id": "geografia-fera-052",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual fenômeno descreve os deslocamentos cotidianos entre moradia e trabalho em municípios diferentes?",
+    "resposta": "Movimento pendular"
+  },
+  {
+    "id": "geografia-fera-053",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o sistema geográfico de cidades conectadas por fluxos de pessoas, bens e serviços?",
+    "resposta": "Rede urbana"
+  },
+  {
+    "id": "geografia-fera-054",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual estreito liga o Golfo Pérsico ao Golfo de Omã, entre a península Arábica e o Irã?",
+    "resposta": "Ormuz"
+  },
+  {
+    "id": "geografia-fera-055",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual estreito entre Sumatra e a península Malaia é uma rota entre os oceanos Índico e Pacífico?",
+    "resposta": "Malaca"
+  },
+  {
+    "id": "geografia-fera-056",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual estreito separa Djibuti do Iêmen e une o Mar Vermelho ao Golfo de Áden?",
+    "resposta": "Bab el-Mandeb"
+  },
+  {
+    "id": "geografia-fera-057",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual estreito fica ao sul do Mar de Mármara e dá acesso ao Egeu?",
+    "resposta": "Dardanelos"
+  },
+  {
+    "id": "geografia-fera-058",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual lago cambojano se expande quando o rio que o liga ao Mekong inverte seu curso na cheia?",
+    "resposta": "Tonlé Sap"
+  },
+  {
+    "id": "geografia-fera-059",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que rio atravessa a garganta de Batoka depois de despencar nas Cataratas Vitória?",
+    "resposta": "Zambeze"
+  },
+  {
+    "id": "geografia-fera-060",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual rio entra no Mar Cáspio por um grande delta depois de passar por Astracã?",
+    "resposta": "Volga"
+  },
+  {
+    "id": "geografia-fera-061",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual lago andino, dividido entre Peru e Bolívia, tem o rio Desaguadero como escoadouro?",
+    "resposta": "Titicaca"
+  },
+  {
+    "id": "geografia-fera-062",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que corpo d'água da Ásia Central recebia os rios Amu Dária e Syr Dária antes de sofrer forte retração?",
+    "resposta": "Mar de Aral"
+  },
+  {
+    "id": "geografia-fera-063",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual lago de água doce ocupa um longo vale tectônico entre Congo, Tanzânia, Burundi e Zâmbia?",
+    "resposta": "Tanganica"
+  },
+  {
+    "id": "geografia-fera-064",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "No sistema dos Grandes Lagos, qual tem a maior profundidade máxima?",
+    "resposta": "Lago Superior"
+  },
+  {
+    "id": "geografia-fera-065",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual dos cinco Grandes Lagos fica inteiro em território dos Estados Unidos?",
+    "resposta": "Lago Michigan"
+  },
+  {
+    "id": "geografia-fera-066",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual pico disputado por alpinistas na fronteira sino-paquistanesa é o segundo mais alto do planeta?",
+    "resposta": "K2"
+  },
+  {
+    "id": "geografia-fera-067",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual travessia marítima separa a Terra do Fogo da Península Antártica?",
+    "resposta": "Passagem de Drake"
+  },
+  {
+    "id": "geografia-fera-068",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que curso d'água cruza a linha do Equador duas vezes antes de chegar ao Atlântico africano?",
+    "resposta": "Rio Congo"
+  },
+  {
+    "id": "geografia-fera-069",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual rio atravessa Kiev e chega ao Mar Negro por um estuário que compartilha com o Bug Meridional?",
+    "resposta": "Dniepre"
+  },
+  {
+    "id": "geografia-fera-070",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que cadeia montanhosa forma parte do limite entre a Espanha e a França?",
+    "resposta": "Pireneus"
+  },
+  {
+    "id": "geografia-fera-071",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual deserto, cujo nome significa 'areias negras', ocupa grande parte do Turcomenistão?",
+    "resposta": "Karakum"
+  },
+  {
+    "id": "geografia-fera-072",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual planície salina do altiplano boliviano abriga uma ilha de cactos chamada Incahuasi?",
+    "resposta": "Salar de Uyuni"
+  },
+  {
+    "id": "geografia-fera-073",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a curva que liga pontos de igual profundidade em uma carta náutica?",
+    "resposta": "Isóbata"
+  },
+  {
+    "id": "geografia-fera-074",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país põe um mapa cor de cobre da própria ilha sobre dois ramos de oliveira na bandeira?",
+    "resposta": "Chipre"
+  },
+  {
+    "id": "geografia-fera-075",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país mediterrâneo traz a Cruz de Jorge no canto da sua bandeira branca e vermelha?",
+    "resposta": "Malta"
+  },
+  {
+    "id": "geografia-fera-076",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país do Himalaia traz um dragão branco sobre campos diagonais amarelo e laranja?",
+    "resposta": "Butão"
+  },
+  {
+    "id": "geografia-fera-077",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país põe uma estrela branca de doze pontas abaixo de uma faixa que simboliza o Equador?",
+    "resposta": "Nauru"
+  },
+  {
+    "id": "geografia-fera-078",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual ilha ao sul da Índia tem na bandeira um leão com espada ao lado de faixas verde e laranja?",
+    "resposta": "Sri Lanka"
+  },
+  {
+    "id": "geografia-fera-079",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país ocupa um enclave que fica completamente cercado pelo território sul-africano?",
+    "resposta": "Lesoto"
+  },
+  {
+    "id": "geografia-fera-080",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual república encravada no nordeste da Itália tem o Monte Titano como marco geográfico?",
+    "resposta": "San Marino"
+  },
+  {
+    "id": "geografia-fera-081",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual principado, entre Suíça e Áustria, só tem vizinhos que também não possuem litoral?",
+    "resposta": "Liechtenstein"
+  },
+  {
+    "id": "geografia-fera-082",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país centro-asiático, de capital Tashkent, só faz fronteira com países sem litoral?",
+    "resposta": "Uzbequistão"
+  },
+  {
+    "id": "geografia-fera-083",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual limite máximo, contado das linhas de base, a Convenção do Mar admite para o mar territorial?",
+    "resposta": "12 milhas náuticas"
+  },
+  {
+    "id": "geografia-fera-084",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Pela Convenção do Mar, qual é o limite geral da faixa costeira de direitos econômicos exclusivos?",
+    "resposta": "200 milhas náuticas"
+  },
+  {
+    "id": "geografia-fera-085",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual termo designa um território isolado da parte principal de seu Estado por território estrangeiro?",
+    "resposta": "Exclave"
+  },
+  {
+    "id": "geografia-fera-086",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que cidade do Benim é a capital oficial, embora o governo se concentre em Cotonou?",
+    "resposta": "Porto-Novo"
+  },
+  {
+    "id": "geografia-fera-087",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade da Tanzânia recebeu a função de capital que antes cabia a Dar es Salaam?",
+    "resposta": "Dodoma"
+  },
+  {
+    "id": "geografia-fera-088",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade se tornou a capital oficial da Costa do Marfim em 1983, no lugar de Abidjan?",
+    "resposta": "Yamoussoukro"
+  },
+  {
+    "id": "geografia-fera-089",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade planejada do centro da Nigéria substituiu Lagos como capital federal em 1991?",
+    "resposta": "Abuja"
+  },
+  {
+    "id": "geografia-fera-090",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Ásia Central é vizinha das montanhas Ala-Too e se chamava Frunze no período soviético?",
+    "resposta": "Bishkek"
+  },
+  {
+    "id": "geografia-fera-091",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Armênia cresceu perto da fortaleza de Erebuni e está na bacia do rio Hrazdan?",
+    "resposta": "Erevã (Yerevan)"
+  },
+  {
+    "id": "geografia-fera-092",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Geórgia é atravessada pelo rio Kura e tem nome ligado a águas quentes?",
+    "resposta": "Tbilisi"
+  },
+  {
+    "id": "geografia-fera-093",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital de um país do Cáucaso fica na península de Absheron, na margem do Cáspio?",
+    "resposta": "Baku"
+  },
+  {
+    "id": "geografia-fera-094",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Namíbia fica num planalto no interior do país, entre montanhas da região de Khomas?",
+    "resposta": "Windhoek"
+  },
+  {
+    "id": "geografia-fera-095",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital de Botsuana fica junto ao rio Notwane, perto da fronteira com a África do Sul?",
+    "resposta": "Gaborone"
+  },
+  {
+    "id": "geografia-fera-096",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital do Laos fica na margem do Mekong, diante da Tailândia?",
+    "resposta": "Vientiane"
+  },
+  {
+    "id": "geografia-fera-097",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Moldávia se estende às margens do rio Bîc, afluente do Dniestre?",
+    "resposta": "Chisinau"
+  },
+  {
+    "id": "geografia-fera-098",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual manguezal se estende pelo delta do Ganges, do Brahmaputra e do Meghna?",
+    "resposta": "Sundarbans"
+  },
+  {
+    "id": "geografia-fera-099",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual área costeira do norte europeu tem planícies de maré entre Países Baixos, Alemanha e Dinamarca?",
+    "resposta": "Mar de Wadden"
+  },
+  {
+    "id": "geografia-fera-100",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual parque andaluz protege pântanos perto da foz do rio Guadalquivir?",
+    "resposta": "Doñana"
+  },
+  {
+    "id": "geografia-fera-101",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que formação da Irlanda do Norte é conhecida pelas colunas de basalto de seção poligonal?",
+    "resposta": "Calçada dos Gigantes"
+  },
+  {
+    "id": "geografia-fera-102",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual geleira dá nome ao sítio dos Alpes suíços que também inclui a região de Jungfrau?",
+    "resposta": "Aletsch"
+  },
+  {
+    "id": "geografia-fera-103",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que enseada na costa oeste australiana é conhecida pelos estromatólitos de Hamelin Pool?",
+    "resposta": "Baía dos Tubarões"
+  },
+  {
+    "id": "geografia-fera-104",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que montanha submarina de topo achatado deve sua forma à antiga erosão por ondas, antes de afundar?",
+    "resposta": "Guyot"
+  },
+  {
+    "id": "geografia-fera-105",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que trecho inclinado do fundo oceânico faz a transição após a plataforma e antes do sopé continental?",
+    "resposta": "Talude"
+  },
+  {
+    "id": "geografia-fera-106",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a extensa superfície de baixo declive que recobre partes profundas do fundo marinho?",
+    "resposta": "Planície abissal"
+  },
+  {
+    "id": "geografia-fera-107",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual regime de Köppen recebe a sigla Csa e combina um verão quente e seco com chuvas no inverno?",
+    "resposta": "Clima mediterrâneo"
+  },
+  {
+    "id": "geografia-fera-108",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual regime de Köppen tem temperatura média abaixo de 0 °C até no mês mais quente?",
+    "resposta": "Clima glacial"
+  },
+  {
+    "id": "geografia-fera-109",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual faixa africana semiárida de transição separa o Saara das savanas ao sul?",
+    "resposta": "Sahel"
+  },
+  {
+    "id": "geografia-fera-110",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que formação vegetal de montanha se mantém úmida pelo contato frequente das copas com as nuvens?",
+    "resposta": "Floresta nebular"
+  },
+  {
+    "id": "geografia-fera-111",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o terreno que permanece congelado por pelo menos dois anos seguidos?",
+    "resposta": "Permafrost"
+  },
+  {
+    "id": "geografia-fera-112",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a formação costeira em que uma faixa de sedimentos une uma ilha ao continente?",
+    "resposta": "Tômbolo"
+  },
+  {
+    "id": "geografia-fera-113",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Na projeção de Mercator, em que região da Terra a ampliação das áreas fica mais intensa?",
+    "resposta": "Altas latitudes"
+  },
+  {
+    "id": "geografia-fera-114",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome da linha que separa o dia da noite na superfície do planeta em dado instante?",
+    "resposta": "Terminador"
+  },
+  {
+    "id": "geografia-fera-115",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual é a diferença horária teórica entre dois meridianos separados por quarenta e cinco graus?",
+    "resposta": "3 horas"
+  },
+  {
+    "id": "geografia-fera-116",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Quando uma cidade se espalha em direção a municípios periféricos, qual processo descreve essa expansão?",
+    "resposta": "Suburbanização"
+  },
+  {
+    "id": "geografia-fera-117",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual conceito relaciona a extensão de um território ao número de habitantes por unidade de área?",
+    "resposta": "Densidade demográfica"
+  },
+  {
+    "id": "geografia-fera-118",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual conceito reúne centros metropolitanos integrados por fluxos, como no corredor Tóquio–Osaka?",
+    "resposta": "Megalópole"
+  },
+  {
+    "id": "geografia-fera-119",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que processo se mede pelo aumento da proporção de habitantes que vivem em cidades?",
+    "resposta": "Urbanização"
+  },
+  {
+    "id": "geografia-fera-120",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Em uma pirâmide etária, que grupo é representado pelas barras no topo do gráfico?",
+    "resposta": "Pessoas idosas"
+  },
+  {
+    "id": "geografia-fera-121",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual medida calcula a diferença entre o número de pessoas que chegam e o das que deixam uma região?",
+    "resposta": "Saldo migratório"
+  },
+  {
+    "id": "geografia-fera-122",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que elemento do relevo delimita bacias vizinhas ao separar as direções do escoamento?",
+    "resposta": "Divisor de águas"
+  },
+  {
+    "id": "historia-fera-003",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da civilização hitita ficava perto da atual Boğazköy?",
+    "resposta": "Hatusa (Hattusa)"
+  },
+  {
+    "id": "historia-fera-004",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que acordo entre Ramsés II e Hatusil III tem versões em hieróglifos e em escrita cuneiforme?",
+    "resposta": "Tratado de Cades"
+  },
+  {
+    "id": "historia-fera-005",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "A que dinastia pertencia Dario I, que iniciou a construção de Persépolis?",
+    "resposta": "Aquemênida"
+  },
+  {
+    "id": "historia-fera-006",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Além do elamita e do persa antigo, qual língua aparece na inscrição trilíngue de Behistun?",
+    "resposta": "Babilônio"
+  },
+  {
+    "id": "historia-fera-007",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual soberano persa mandou registrar em um cilindro de argila sua entrada na Babilônia em 539 a.C.?",
+    "resposta": "Ciro II"
+  },
+  {
+    "id": "historia-fera-008",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em que língua foi escrita a maior parte da correspondência diplomática encontrada em Tell el-Amarna?",
+    "resposta": "Acádio"
+  },
+  {
+    "id": "historia-fera-009",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual faraó transferiu a corte egípcia para o local hoje conhecido como Tell el-Amarna?",
+    "resposta": "Akhenaton"
+  },
+  {
+    "id": "historia-fera-010",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual artefato retirado de um naufrágio perto de uma ilha grega usava engrenagens para prever eclipses?",
+    "resposta": "Mecanismo de Anticítera"
+  },
+  {
+    "id": "historia-fera-011",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual arquiteto britânico participou da decifração da escrita Linear B em 1952?",
+    "resposta": "Michael Ventris"
+  },
+  {
+    "id": "historia-fera-012",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que nome recebe a entrada monumental da cidadela de Micenas, com dois felinos sobre o lintel?",
+    "resposta": "Porta dos Leões"
+  },
+  {
+    "id": "historia-fera-013",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que cacos de cerâmica serviam de cédula no procedimento ateniense de banimento?",
+    "resposta": "Óstracos"
+  },
+  {
+    "id": "historia-fera-014",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade-estado liderou a Liga de Delos e recebeu seu tesouro em 454 a.C.?",
+    "resposta": "Atenas"
+  },
+  {
+    "id": "historia-fera-015",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual compilação tradicionalmente datada do século V a.C. marcou a publicação das primeiras leis de Roma?",
+    "resposta": "Doze Tábuas"
+  },
+  {
+    "id": "historia-fera-016",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual estrada romana foi aberta em 312 a.C. para ligar Roma a Cápua?",
+    "resposta": "Via Ápia"
+  },
+  {
+    "id": "historia-fera-017",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Quem enviou a Sulpícia Lepidina o convite de aniversário preservado numa tabuinha de Vindolanda?",
+    "resposta": "Cláudia Severa"
+  },
+  {
+    "id": "historia-fera-018",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que altar romano foi consagrado em 9 a.C. para celebrar a paz do principado?",
+    "resposta": "Ara Pacis"
+  },
+  {
+    "id": "historia-fera-019",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o conjunto de compilações jurídicas encomendadas por Justiniano no século VI?",
+    "resposta": "Corpus Juris Civilis"
+  },
+  {
+    "id": "historia-fera-020",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual imperatriz aparece em um mosaico de São Vital de Ravena diante do painel de Justiniano?",
+    "resposta": "Teodora"
+  },
+  {
+    "id": "historia-fera-021",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade pré-cerâmica do vale do Supe deixou plataformas monumentais na costa andina?",
+    "resposta": "Caral"
+  },
+  {
+    "id": "historia-fera-022",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade foi a capital de barro do reino chimú, perto da atual Trujillo?",
+    "resposta": "Chan Chan"
+  },
+  {
+    "id": "historia-fera-023",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual centro cerimonial pré-incaico abriga a Porta do Sol, perto do lago Titicaca?",
+    "resposta": "Tiwanaku"
+  },
+  {
+    "id": "historia-fera-024",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante maia foi sepultado no Templo das Inscrições, em Palenque?",
+    "resposta": "K'inich Janaab' Pakal"
+  },
+  {
+    "id": "historia-fera-025",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que civilização mesoamericana produziu as cabeças colossais de basalto de San Lorenzo?",
+    "resposta": "Olmeca"
+  },
+  {
+    "id": "historia-fera-026",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual povo fundou Monte Albán, centro político dos Vales Centrais de Oaxaca?",
+    "resposta": "Zapotecas"
+  },
+  {
+    "id": "historia-fera-027",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cultura norte-americana ergueu os grandes montes de terra de Cahokia?",
+    "resposta": "Mississipiana"
+  },
+  {
+    "id": "historia-fera-028",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade pré-colonial africana, célebre pelas muralhas sem argamassa, deu nome a um país moderno?",
+    "resposta": "Grande Zimbábue"
+  },
+  {
+    "id": "historia-fera-029",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino africano teve Napata e Meroé como centros políticos?",
+    "resposta": "Cuxe (Kush)"
+  },
+  {
+    "id": "historia-fera-030",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino africano erguia estelas monumentais e emitiu moedas com o nome de Ezana?",
+    "resposta": "Axum (Aksum)"
+  },
+  {
+    "id": "historia-fera-031",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei da dinastia Zagwe dá nome ao conjunto de igrejas etíopes escavadas na rocha?",
+    "resposta": "Lalibela"
+  },
+  {
+    "id": "historia-fera-032",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sultanato suaíli tinha o complexo palaciano de Husuni Kubwa no século XIV?",
+    "resposta": "Quíloa (Kilwa)"
+  },
+  {
+    "id": "historia-fera-033",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino da região do Limpopo deixou um rinoceronte revestido de ouro como vestígio da sua elite?",
+    "resposta": "Mapungubwe"
+  },
+  {
+    "id": "historia-fera-034",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dinastia governou a partir do complexo de ilhotas artificiais de Nan Madol?",
+    "resposta": "Saudeleur"
+  },
+  {
+    "id": "historia-fera-035",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Como se chamam as plataformas cerimoniais sobre as quais eram instalados moais de Rapa Nui?",
+    "resposta": "Ahu"
+  },
+  {
+    "id": "historia-fera-036",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei subiu ao trono de Bagan em 1044 e expandiu o primeiro grande reino birmanês daquela cidade?",
+    "resposta": "Anawrahta"
+  },
+  {
+    "id": "historia-fera-037",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei do Império Khmer mandou erguer o templo Bayon no centro de Angkor Thom?",
+    "resposta": "Jayavarman VII"
+  },
+  {
+    "id": "historia-fera-038",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual capital do Sião caiu em 1767 e foi sucedida pela sede do governo em Thonburi?",
+    "resposta": "Ayutthaya"
+  },
+  {
+    "id": "historia-fera-039",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dinastia javanesa patrocinou a construção do monumento budista de Borobudur?",
+    "resposta": "Sailendra"
+  },
+  {
+    "id": "historia-fera-040",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "A que reino pertencia o conjunto de santuários de Mỹ Sơn, construído no atual Vietnã?",
+    "resposta": "Champa"
+  },
+  {
+    "id": "historia-fera-041",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade harapiana na ilha de Khadir possuía um sistema elaborado de reservatórios?",
+    "resposta": "Dholavira"
+  },
+  {
+    "id": "historia-fera-042",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em qual universidade monástica na atual Índia o peregrino Xuanzang estudou no século VII?",
+    "resposta": "Nalanda"
+  },
+  {
+    "id": "historia-fera-043",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino coreano se aliou à dinastia Tang e unificou grande parte da península no século VII?",
+    "resposta": "Silla"
+  },
+  {
+    "id": "historia-fera-044",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que castelo japonês ficou conhecido como Garça Branca pelo aspecto de suas fachadas?",
+    "resposta": "Himeji"
+  },
+  {
+    "id": "historia-fera-045",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reino deixou os castelos fortificados chamados gusuku nas ilhas do atual arquipélago de Okinawa?",
+    "resposta": "Ryukyu"
+  },
+  {
+    "id": "historia-fera-046",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em que complexo budista foi encontrada a célebre biblioteca selada de Dunhuang?",
+    "resposta": "Cavernas de Mogao"
+  },
+  {
+    "id": "historia-fera-047",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual soberano foi sepultado no complexo funerário que reúne o Exército de Terracota?",
+    "resposta": "Qin Shi Huang"
+  },
+  {
+    "id": "historia-fera-048",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade inglesa abrigou o centro do reino nórdico chamado Jórvík?",
+    "resposta": "York"
+  },
+  {
+    "id": "historia-fera-049",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei ostrogodo mandou erguer o mausoléu de cúpula monolítica preservado em Ravena?",
+    "resposta": "Teodorico"
+  },
+  {
+    "id": "historia-fera-050",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual califa abássida fundou a Cidade Redonda de Bagdá em 762?",
+    "resposta": "Almançor (Al-Mansur)"
+  },
+  {
+    "id": "historia-fera-051",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual califa omíada mandou construir a Cúpula da Rocha em Jerusalém no fim do século VII?",
+    "resposta": "Abd al-Malik"
+  },
+  {
+    "id": "historia-fera-052",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante do Império do Mali realizou a célebre peregrinação ao Cairo e a Meca em 1324?",
+    "resposta": "Mansa Musa"
+  },
+  {
+    "id": "historia-fera-053",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante assumiu o Império Songai em 1493 e estabeleceu uma nova dinastia?",
+    "resposta": "Ásquia Maomé I"
+  },
+  {
+    "id": "historia-fera-054",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual irmandade de cidades mercantes do norte europeu tinha Lübeck como seu principal centro?",
+    "resposta": "Liga Hanseática"
+  },
+  {
+    "id": "historia-fera-055",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual ordem religiosa adotou a Carta de Caridade para organizar seus mosteiros a partir de Cîteaux?",
+    "resposta": "Cisterciense"
+  },
+  {
+    "id": "historia-fera-056",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual mulher foi rainha consorte dos franceses com Luís VII e dos ingleses com Henrique II?",
+    "resposta": "Leonor da Aquitânia"
+  },
+  {
+    "id": "historia-fera-057",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dirigente veneziano chegou a Constantinopla com a Quarta Cruzada?",
+    "resposta": "Enrico Dandolo"
+  },
+  {
+    "id": "historia-fera-058",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual monarca escocês venceu em Bannockburn em 1314 e consolidou seu reinado?",
+    "resposta": "Roberto Bruce"
+  },
+  {
+    "id": "historia-fera-059",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual aliança dinástica de 1397 reuniu as coroas da Dinamarca, da Noruega e da Suécia?",
+    "resposta": "União de Kalmar"
+  },
+  {
+    "id": "historia-fera-060",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei húngaro do século XV reuniu em Buda uma célebre biblioteca de manuscritos renascentistas?",
+    "resposta": "Matias Corvino"
+  },
+  {
+    "id": "historia-fera-061",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual soberana polonesa se casou em 1386 com o grão-duque lituano Jogaila?",
+    "resposta": "Jadwiga"
+  },
+  {
+    "id": "historia-fera-062",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dinastia assumiu o trono inglês depois da vitória de Henrique VII em Bosworth?",
+    "resposta": "Tudor"
+  },
+  {
+    "id": "historia-fera-063",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual reformador religioso de Zurique participou do Colóquio de Marburgo em 1529?",
+    "resposta": "Ulrico Zuínglio"
+  },
+  {
+    "id": "historia-fera-064",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual acordo de 1555 permitiu aos príncipes do Sacro Império escolher entre luteranismo e catolicismo?",
+    "resposta": "Paz de Augsburgo"
+  },
+  {
+    "id": "historia-fera-065",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual acordo de janeiro de 1648 levou a Espanha a reconhecer a independência das Províncias Unidas?",
+    "resposta": "Tratado de Münster"
+  },
+  {
+    "id": "historia-fera-066",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual revolta dos Países Baixos teve Guilherme de Orange como um dos líderes mais conhecidos?",
+    "resposta": "Guerra dos Oitenta Anos"
+  },
+  {
+    "id": "historia-fera-067",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Quais soberanos se casaram em 1469, aproximando os tronos de Castela e Aragão?",
+    "resposta": "Isabel e Fernando"
+  },
+  {
+    "id": "historia-fera-068",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rei da Suécia apoiou a fundação do Banco de Estocolmo por Johan Palmstruch em 1656?",
+    "resposta": "Carlos X Gustavo"
+  },
+  {
+    "id": "historia-fera-069",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual soberano russo fundou São Petersburgo em 1703?",
+    "resposta": "Pedro, o Grande"
+  },
+  {
+    "id": "historia-fera-070",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual rebelião de 1825 na Rússia tomou o nome do mês em que ocorreu?",
+    "resposta": "Revolta Dezembrista"
+  },
+  {
+    "id": "historia-fera-071",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder da Prússia conduziu as negociações que culminaram na unificação alemã em 1871?",
+    "resposta": "Otto von Bismarck"
+  },
+  {
+    "id": "historia-fera-072",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual pacto aduaneiro iniciado em 1834 uniu a Prússia a vários outros Estados de língua alemã?",
+    "resposta": "Zollverein"
+  },
+  {
+    "id": "historia-fera-073",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual príncipe austríaco presidiu o encontro de 1814–1815 que redesenhou a Europa pós-napoleônica?",
+    "resposta": "Metternich"
+  },
+  {
+    "id": "historia-fera-074",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual documento de 1689 limitou a Coroa inglesa e fortaleceu as prerrogativas do Parlamento?",
+    "resposta": "Bill of Rights"
+  },
+  {
+    "id": "historia-fera-075",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual monarca português fundou a Casa de Bragança no trono após a Restauração de 1640?",
+    "resposta": "Dom João IV"
+  },
+  {
+    "id": "historia-fera-076",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual regime de cinco dirigentes sucedeu a Convenção Nacional em 1795 na França?",
+    "resposta": "Diretório"
+  },
+  {
+    "id": "historia-fera-077",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sucessor de Vítor Emanuel II reinava na Itália quando foi assinado o Tratado da Tríplice Aliança?",
+    "resposta": "Humberto I"
+  },
+  {
+    "id": "historia-fera-078",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual imperador decretou a emancipação dos servos russos em 1861?",
+    "resposta": "Alexandre II"
+  },
+  {
+    "id": "historia-fera-079",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual carta de 1839 inaugurou o período otomano de reformas conhecido como Tanzimat?",
+    "resposta": "Édito de Gülhane"
+  },
+  {
+    "id": "historia-fera-080",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sultão otomano inaugurou o período constitucional com a carta de 1876?",
+    "resposta": "Abdulamide II"
+  },
+  {
+    "id": "historia-fera-081",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual era japonesa começou com a restauração do poder imperial em 1868?",
+    "resposta": "Meiji"
+  },
+  {
+    "id": "historia-fera-082",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual acordo de 1854 negociado por Matthew Perry assegurou a abertura de dois portos japoneses?",
+    "resposta": "Convenção de Kanagawa"
+  },
+  {
+    "id": "historia-fera-083",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dirigente vietnamita leu em Hanói a declaração de independência de setembro de 1945?",
+    "resposta": "Ho Chi Minh"
+  },
+  {
+    "id": "historia-fera-084",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual diplomata apresentou em 1947 o plano americano de recuperação econômica europeia?",
+    "resposta": "George Marshall"
+  },
+  {
+    "id": "historia-fera-085",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em que cidade se realizou em 1955 a conferência afro-asiática associada ao não alinhamento?",
+    "resposta": "Bandung"
+  },
+  {
+    "id": "historia-fera-086",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade sediou, em 1961, a primeira cúpula formal dos não alinhados?",
+    "resposta": "Belgrado"
+  },
+  {
+    "id": "historia-fera-087",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual primeiro-ministro indiano assinou com Zhou Enlai o acordo que enunciou o Panchsheel em 1954?",
+    "resposta": "Jawaharlal Nehru"
+  },
+  {
+    "id": "historia-fera-088",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual presidente egípcio anunciou a nacionalização da Companhia do Canal de Suez em 1956?",
+    "resposta": "Gamal Abdel Nasser"
+  },
+  {
+    "id": "historia-fera-089",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual liderança guarani simbolizou a resistência à transferência dos Sete Povos das Missões?",
+    "resposta": "Sepé Tiaraju"
+  },
+  {
+    "id": "historia-fera-090",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual revolta do início do século XVIII opôs senhores de Olinda a comerciantes do Recife?",
+    "resposta": "Guerra dos Mascates"
+  },
+  {
+    "id": "historia-fera-091",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder da Confederação do Equador havia redigido o jornal Typhis Pernambucano?",
+    "resposta": "Frei Caneca"
+  },
+  {
+    "id": "historia-fera-092",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual revolta levou seus participantes ao governo da província do Grão-Pará em 1835?",
+    "resposta": "Cabanagem"
+  },
+  {
+    "id": "historia-fera-093",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual médico liderou a revolta que proclamou uma república provisória em Salvador em 1837?",
+    "resposta": "Francisco Sabino"
+  },
+  {
+    "id": "historia-fera-094",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder da Balaiada reuniu pessoas escravizadas e fugitivas em uma comunidade no Maranhão?",
+    "resposta": "Cosme Bento"
+  },
+  {
+    "id": "historia-fera-095",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual levante de 1835 em Salvador foi organizado principalmente por africanos muçulmanos?",
+    "resposta": "Revolta dos Malês"
+  },
+  {
+    "id": "historia-fera-096",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual norma imperial de 1850 proibiu, em regra, a aquisição gratuita de imóveis devolutos?",
+    "resposta": "Lei de Terras"
+  },
+  {
+    "id": "historia-fera-097",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual medida de 1844 elevou os impostos de importação e ficou conhecida pelo nome do ministro da Fazenda?",
+    "resposta": "Tarifa Alves Branco"
+  },
+  {
+    "id": "historia-fera-098",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual empresário obteve a concessão da ferrovia inaugurada em 1854 entre o litoral fluminense e Fragoso?",
+    "resposta": "Barão de Mauá"
+  },
+  {
+    "id": "historia-fera-099",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual acordo entre três estados, firmado em 1906, propôs comprar excedentes para sustentar o preço do café?",
+    "resposta": "Convênio de Taubaté"
+  },
+  {
+    "id": "historia-fera-100",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Em qual movimento rural de 1912 a 1916 o monge José Maria foi uma liderança inicial?",
+    "resposta": "Contestado"
+  },
+  {
+    "id": "historia-fera-101",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual levante cearense de 1914 pôs fim ao governo estadual de Franco Rabelo?",
+    "resposta": "Sedição de Juazeiro"
+  },
+  {
+    "id": "historia-fera-102",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual presidente brasileiro criou a rede de Escolas de Aprendizes Artífices em 1909?",
+    "resposta": "Nilo Peçanha"
+  },
+  {
+    "id": "historia-fera-103",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual legislação imperial de 1885 ficou conhecida pelo critério etário que usava para conceder alforrias?",
+    "resposta": "Lei dos Sexagenários"
+  },
+  {
+    "id": "historia-fera-104",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual pintora entregou Abaporu como presente em 1928, inspirando o movimento antropofágico?",
+    "resposta": "Tarsila do Amaral"
+  },
+  {
+    "id": "historia-fera-105",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual povoado industrial criado às margens do Tapajós em 1928 tentou produzir látex para uma montadora?",
+    "resposta": "Fordlândia"
+  },
+  {
+    "id": "historia-fera-106",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sigla identificava o órgão que centralizou propaganda e censura no Estado Novo a partir de 1939?",
+    "resposta": "DIP"
+  },
+  {
+    "id": "historia-fera-107",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual sigla identificava o serviço federal de patrimônio dirigido inicialmente por Rodrigo Melo Franco?",
+    "resposta": "SPHAN"
+  },
+  {
+    "id": "historia-fera-108",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Como eram chamadas as mobilizações em que seringueiros impediam pacificamente a derrubada da floresta?",
+    "resposta": "Empates"
+  },
+  {
+    "id": "historia-fera-109",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Quais painéis de Portinari, instalados na sede da ONU, representam dois temas opostos?",
+    "resposta": "Guerra e Paz"
+  },
+  {
+    "id": "historia-fera-110",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual documento assinado em 1777 redefiniu fronteiras coloniais após a ocupação espanhola de Santa Catarina?",
+    "resposta": "Tratado de Santo Ildefonso"
+  },
+  {
+    "id": "historia-fera-111",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que empresa pública criada em 1941 tornou Volta Redonda um centro da indústria de aço?",
+    "resposta": "Companhia Siderúrgica Nacional"
+  },
+  {
+    "id": "historia-fera-112",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder proclamou a independência do Haiti em 1804 e foi coroado imperador no mesmo ano?",
+    "resposta": "Jean-Jacques Dessalines"
+  },
+  {
+    "id": "historia-fera-113",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual liderança promulgou a Constituição de São Domingos em 1801, antes da independência haitiana?",
+    "resposta": "Toussaint Louverture"
+  },
+  {
+    "id": "historia-fera-114",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual documento de 1821 propôs independência, religião e união como garantias na emancipação mexicana?",
+    "resposta": "Plano de Iguala"
+  },
+  {
+    "id": "historia-fera-115",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual documento de 1910 convocou a insurreição de Francisco Madero contra Porfirio Díaz?",
+    "resposta": "Plano de San Luis"
+  },
+  {
+    "id": "historia-fera-116",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual escritor que viria a presidir a Argentina publicou Facundo em 1845?",
+    "resposta": "Domingo F. Sarmiento"
+  },
+  {
+    "id": "historia-fera-117",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual assembleia aprovou a constituição de 1821 que estruturou a Grã-Colômbia?",
+    "resposta": "Congresso de Cúcuta"
+  },
+  {
+    "id": "historia-fera-118",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Que documento de 1813 defendia uma federação e orientava os delegados da Banda Oriental?",
+    "resposta": "Instruções do Ano XIII"
+  },
+  {
+    "id": "historia-fera-119",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante liderou a criação da Confederação Peru-Boliviana em 1836?",
+    "resposta": "Andrés de Santa Cruz"
+  },
+  {
+    "id": "historia-fera-120",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual dirigente da Revolução Liberal de 1895 impulsionou a ferrovia entre Quito e Guayaquil?",
+    "resposta": "Eloy Alfaro"
+  },
+  {
+    "id": "historia-fera-121",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual governante paraguaio de 1814 a 1840 ficou conhecido como El Supremo?",
+    "resposta": "José Gaspar Francia"
+  },
+  {
+    "id": "historia-fera-122",
+    "tema": "historia",
+    "nivel": "fera",
+    "pergunta": "Qual líder da independência sul-americana organizou a travessia dos Andes em direção ao Chile em 1817?",
+    "resposta": "José de San Martín"
+  },
+  {
+    "id": "portugues-fera-003",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que classificação recebe a construção impessoal 'Havia bilhetes na gaveta' na análise sintática?",
+    "resposta": "Oração sem sujeito"
+  },
+  {
+    "id": "portugues-fera-004",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Consertaram o portão', sem saber quem fez o serviço, como se classifica o sujeito?",
+    "resposta": "Indeterminado"
+  },
+  {
+    "id": "portugues-fera-005",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Fala-se de mudanças no bairro', que função o 'se' exerce?",
+    "resposta": "Índice de indeterminação"
+  },
+  {
+    "id": "portugues-fera-006",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'A novidade surpreendeu a todos', que tipo de complemento é 'a todos'?",
+    "resposta": "Objeto direto preposicionado"
+  },
+  {
+    "id": "portugues-fera-007",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função tem 'aos colegas' em 'Aos colegas, não lhes revelei o segredo', com o pronome de retomada?",
+    "resposta": "Objeto indireto pleonástico"
+  },
+  {
+    "id": "portugues-fera-008",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função exerce 'de descanso' em 'A necessidade de descanso era evidente'?",
+    "resposta": "Complemento nominal"
+  },
+  {
+    "id": "portugues-fera-009",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'A carta de Elisa sumiu', que função tem o termo que indica a autora?",
+    "resposta": "Adjunto adnominal"
+  },
+  {
+    "id": "portugues-fera-010",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Quebrou o lacre com uma moeda', qual é o valor semântico da locução final?",
+    "resposta": "Instrumento"
+  },
+  {
+    "id": "portugues-fera-011",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual termo sintático é 'aliviada' em 'Sofia voltou aliviada da consulta'?",
+    "resposta": "Predicativo do sujeito"
+  },
+  {
+    "id": "portugues-fera-012",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função tem 'útil' em 'O júri considerou útil a proposta'?",
+    "resposta": "Predicativo do objeto"
+  },
+  {
+    "id": "portugues-fera-013",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual função tem 'pela comissão' em 'O texto foi revisado pela comissão'?",
+    "resposta": "Agente da passiva"
+  },
+  {
+    "id": "portugues-fera-014",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é a função de 'a capital federal' em 'Brasília, a capital federal, fica no Planalto Central'?",
+    "resposta": "Aposto explicativo"
+  },
+  {
+    "id": "portugues-fera-015",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Este é o bairro em que cresci', que função tem o relativo junto da preposição?",
+    "resposta": "Adjunto adverbial de lugar"
+  },
+  {
+    "id": "portugues-fera-016",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função tem o 'que' em 'A chave que sumiu era nova'?",
+    "resposta": "Sujeito"
+  },
+  {
+    "id": "portugues-fera-017",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação semântica 'ainda que' estabelece em 'Irei, ainda que chova'?",
+    "resposta": "Concessão"
+  },
+  {
+    "id": "portugues-fera-018",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'à medida que' expressa em 'A fila crescia à medida que anoitecia'?",
+    "resposta": "Proporção"
+  },
+  {
+    "id": "portugues-fera-019",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'conforme' estabelece em 'Montei a estante conforme o manual orientava'?",
+    "resposta": "Conformidade"
+  },
+  {
+    "id": "portugues-fera-020",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'para que' expressa em 'Anotei o código para que você o guardasse'?",
+    "resposta": "Finalidade"
+  },
+  {
+    "id": "portugues-fera-021",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'tanto que' estabelece em 'Ventou tanto que o toldo caiu'?",
+    "resposta": "Consequência"
+  },
+  {
+    "id": "portugues-fera-022",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Já que o ônibus atrasou, iremos a pé', que relação liga as orações?",
+    "resposta": "Causa"
+  },
+  {
+    "id": "portugues-fera-023",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relação 'contanto que' expressa em 'Empresto a bicicleta contanto que você a devolva'?",
+    "resposta": "Condição"
+  },
+  {
+    "id": "portugues-fera-024",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se classifica a oração iniciada por 'logo' em 'O prazo acabou, logo encerraremos as inscrições'?",
+    "resposta": "Coordenada sindética conclusiva"
+  },
+  {
+    "id": "portugues-fera-025",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se classifica a oração iniciada por 'mas' em 'Cheguei cedo, mas perdi a senha'?",
+    "resposta": "Coordenada sindética adversativa"
+  },
+  {
+    "id": "portugues-fera-026",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Desejo que você melhore', qual é o tipo de oração iniciada pela conjunção integrante?",
+    "resposta": "Substantiva objetiva direta"
+  },
+  {
+    "id": "portugues-fera-027",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'É provável que ela volte cedo', que tipo de oração é 'que ela volte cedo'?",
+    "resposta": "Subordinada substantiva subjetiva"
+  },
+  {
+    "id": "portugues-fera-028",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Meu receio é que a tinta manche', que tipo de oração é 'que a tinta manche'?",
+    "resposta": "Subordinada substantiva predicativa"
+  },
+  {
+    "id": "portugues-fera-029",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Só peço isto: que me avisem', qual é o tipo de oração após os dois-pontos?",
+    "resposta": "Subordinada substantiva apositiva"
+  },
+  {
+    "id": "portugues-fera-030",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Insisto em que leiam o aviso', que tipo de oração começa na preposição?",
+    "resposta": "Substantiva objetiva indireta"
+  },
+  {
+    "id": "portugues-fera-031",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se classifica a oração entre vírgulas em 'A diretora, que chegou cedo, abriu as janelas'?",
+    "resposta": "Subordinada adjetiva explicativa"
+  },
+  {
+    "id": "portugues-fera-032",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que tipo de oração é 'que têm rachaduras' em 'As telhas que têm rachaduras serão retiradas'?",
+    "resposta": "Subordinada adjetiva restritiva"
+  },
+  {
+    "id": "portugues-fera-033",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Encerrada a reunião, todos saíram', em que forma nominal está o primeiro verbo?",
+    "resposta": "Particípio"
+  },
+  {
+    "id": "portugues-fera-034",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'É preciso levar documentos', em que forma nominal está o verbo da ação exigida?",
+    "resposta": "Infinitivo"
+  },
+  {
+    "id": "portugues-fera-035",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é a voz verbal em 'Os vizinhos se cumprimentaram' quando cada um cumprimenta o outro?",
+    "resposta": "Reflexiva recíproca"
+  },
+  {
+    "id": "portugues-fera-036",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é a voz verbal em 'Alugam-se salas comerciais', em que o verbo concorda com 'salas'?",
+    "resposta": "Passiva sintética"
+  },
+  {
+    "id": "portugues-fera-037",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que posição ocupa o pronome átono em 'O gerente não me avisou'?",
+    "resposta": "Próclise"
+  },
+  {
+    "id": "portugues-fera-038",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chama a colocação pronominal presente em 'Entregar-lhe-ei o formulário'?",
+    "resposta": "Mesóclise"
+  },
+  {
+    "id": "portugues-fera-039",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Avisaram-me sobre o atraso', qual é a posição do pronome átono?",
+    "resposta": "Ênclise"
+  },
+  {
+    "id": "portugues-fera-040",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma da primeira pessoa do singular completa 'Se eu ___ o acordo, aviso', com o verbo 'rever'?",
+    "resposta": "Revir"
+  },
+  {
+    "id": "portugues-fera-041",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma de 'intervir' completa 'Quando ela ___ na discussão, nos conte'?",
+    "resposta": "Intervier"
+  },
+  {
+    "id": "portugues-fera-042",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma de 'manter' completa 'Se nós ___ a calma amanhã, resolveremos tudo'?",
+    "resposta": "Mantivermos"
+  },
+  {
+    "id": "portugues-fera-043",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Com que forma de 'mediar' se completa 'Normalmente eu ___ as reuniões do grupo'?",
+    "resposta": "Medeio"
+  },
+  {
+    "id": "portugues-fera-044",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Com que forma se completa 'Quando ele ___ o sinal, avise', usando o verbo 'ver'?",
+    "resposta": "Vir"
+  },
+  {
+    "id": "portugues-fera-045",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como completar, com uma forma de 'fazer', a frase formal '___ dois meses que o relógio parou'?",
+    "resposta": "Faz"
+  },
+  {
+    "id": "portugues-fera-046",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma de 'haver' completa 'Ontem ___ problemas no portão' no padrão formal?",
+    "resposta": "Houve"
+  },
+  {
+    "id": "portugues-fera-047",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'A turma precisa de apoio', qual é a transitividade do verbo?",
+    "resposta": "Transitivo indireto"
+  },
+  {
+    "id": "portugues-fera-048",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'O leite ficou azedo', como se classifica o termo 'ficou' por sua função na frase?",
+    "resposta": "Verbo de ligação"
+  },
+  {
+    "id": "portugues-fera-049",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chama o processo que juntou 'plano' e 'alto' alterando a forma de um dos termos?",
+    "resposta": "Composição por aglutinação"
+  },
+  {
+    "id": "portugues-fera-050",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual processo de formação explica o substantivo 'pesca' quando derivado de 'pescar'?",
+    "resposta": "Derivação regressiva"
+  },
+  {
+    "id": "portugues-fera-051",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual processo forma 'envelhecer' pela adição simultânea de prefixo e sufixo a 'velho'?",
+    "resposta": "Derivação parassintética"
+  },
+  {
+    "id": "portugues-fera-052",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que processo ocorre quando 'sim' funciona como substantivo em 'O sim dela me surpreendeu'?",
+    "resposta": "Derivação imprópria"
+  },
+  {
+    "id": "portugues-fera-053",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual processo de formação junta 'passa' e 'tempo' sem suprimir nenhum som?",
+    "resposta": "Composição por justaposição"
+  },
+  {
+    "id": "portugues-fera-054",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que função tem o 's' final em 'meninas', na análise da estrutura da palavra?",
+    "resposta": "Desinência de número"
+  },
+  {
+    "id": "portugues-fera-055",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Na palavra 'lavávamos', em que modo e tempo está o verbo?",
+    "resposta": "Pretérito imperfeito do indicativo"
+  },
+  {
+    "id": "portugues-fera-056",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é o modo verbal de 'partisse' em 'Se ele partisse cedo, evitaria o trânsito'?",
+    "resposta": "Subjuntivo"
+  },
+  {
+    "id": "portugues-fera-057",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que tipo de numeral é 'quíntuplo', que expressa cinco vezes uma quantidade?",
+    "resposta": "Multiplicativo"
+  },
+  {
+    "id": "portugues-fera-058",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual gentílico se aplica a quem nasce em São Luís, capital do Maranhão?",
+    "resposta": "Ludovicense"
+  },
+  {
+    "id": "portugues-fera-059",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que termo nomeia o sentido figurado de uma palavra, em oposição ao seu sentido literal?",
+    "resposta": "Conotação"
+  },
+  {
+    "id": "portugues-fera-060",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chama a relação entre sentidos diferentes, mas ligados, de um mesmo vocábulo?",
+    "resposta": "Polissemia"
+  },
+  {
+    "id": "portugues-fera-061",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual relação semântica tem 'animal' com 'cavalo', considerando o primeiro como termo geral?",
+    "resposta": "Hiperonímia"
+  },
+  {
+    "id": "portugues-fera-062",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chamam vocábulos de forma e pronúncia parecidas, como 'tráfego' e 'tráfico'?",
+    "resposta": "Parônimos"
+  },
+  {
+    "id": "portugues-fera-063",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual é a relação entre 'cela' e 'sela' quanto à pronúncia?",
+    "resposta": "Homofonia"
+  },
+  {
+    "id": "portugues-fera-064",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual conectivo iniciado por E completa '___ haja neblina, o voo está mantido', com valor concessivo?",
+    "resposta": "Embora"
+  },
+  {
+    "id": "portugues-fera-065",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que forma completa 'Estas são tarefas ___ quais me refiro', com a contração exigida?",
+    "resposta": "Às"
+  },
+  {
+    "id": "portugues-fera-066",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que relativo composto, com a preposição exigida, completa 'Esta é a regra ___ me referi ontem'?",
+    "resposta": "À qual"
+  },
+  {
+    "id": "portugues-fera-067",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Pela norma-padrão, que forma completa 'Voltaremos ___ meia-noite'?",
+    "resposta": "À"
+  },
+  {
+    "id": "portugues-fera-068",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que forma completa 'Não entendi o ___ do atraso', usando o substantivo da expressão interrogativa?",
+    "resposta": "Porquê"
+  },
+  {
+    "id": "portugues-fera-069",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual forma interrogativa completa 'Você desistiu ___', com a pausa imediatamente depois?",
+    "resposta": "Por quê"
+  },
+  {
+    "id": "portugues-fera-070",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual particípio de 'eleger' completa 'A nova diretora foi ___ pelos conselheiros'?",
+    "resposta": "Eleita"
+  },
+  {
+    "id": "portugues-fera-071",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual verbo com SS significa indenizar outra pessoa pelo prejuízo que sofreu?",
+    "resposta": "Ressarcir"
+  },
+  {
+    "id": "portugues-fera-072",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual substantivo iniciado em C e escrito com SS designa a transferência de um direito?",
+    "resposta": "Cessão"
+  },
+  {
+    "id": "portugues-fera-073",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual verbo grafado com SC significa cancelar um contrato antes do fim da vigência?",
+    "resposta": "Rescindir"
+  },
+  {
+    "id": "portugues-fera-074",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual verbo de oito letras, grafado com C antes de I, descreve o brilho intermitente das estrelas?",
+    "resposta": "Cintilar"
+  },
+  {
+    "id": "portugues-fera-075",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que verbo iniciado por D, com SC, se opõe a aumentar em 'O volume do rio começou a ___'?",
+    "resposta": "Decrescer"
+  },
+  {
+    "id": "portugues-fera-076",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual adjetivo com X indica alguém que está fora de si por alegria muito intensa?",
+    "resposta": "Extasiado"
+  },
+  {
+    "id": "portugues-fera-077",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que substantivo com CH designa uma dificuldade que impede a realização de algo?",
+    "resposta": "Empecilho"
+  },
+  {
+    "id": "portugues-fera-078",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual a grafia do adjetivo para quem se opõe à discriminação racial, com prefixo terminado em I?",
+    "resposta": "Antirracista"
+  },
+  {
+    "id": "portugues-fera-079",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual a grafia da etapa preliminar de uma pesquisa, com prefixo tônico que indica anterioridade?",
+    "resposta": "Pré-projeto"
+  },
+  {
+    "id": "portugues-fera-080",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual adjetivo com prefixo de intensidade indica capacidade intelectual muito acima da média?",
+    "resposta": "Superdotado"
+  },
+  {
+    "id": "portugues-fera-081",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se escreve o nome da obrigação que dois ou mais responsáveis assumem em conjunto?",
+    "resposta": "Corresponsabilidade"
+  },
+  {
+    "id": "portugues-fera-082",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual palavra com prefixo de pequenez nomeia um ser vivo que só se vê com forte ampliação?",
+    "resposta": "Micro-organismo (microrganismo)"
+  },
+  {
+    "id": "portugues-fera-083",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que adjetivo de dez letras, com X, descreve uma regra rígida que não admite exceções?",
+    "resposta": "Inflexível"
+  },
+  {
+    "id": "portugues-fera-084",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que palavra com SC designa o aumento gradual de volume na execução de um trecho musical?",
+    "resposta": "Crescendo"
+  },
+  {
+    "id": "portugues-fera-085",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual figura repete o fim das frases, como em 'Corri por nós, lutei por nós, decidi por nós'?",
+    "resposta": "Epífora"
+  },
+  {
+    "id": "portugues-fera-086",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual figura cruza a ordem das ideias em 'Aprendo para ensinar; para aprender, ensino'?",
+    "resposta": "Quiasmo"
+  },
+  {
+    "id": "portugues-fera-087",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual figura omite um termo já expresso em 'Lia pede chá; Caio, café'?",
+    "resposta": "Zeugma"
+  },
+  {
+    "id": "portugues-fera-088",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Empurrei, corri, cheguei', como se chama a omissão da conjunção na enumeração?",
+    "resposta": "Assíndeto"
+  },
+  {
+    "id": "portugues-fera-089",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'E corri, e cantei, e dancei', que figura usa a conjunção repetidamente?",
+    "resposta": "Polissíndeto"
+  },
+  {
+    "id": "portugues-fera-090",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'A gente saiu animados', como se chama a concordância com a ideia de plural?",
+    "resposta": "Silepse de número"
+  },
+  {
+    "id": "portugues-fera-091",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em 'Dos vizinhos ouvi os conselhos', que figura altera a ordem habitual dos termos?",
+    "resposta": "Hipérbato"
+  },
+  {
+    "id": "portugues-fera-092",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual recurso deixa um termo solto na estrutura sintática em 'Essa música, fico feliz quando a ouço'?",
+    "resposta": "Anacoluto"
+  },
+  {
+    "id": "portugues-fera-093",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Na poesia, como se chama o verso de sete sílabas métricas?",
+    "resposta": "Redondilha maior"
+  },
+  {
+    "id": "portugues-fera-094",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se chama, em métrica tradicional, o verso de doze sílabas com cesura após a sexta?",
+    "resposta": "Alexandrino clássico"
+  },
+  {
+    "id": "portugues-fera-095",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Que nome recebe a rima no esquema ABBA?",
+    "resposta": "Interpolada (oposta)"
+  },
+  {
+    "id": "portugues-fera-096",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Como se classificam os versos que preservam o metro, mas não rimam?",
+    "resposta": "Brancos"
+  },
+  {
+    "id": "portugues-fera-097",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual livro de Aluísio Azevedo tem João Romão e Bertoleza na trama?",
+    "resposta": "O Cortiço"
+  },
+  {
+    "id": "portugues-fera-098",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu O Ateneu, romance narrado por Sérgio sobre seus anos de internato?",
+    "resposta": "Raul Pompeia"
+  },
+  {
+    "id": "portugues-fera-099",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de José de Alencar tem Aurélia Camargo e Fernando Seixas no centro da trama?",
+    "resposta": "Senhora"
+  },
+  {
+    "id": "portugues-fera-100",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de Machado de Assis começa com Rubião contemplando a enseada de Botafogo?",
+    "resposta": "Quincas Borba"
+  },
+  {
+    "id": "portugues-fera-101",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance é protagonizado pelos gêmeos Pedro e Paulo, que divergem até sobre o regime político?",
+    "resposta": "Esaú e Jacó"
+  },
+  {
+    "id": "portugues-fera-102",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual escritor criou Policarpo Quaresma, o patriota que propõe o tupi como língua oficial?",
+    "resposta": "Lima Barreto"
+  },
+  {
+    "id": "portugues-fera-103",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de Lima Barreto tem uma jovem suburbana enganada por Cassi Jones?",
+    "resposta": "Clara dos Anjos"
+  },
+  {
+    "id": "portugues-fera-104",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu Memórias de um Sargento de Milícias, romance em que aparecem Leonardo e Vidigal?",
+    "resposta": "Manuel Antônio de Almeida"
+  },
+  {
+    "id": "portugues-fera-105",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de Rachel de Queiroz retrata a seca nordestina de 1915?",
+    "resposta": "O Quinze"
+  },
+  {
+    "id": "portugues-fera-106",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance de José Lins do Rego é narrado por Carlos de Melo e se passa no Santa Rosa?",
+    "resposta": "Menino de Engenho"
+  },
+  {
+    "id": "portugues-fera-107",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual romance reúne o mestre José Amaro, o capitão Vitorino e o coronel Lula de Holanda?",
+    "resposta": "Fogo Morto"
+  },
+  {
+    "id": "portugues-fera-108",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu Úrsula, romance abolicionista publicado em 1859?",
+    "resposta": "Maria Firmina dos Reis"
+  },
+  {
+    "id": "portugues-fera-109",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em qual romance de Júlia Lopes de Almeida a quebra dos negócios de Francisco Teodoro muda a família?",
+    "resposta": "A Falência"
+  },
+  {
+    "id": "portugues-fera-110",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual poema épico de Basílio da Gama se passa no contexto das missões jesuíticas no Sul?",
+    "resposta": "O Uraguai"
+  },
+  {
+    "id": "portugues-fera-111",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem é o autor do poema épico Caramuru, centrado em Diogo Álvares Correia?",
+    "resposta": "Santa Rita Durão"
+  },
+  {
+    "id": "portugues-fera-112",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual coletânea poética de Cruz e Sousa, publicada em 1893, ajuda a marcar o Simbolismo brasileiro?",
+    "resposta": "Broquéis"
+  },
+  {
+    "id": "portugues-fera-113",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual foi o único livro de poemas publicado por Augusto dos Anjos em vida?",
+    "resposta": "Eu"
+  },
+  {
+    "id": "portugues-fera-114",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual livro de Manuel Bandeira reúne os poemas 'Vou-me embora pra Pasárgada' e 'Pneumotórax'?",
+    "resposta": "Libertinagem"
+  },
+  {
+    "id": "portugues-fera-115",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em que livro Cecília Meireles reuniu poemas inspirados na conspiração mineira de 1789?",
+    "resposta": "Romanceiro da Inconfidência"
+  },
+  {
+    "id": "portugues-fera-116",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual escritor criou a dupla João Grilo e Chicó na peça Auto da Compadecida?",
+    "resposta": "Ariano Suassuna"
+  },
+  {
+    "id": "portugues-fera-117",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu O Pagador de Promessas, peça protagonizada por Zé do Burro?",
+    "resposta": "Dias Gomes"
+  },
+  {
+    "id": "portugues-fera-118",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual livro de Euclides da Cunha se divide em três partes: A Terra, O Homem e A Luta?",
+    "resposta": "Os Sertões"
+  },
+  {
+    "id": "portugues-fera-119",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em qual coletânea de Guimarães Rosa está a narrativa 'A terceira margem do rio'?",
+    "resposta": "Primeiras Estórias"
+  },
+  {
+    "id": "portugues-fera-120",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Em que livro de estreia de Guimarães Rosa está a narrativa 'O burrinho pedrês'?",
+    "resposta": "Sagarana"
+  },
+  {
+    "id": "portugues-fera-121",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Quem escreveu Inocência, romance que tem a filha de Pereira e o forasteiro Cirino como par central?",
+    "resposta": "Visconde de Taunay"
+  },
+  {
+    "id": "portugues-fera-122",
+    "tema": "portugues",
+    "nivel": "fera",
+    "pergunta": "Qual escritor estreou na poesia romântica com Suspiros Poéticos e Saudades?",
+    "resposta": "Gonçalves de Magalhães"
+  },
+  {
+    "id": "racha-cuca-007",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Tenho uma boca estreita, e o que engulo vai parar num recipiente em vez de na minha barriga. Quem sou?",
+    "resposta": "Funil"
+  },
+  {
+    "id": "racha-cuca-008",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Abro dois bicos quando aperto minha cauda e, ao soltá-la, seguro roupa no alto. Quem sou?",
+    "resposta": "Pregador"
+  },
+  {
+    "id": "racha-cuca-009",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Numa fila de cinco, sou o único com o mesmo número de crianças à frente e atrás. Que lugar ocupo?",
+    "resposta": "Terceiro"
+  },
+  {
+    "id": "racha-cuca-010",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Fico na parede com minhas costas fixas; um empurrão no meu nariz ilumina o corredor. Quem sou?",
+    "resposta": "Interruptor"
+  },
+  {
+    "id": "racha-cuca-011",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Tenho uma barriga furada: guardo o macarrão, mas não a água que veio com ele. Quem sou?",
+    "resposta": "Escorredor"
+  },
+  {
+    "id": "racha-cuca-012",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Na mochila, só consigo juntar duas margens quando carrego uma fileira inteira de dentes. Quem sou?",
+    "resposta": "Zíper"
+  },
+  {
+    "id": "racha-cuca-013",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Carrego nas costas uma casa espiralada e deixo um caminho úmido por onde passo no jardim. Quem sou?",
+    "resposta": "Caracol"
+  },
+  {
+    "id": "racha-cuca-014",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Fico estendido diante da porta e recolho o que o sapato trouxe da rua. Quem sou?",
+    "resposta": "Capacho"
+  },
+  {
+    "id": "racha-cuca-015",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Sou uma subida que, em vez de mudar você de sala, põe os degraus para caminhar. Quem sou?",
+    "resposta": "Escada rolante"
+  },
+  {
+    "id": "racha-cuca-016",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Uma corda aberta vira círculo ao juntar as pontas. Quantas pontas livres ela tem depois disso?",
+    "resposta": "Nenhuma"
+  },
+  {
+    "id": "racha-cuca-017",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Fecho a tampa sobre a chama, e minha boquinha solta um apito quando a água começa a ferver. Quem sou?",
+    "resposta": "Chaleira"
+  },
+  {
+    "id": "racha-cuca-018",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Numa noite escura, meu prato se inclina para achar um sinal, mas nunca serviu comida. Quem sou?",
+    "resposta": "Antena parabólica"
+  },
+  {
+    "id": "racha-cuca-019",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Chego antes da encomenda: basta digitar minha sequência de letras e algarismos para achar o pacote. Quem sou?",
+    "resposta": "Código de rastreio"
+  },
+  {
+    "id": "racha-cuca-020",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Subo e desço em cima do fio enrolado na minha cintura e nunca dou um passo com os pés. Quem sou?",
+    "resposta": "Ioiô"
+  },
+  {
+    "id": "racha-cuca-021",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Tenho sulcos por onde me repartem depois de tirar minha embalagem, e derreto no calor. Quem sou?",
+    "resposta": "Barra de chocolate"
+  },
+  {
+    "id": "racha-cuca-022",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Meu braço vermelho desce na travessia e barra o carro até o trem passar. Quem sou?",
+    "resposta": "Cancela"
+  },
+  {
+    "id": "racha-cuca-023",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Cada uma de quatro gavetas tem um par de meias. Quantas peças elas guardam ao todo?",
+    "resposta": "Oito"
+  },
+  {
+    "id": "racha-cuca-024",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Sou uma ilha que cresce de noite no congelador, quando minha água já está parada num quadradinho. Quem sou?",
+    "resposta": "Cubo de gelo"
+  },
+  {
+    "id": "racha-cuca-025",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Uma mão me veste para carregar a assadeira que acabou de sair do forno. Quem sou?",
+    "resposta": "Luva térmica"
+  },
+  {
+    "id": "racha-cuca-026",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Tenho cauda colorida e subo no vento, embora meu corpo esteja preso ao fio que você segura. Quem sou?",
+    "resposta": "Pipa"
+  },
+  {
+    "id": "racha-cuca-027",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Sou uma porteira de três braços que gira para contar uma pessoa por vez na entrada do metrô. Quem sou?",
+    "resposta": "Catraca"
+  },
+  {
+    "id": "racha-cuca-028",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Sou a casinha que a ave não constrói: penduram-me com sementes para visitas de penas. Quem sou?",
+    "resposta": "Comedouro de pássaros"
+  },
+  {
+    "id": "racha-cuca-029",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Grudo no vidro quando espremem o ar de dentro de mim, mas nenhum adesivo encosta na janela. Quem sou?",
+    "resposta": "Ventosa"
+  },
+  {
+    "id": "racha-cuca-030",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Empilho dois copos iguais, um sobre o outro, sem encaixar. Em qual deles o fundo fica mais longe da mesa?",
+    "resposta": "No de cima"
+  },
+  {
+    "id": "racha-cuca-031",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Mexo meu único braço para os lados do vidro, mas não estou acenando. Quem sou?",
+    "resposta": "Limpador de para-brisa"
+  },
+  {
+    "id": "racha-cuca-032",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Meus ombros carregam uma camisa molhada pelo pescoço, mas a barra nunca encosta em mim. Quem sou?",
+    "resposta": "Cabide"
+  },
+  {
+    "id": "racha-cuca-033",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Minhas duas paredes seguram lanche sem apertá-lo, e me fecham pela boca para eu ir à escola. Quem sou?",
+    "resposta": "Lancheira"
+  },
+  {
+    "id": "racha-cuca-034",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Passo o dia no rosto e trago duas janelas para que as imagens embaçadas voltem a ficar nítidas. Quem sou?",
+    "resposta": "Óculos de grau"
+  },
+  {
+    "id": "racha-cuca-035",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Depois do almoço, sou a caixa que engole prato, garfo e copo sujos, mas devolve tudo sem cozinhar. Quem sou?",
+    "resposta": "Lava-louças"
+  },
+  {
+    "id": "racha-cuca-036",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Deixo o caldo correr para a tigela e retenho as sementes na minha malha. Quem sou?",
+    "resposta": "Peneira"
+  },
+  {
+    "id": "racha-cuca-037",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Num dado comum, faces opostas somam sete. Qual fica embaixo quando o topo mostra o 5?",
+    "resposta": "2"
+  },
+  {
+    "id": "racha-cuca-038",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Faço uma roupa cheia de bolinhas de ar para o que é frágil viajar numa caixa. Quem sou?",
+    "resposta": "Plástico-bolha"
+  },
+  {
+    "id": "racha-cuca-039",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Só saio para passear quando arrastam meu nariz pelo tapete; o que encontro vai para dentro de mim. Quem sou?",
+    "resposta": "Aspirador de pó"
+  },
+  {
+    "id": "racha-cuca-040",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Numa panela há vários grãos mudos. Quando o óleo esquenta, eu estalo, cresço e fico branca. Quem sou?",
+    "resposta": "Pipoca"
+  },
+  {
+    "id": "racha-cuca-041",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "No museu, sou uma caixinha com vidro que deixa passar os olhos, mas não os dedos dos visitantes. Quem sou?",
+    "resposta": "Vitrine"
+  },
+  {
+    "id": "racha-cuca-042",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Encolho enrolada, cresço esticada e mostro quantos centímetros de pano a costureira precisa. Quem sou?",
+    "resposta": "Fita métrica"
+  },
+  {
+    "id": "racha-cuca-043",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Levo a cera derretida até a chama de uma vela, mas pareço apenas um fio. Quem sou?",
+    "resposta": "Pavio"
+  },
+  {
+    "id": "racha-cuca-044",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Três crianças vestiram um par de luvas cada. Quantas mãos ficaram cobertas?",
+    "resposta": "Seis"
+  },
+  {
+    "id": "racha-cuca-045",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Guardo sementes num salão com gomos, e só mostro minha barriga colorida depois de cortado. Quem sou?",
+    "resposta": "Pimentão"
+  },
+  {
+    "id": "racha-cuca-046",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Toda vez que a linha forma um casaco, o que sobra de mim volta para o cesto um pouco menor. Quem sou?",
+    "resposta": "Novelo"
+  },
+  {
+    "id": "racha-cuca-047",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Viajo presa à mala, dizendo o nome de quem é o dono sem precisar abri-la. Quem sou?",
+    "resposta": "Etiqueta de bagagem"
+  },
+  {
+    "id": "racha-cuca-048",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "A maçaneta fica numa ponta e eu seguro a oposta: sem mim, a porta sai inteira da parede. Quem sou?",
+    "resposta": "Dobradiça"
+  },
+  {
+    "id": "racha-cuca-049",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Fico no canteiro com braços abertos e roupa velha, embora nunca tenha aprendido a andar. Quem sou?",
+    "resposta": "Espantalho"
+  },
+  {
+    "id": "racha-cuca-050",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Entro na abertura certa da fechadura, e uma volta minha basta para liberar a saída. Quem sou?",
+    "resposta": "Chave"
+  },
+  {
+    "id": "racha-cuca-051",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Meu bico chato procura comida na água, e meu grasnado parece dois quás seguidos. Quem sou?",
+    "resposta": "Pato"
+  },
+  {
+    "id": "racha-cuca-052",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Entro girando na rolha e a puxo para fora sem virar a garrafa de ponta-cabeça. Quem sou?",
+    "resposta": "Saca-rolhas"
+  },
+  {
+    "id": "racha-cuca-053",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Fico no criado-mudo e uso um chapéu que suaviza a luz da minha lâmpada. Quem sou?",
+    "resposta": "Abajur"
+  },
+  {
+    "id": "racha-cuca-054",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Sou uma tábua de metal cheia de furinhos; empurram queijo contra mim e ele sai em tiras. Quem sou?",
+    "resposta": "Ralador"
+  },
+  {
+    "id": "racha-cuca-055",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Fico esticado acima da calçada para proteger a vitrine e quem passa do sol forte. Quem sou?",
+    "resposta": "Toldo"
+  },
+  {
+    "id": "racha-cuca-056",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Meu nariz recebe a água e devolve gotinhas em fila sobre dezenas de vasos, sem precisar de nuvem. Quem sou?",
+    "resposta": "Regador"
+  },
+  {
+    "id": "racha-cuca-057",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Do alto da mesa, giro sem passear e faço um redemoinho que não molha ninguém. Quem sou?",
+    "resposta": "Ventilador"
+  },
+  {
+    "id": "racha-cuca-058",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Troque a primeira letra de LAGO por P e ache o que já foi quitado. Que palavra resulta?",
+    "resposta": "Pago"
+  },
+  {
+    "id": "racha-cuca-059",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Sou um conjunto de pequenas celas de seis lados em que as abelhas depositam mel. Quem sou?",
+    "resposta": "Favo"
+  },
+  {
+    "id": "racha-cuca-060",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "No conserto, abraço uma emenda com minhas muitas voltas e deixo os fios sem pontas à mostra. Quem sou?",
+    "resposta": "Fita isolante"
+  },
+  {
+    "id": "racha-cuca-061",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Parece que estou com a casa inteira amarrada quando abraço um presente com duas orelhas. Quem sou?",
+    "resposta": "Laço"
+  },
+  {
+    "id": "racha-cuca-062",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Empresto degraus pra alcançar a prateleira e fico achatada para guardar quando juntam minhas pernas. Quem sou?",
+    "resposta": "Escada dobrável"
+  },
+  {
+    "id": "racha-cuca-063",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Minhas peças guardam pedaços da figura, e só mostro o desenho inteiro quando combinam bordas. Quem sou?",
+    "resposta": "Quebra-cabeça"
+  },
+  {
+    "id": "racha-cuca-064",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Unem duas folhas comigo, mas não deixo pontinhos no papel: meus braços de metal só abraçam. Quem sou?",
+    "resposta": "Clipe"
+  },
+  {
+    "id": "racha-cuca-065",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Uma porta só abre com três algarismos iguais. Qual é o menor código possível sem zero no início?",
+    "resposta": "111"
+  },
+  {
+    "id": "racha-cuca-066",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Minhas costelas sustentam uma casa de pano que os viajantes erguem antes de dormir ao ar livre. Quem sou?",
+    "resposta": "Barraca"
+  },
+  {
+    "id": "racha-cuca-067",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Meu estojo tem pastilhas que não molham o pincel até ganharem um pingo de água. Que material guardo?",
+    "resposta": "Aquarela"
+  },
+  {
+    "id": "racha-cuca-068",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Sou uma bolsinha verde em que vários grãos arredondados de ervilha crescem enfileirados. Quem sou?",
+    "resposta": "Vagem"
+  },
+  {
+    "id": "racha-cuca-069",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Corro sem roda na beira da areia; meu corpo de lado chega antes que minha cabeça. Quem sou?",
+    "resposta": "Caranguejo"
+  },
+  {
+    "id": "racha-cuca-070",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Ao girarem meu tubo, arranjo pedacinhos coloridos em novos mosaicos sem que ninguém os toque. Quem sou?",
+    "resposta": "Caleidoscópio"
+  },
+  {
+    "id": "racha-cuca-071",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "No teatro, sou o pano que faz o palco sumir de uma só vez sem ninguém desligar a luz. Quem sou?",
+    "resposta": "Cortina"
+  },
+  {
+    "id": "racha-cuca-072",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Numa competição de juntar pares, nove cartões idênticos formam quantas duplas completas?",
+    "resposta": "Quatro"
+  },
+  {
+    "id": "racha-cuca-073",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Sou o pequeno cofre do prédio que só se abre para tirar cartas entregues a um morador. Quem sou?",
+    "resposta": "Caixa postal"
+  },
+  {
+    "id": "racha-cuca-074",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Começo no canto do envelope; quando chego ao destino, já ganhei um desenho por cima de mim. Quem sou?",
+    "resposta": "Selo postal"
+  },
+  {
+    "id": "racha-cuca-075",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Fico na ponta da prateleira, com a base pesada, para que os volumes de papel não caiam de lado?",
+    "resposta": "Aparador de livros"
+  },
+  {
+    "id": "racha-cuca-076",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Quando tiro minha roupa cor de terra, o que sobra vai para a frigideira em camadas que fazem chorar. Quem sou?",
+    "resposta": "Cebola"
+  },
+  {
+    "id": "racha-cuca-077",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Meu dono só precisa encostar o polegar para a seta na tela correr, mas eu fico preso ao controle. Quem sou?",
+    "resposta": "Botão direcional"
+  },
+  {
+    "id": "racha-cuca-078",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Sou uma pele transparente que descola da tela quando já está cheia de marcas e arranhões. Quem sou?",
+    "resposta": "Película protetora"
+  },
+  {
+    "id": "racha-cuca-079",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Troco o T de TRAMA por D. Que palavra que também dá nome a um gênero de teatro resulta?",
+    "resposta": "Drama"
+  },
+  {
+    "id": "racha-cuca-080",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Entro entre a mesa e o fundo fervente do recipiente tirado do fogão. Quem sou?",
+    "resposta": "Descanso de panela"
+  },
+  {
+    "id": "racha-cuca-081",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Na gaveta, minhas duas pernas de tecido se encontram na cintura e não têm pés. Quem sou?",
+    "resposta": "Calça"
+  },
+  {
+    "id": "racha-cuca-082",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Carrego cinco pontas desenhadas pelo meu próprio corpo, mas vivo no fundo e não brilho no céu. Quem sou?",
+    "resposta": "Estrela-do-mar"
+  },
+  {
+    "id": "racha-cuca-083",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Na massa de pão, faço bolhas antes de ela assar e aumentar de tamanho. Quem sou?",
+    "resposta": "Fermento"
+  },
+  {
+    "id": "racha-cuca-084",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Minhas linhas mal aparecem na varanda até o orvalho desenhar gotinhas entre seus nós. Quem sou?",
+    "resposta": "Teia de aranha"
+  },
+  {
+    "id": "racha-cuca-085",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "No estojo, minha barriga diminui toda vez que faço desaparecer um erro. Quem sou?",
+    "resposta": "Borracha"
+  },
+  {
+    "id": "racha-cuca-086",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Bia tem quatro vasos alinhados. Regou todos menos o primeiro e o último. Quantos ficaram secos?",
+    "resposta": "Dois"
+  },
+  {
+    "id": "racha-cuca-087",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Meus dentes travam cada vez mais conforme me apertam ao redor dos fios; para soltar, me cortam. Quem sou?",
+    "resposta": "Abraçadeira plástica"
+  },
+  {
+    "id": "racha-cuca-088",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Sou o buraco na parede que recebe os pinos do abajur e não deixa nenhum deles do lado de fora. Quem sou?",
+    "resposta": "Tomada"
+  },
+  {
+    "id": "racha-cuca-089",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Aperte meu botão e minhas varetas seguram um teto de pano bem no alto de uma haste. Quem sou?",
+    "resposta": "Guarda-chuva"
+  },
+  {
+    "id": "racha-cuca-090",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Tenho casas no braço, seis cordas e um cabo que leva meu som ao amplificador. Quem sou?",
+    "resposta": "Guitarra elétrica"
+  },
+  {
+    "id": "racha-cuca-091",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Tenho um time inteiro em miniatura e só me movo empurrado de lado nos trilhos que cruzam a mesa. Quem sou?",
+    "resposta": "Boneco de pebolim"
+  },
+  {
+    "id": "racha-cuca-092",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Pedi um endereço ao livro, e ele me deu um assunto seguido de um número de página. Onde li isso?",
+    "resposta": "Índice"
+  },
+  {
+    "id": "racha-cuca-093",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Alterno copos em pé e invertidos, começando com um em pé. Como fica o sexto?",
+    "resposta": "De cabeça para baixo"
+  },
+  {
+    "id": "racha-cuca-094",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Visto só o travesseiro e tenho uma abertura na lateral: me tiram dele antes de lavar. Quem sou?",
+    "resposta": "Fronha"
+  },
+  {
+    "id": "racha-cuca-095",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Um líquido quente atravessa meus furinhos, mas as folhas que dão sabor à bebida ficam comigo. Quem sou?",
+    "resposta": "Infusor de chá"
+  },
+  {
+    "id": "racha-cuca-096",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Ao me torcer, faço aparecer letras no papel sem escrever nenhuma delas à mão. Quem sou?",
+    "resposta": "Carimbo"
+  },
+  {
+    "id": "racha-cuca-097",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Abraço a beirada do telhado e levo a água para o cano, sem deixar gotejar direto no chão. Quem sou?",
+    "resposta": "Calha"
+  },
+  {
+    "id": "racha-cuca-098",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Lanço do fundo da sala de cinema a claridade que forma todos os quadros na tela. Quem sou?",
+    "resposta": "Projetor"
+  },
+  {
+    "id": "racha-cuca-099",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Nado no lago antes de virar sapo: minhas patas começam a crescer quando ainda tenho cauda. Quem sou?",
+    "resposta": "Girino"
+  },
+  {
+    "id": "racha-cuca-100",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Ao amanhecer, o sol vem do leste. Para que ponto cardeal cai a projeção da casa no chão?",
+    "resposta": "Oeste"
+  },
+  {
+    "id": "racha-cuca-101",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Tenho um degrau que nunca muda de lugar, mas toda vez que alguém me pisa, faço a lixeira abrir. Quem sou?",
+    "resposta": "Pedal"
+  },
+  {
+    "id": "racha-cuca-102",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Na estante, troco a foto da família por outra sozinho, sem que ninguém tire a moldura do lugar. Quem sou?",
+    "resposta": "Porta-retrato digital"
+  },
+  {
+    "id": "racha-cuca-103",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Meu cabelo no topo parece linha de costura, enquanto meus dentes amarelos crescem em fileiras. Quem sou?",
+    "resposta": "Espiga de milho"
+  },
+  {
+    "id": "racha-cuca-104",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Visto dois dedos como anéis e divido uma folha em duas sem partir o lápis do desenho. Quem sou?",
+    "resposta": "Tesoura"
+  },
+  {
+    "id": "racha-cuca-105",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Sem prateleiras, guardo coisas aos andares; quem me abre vai puxando um andar de cada vez. Quem sou?",
+    "resposta": "Gaveteiro"
+  },
+  {
+    "id": "racha-cuca-106",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Tenho dobras como sanfona e, quando me apertam, sopro ar nas brasas sem precisar de boca. Quem sou?",
+    "resposta": "Fole"
+  },
+  {
+    "id": "racha-cuca-107",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Diante do espelho, levanto a mão direita. Qual das mãos da pessoa refletida parece levantar?",
+    "resposta": "Esquerda"
+  },
+  {
+    "id": "racha-cuca-108",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Levo uma porção de sopa até o prato, e meu cabo comprido mantém a mão longe da panela. Quem sou?",
+    "resposta": "Concha de cozinha"
+  },
+  {
+    "id": "racha-cuca-109",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Sou uma ponte curta por onde a água atravessa sob a estrada, sem tomar nem uma gota de sol. Quem sou?",
+    "resposta": "Bueiro"
+  },
+  {
+    "id": "racha-cuca-110",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Sou uma bolinha colorida com um furo no meio para o fio passar antes que eu vire colar. Quem sou?",
+    "resposta": "Miçanga"
+  },
+  {
+    "id": "racha-cuca-111",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Saio do rolo em folha prateada e viro embrulho para uma batata que vai ao forno. Quem sou?",
+    "resposta": "Papel-alumínio"
+  },
+  {
+    "id": "racha-cuca-112",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Nasço de uma folha dobrada: só voo pela sala quando me lançam pelo meu corpo estreito. Quem sou?",
+    "resposta": "Aviãozinho de papel"
+  },
+  {
+    "id": "racha-cuca-113",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Num tipo de letra, sou o pequeno remate na ponta do traço, que enfeita sem mudar o som. Quem sou?",
+    "resposta": "Serifa"
+  },
+  {
+    "id": "racha-cuca-114",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Dos três copos, só o do meio está cheio. Qual deixo em pé para virar o maior número sem derramar?",
+    "resposta": "O central"
+  },
+  {
+    "id": "racha-cuca-115",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Tenho corpo de papelão e uma tampa para servir no copo a bebida branca do café da manhã. Quem sou?",
+    "resposta": "Caixa de leite"
+  },
+  {
+    "id": "racha-cuca-116",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Não sou a pessoa no túnel, mas devolvo o fim de cada frase que ela grita. Quem sou?",
+    "resposta": "Eco"
+  },
+  {
+    "id": "racha-cuca-117",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Escureço sem tinta quando a frigideira me aquece; por dentro continuo sendo a mesma fatia de pão. Quem sou?",
+    "resposta": "Torrada"
+  },
+  {
+    "id": "racha-cuca-118",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Que abertura na ponta oposta à do metal que costura recebe a linha antes do primeiro ponto?",
+    "resposta": "Olho da agulha"
+  },
+  {
+    "id": "racha-cuca-119",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Pareço só um palito parado no galho, até alguém notar que o palito tem pernas. Quem sou?",
+    "resposta": "Bicho-pau"
+  },
+  {
+    "id": "racha-cuca-120",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Nino foi o quarto. Se desclassificarem os três que chegaram antes dele, que colocação ele ocupa?",
+    "resposta": "Primeiro"
   }
 ]

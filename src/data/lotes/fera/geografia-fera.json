@@ -1,0 +1,842 @@
+[
+  {
+    "id": "geografia-fera-003",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual relevo de calcário combina depressões fechadas, cavernas e drenagem subterrânea?",
+    "resposta": "Carste"
+  },
+  {
+    "id": "geografia-fera-004",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a depressão fechada que pode surgir pela dissolução do calcário?",
+    "resposta": "Dolina"
+  },
+  {
+    "id": "geografia-fera-005",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual depósito se abre em arco onde um riacho sai de uma garganta para uma área plana?",
+    "resposta": "Leque aluvial"
+  },
+  {
+    "id": "geografia-fera-006",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a crista de detritos que acompanha a margem de uma geleira?",
+    "resposta": "Morena lateral (moraina)"
+  },
+  {
+    "id": "geografia-fera-007",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o corpo d'água em ferradura que fica separado após um rio cortar uma curva?",
+    "resposta": "Lago de meandro"
+  },
+  {
+    "id": "geografia-fera-008",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual nome se dá aos sedimentos depositados por um curso d'água em seu leito ou na várzea?",
+    "resposta": "Aluvião"
+  },
+  {
+    "id": "geografia-fera-009",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual dobra geológica arqueada conserva as camadas mais antigas no núcleo?",
+    "resposta": "Anticlinal"
+  },
+  {
+    "id": "geografia-fera-010",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a fronteira tectônica em que blocos deslizam sem criar nem destruir crosta?",
+    "resposta": "Limite transformante"
+  },
+  {
+    "id": "geografia-fera-011",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o processo em que uma placa tectônica mergulha por baixo de outra?",
+    "resposta": "Subducção"
+  },
+  {
+    "id": "geografia-fera-012",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual unidade tectônica do Pacífico mergulha sob a margem ocidental da América do Sul?",
+    "resposta": "Placa de Nazca"
+  },
+  {
+    "id": "geografia-fera-013",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que cadeia submarina aflora na Islândia, onde duas placas se afastam?",
+    "resposta": "Dorsal Mesoatlântica"
+  },
+  {
+    "id": "geografia-fera-014",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que tipo de edifício eruptivo tem encostas suaves moldadas por derrames de lava muito fluida?",
+    "resposta": "Vulcão-escudo"
+  },
+  {
+    "id": "geografia-fera-015",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual tipo de vulcão alterna camadas de lava e outros materiais, como no caso do Fuji?",
+    "resposta": "Estratovulcão"
+  },
+  {
+    "id": "geografia-fera-016",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que estrutura tectônica em formação separa partes do continente africano na região de Afar?",
+    "resposta": "Rifte da África Oriental"
+  },
+  {
+    "id": "geografia-fera-017",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual fluxo oceânico leva águas quentes para o norte ao longo do leste dos Estados Unidos?",
+    "resposta": "Corrente do Golfo"
+  },
+  {
+    "id": "geografia-fera-018",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual fluxo oceânico frio desce pela margem oeste do mar situado entre Quebec e a Groenlândia?",
+    "resposta": "Corrente do Labrador"
+  },
+  {
+    "id": "geografia-fera-019",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que mecanismo move águas oceânicas por diferenças de densidade ligadas à salinidade e à temperatura?",
+    "resposta": "Circulação termoalina"
+  },
+  {
+    "id": "geografia-fera-020",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que ilha surgiu de erupções entre 1963 e 1967 ao sul do território islandês?",
+    "resposta": "Surtsey"
+  },
+  {
+    "id": "geografia-fera-021",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual reserva malgaxe é conhecida por agulhas calcárias acima do cânion do rio Manambolo?",
+    "resposta": "Tsingy de Bemaraha"
+  },
+  {
+    "id": "geografia-fera-022",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual parque neozelandês abriga Milford Sound, uma reentrância costeira escavada por geleiras?",
+    "resposta": "Fiordland"
+  },
+  {
+    "id": "geografia-fera-023",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que área protegida da Jordânia reúne arcos de arenito no deserto a leste de Aqaba?",
+    "resposta": "Wadi Rum"
+  },
+  {
+    "id": "geografia-fera-024",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que arquipélago iemenita fica no Índico, perto da entrada do Golfo de Áden?",
+    "resposta": "Socotra"
+  },
+  {
+    "id": "geografia-fera-025",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que planície inundável de Botsuana perde sua água nas areias do Calaári em vez de chegar ao mar?",
+    "resposta": "Delta do Okavango"
+  },
+  {
+    "id": "geografia-fera-026",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Em que deserto costeiro africano a neblina sustenta a vida entre dunas perto do Atlântico?",
+    "resposta": "Namibe"
+  },
+  {
+    "id": "geografia-fera-027",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual parque do Maranhão tem lagoas temporárias alimentadas pela chuva entre dunas costeiras?",
+    "resposta": "Lençóis Maranhenses"
+  },
+  {
+    "id": "geografia-fera-028",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual geleira da Patagônia fica na península de Magallanes, diante de um braço do Lago Argentino?",
+    "resposta": "Perito Moreno"
+  },
+  {
+    "id": "geografia-fera-029",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual lago dos Bálcãs dá nome a um patrimônio da UNESCO partilhado por Albânia e Macedônia do Norte?",
+    "resposta": "Ohrid"
+  },
+  {
+    "id": "geografia-fera-030",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que tipo de projeção preserva ângulos locais, mas pode deformar a área dos continentes?",
+    "resposta": "Conforme"
+  },
+  {
+    "id": "geografia-fera-031",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual projeção clássica de navegação representa rumos constantes por linhas retas?",
+    "resposta": "Mercator"
+  },
+  {
+    "id": "geografia-fera-032",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que propriedade caracteriza a projeção de Mollweide, apesar da deformação nas bordas?",
+    "resposta": "Preservação das áreas"
+  },
+  {
+    "id": "geografia-fera-033",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Em um mapa de relevo, o que indica a presença de curvas de nível muito juntas?",
+    "resposta": "Encosta íngreme"
+  },
+  {
+    "id": "geografia-fera-034",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a diferença de altitude entre duas curvas de nível consecutivas?",
+    "resposta": "Equidistância vertical"
+  },
+  {
+    "id": "geografia-fera-035",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Em uma carta de 1:50.000, que distância real corresponde a quatro centímetros?",
+    "resposta": "2 quilômetros"
+  },
+  {
+    "id": "geografia-fera-036",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Na projeção UTM, qual é a largura angular de um fuso normal, sem exceções regionais?",
+    "resposta": "6 graus"
+  },
+  {
+    "id": "geografia-fera-037",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Ao cruzar a Linha Internacional de Data do lado americano para o lado asiático, que ajuste é feito?",
+    "resposta": "Adianta-se um dia"
+  },
+  {
+    "id": "geografia-fera-038",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual rota é mais curta numa esfera entre duas cidades que não ficam em pontos opostos?",
+    "resposta": "Arco de círculo máximo"
+  },
+  {
+    "id": "geografia-fera-039",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o ângulo de uma direção medido em sentido horário a partir do norte?",
+    "resposta": "Azimute"
+  },
+  {
+    "id": "geografia-fera-040",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a faixa de ventos fortes em altitude que ajuda a conduzir frentes atmosféricas?",
+    "resposta": "Corrente de jato"
+  },
+  {
+    "id": "geografia-fera-041",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que nome recebe a faixa seca que se forma atrás de uma cordilheira em relação ao vento úmido?",
+    "resposta": "Sombra de chuva"
+  },
+  {
+    "id": "geografia-fera-042",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que situação favorece a retenção de poluentes quando o ar perto do solo está mais frio que acima?",
+    "resposta": "Inversão térmica"
+  },
+  {
+    "id": "geografia-fera-043",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual linha une pontos de mesma pressão atmosférica em um mapa meteorológico?",
+    "resposta": "Isóbara"
+  },
+  {
+    "id": "geografia-fera-044",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a encosta voltada para o lado de onde sopra o vento predominante?",
+    "resposta": "Barlavento"
+  },
+  {
+    "id": "geografia-fera-045",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o desvio aparente de ventos e correntes causado pela rotação da Terra?",
+    "resposta": "Efeito Coriolis"
+  },
+  {
+    "id": "geografia-fera-046",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a chegada de água profunda e rica em nutrientes à superfície do mar?",
+    "resposta": "Ressurgência"
+  },
+  {
+    "id": "geografia-fera-047",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual oscilação costeira tem amplitude maior por ocorrer perto das luas nova e cheia?",
+    "resposta": "Maré de sizígia"
+  },
+  {
+    "id": "geografia-fera-048",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que estrutura coralínea em anel cerca uma laguna depois que a ilha central submerge?",
+    "resposta": "Atol"
+  },
+  {
+    "id": "geografia-fera-049",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a desembocadura em que água doce e salgada se misturam sob influência das marés?",
+    "resposta": "Estuário"
+  },
+  {
+    "id": "geografia-fera-050",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que termo descreve uma bacia cujos rios terminam no interior do continente, sem saída para o mar?",
+    "resposta": "Endorreica"
+  },
+  {
+    "id": "geografia-fera-051",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome da união física das áreas urbanizadas de municípios vizinhos?",
+    "resposta": "Conurbação"
+  },
+  {
+    "id": "geografia-fera-052",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual fenômeno descreve os deslocamentos cotidianos entre moradia e trabalho em municípios diferentes?",
+    "resposta": "Movimento pendular"
+  },
+  {
+    "id": "geografia-fera-053",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o sistema geográfico de cidades conectadas por fluxos de pessoas, bens e serviços?",
+    "resposta": "Rede urbana"
+  },
+  {
+    "id": "geografia-fera-054",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual estreito liga o Golfo Pérsico ao Golfo de Omã, entre a península Arábica e o Irã?",
+    "resposta": "Ormuz"
+  },
+  {
+    "id": "geografia-fera-055",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual estreito entre Sumatra e a península Malaia é uma rota entre os oceanos Índico e Pacífico?",
+    "resposta": "Malaca"
+  },
+  {
+    "id": "geografia-fera-056",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual estreito separa Djibuti do Iêmen e une o Mar Vermelho ao Golfo de Áden?",
+    "resposta": "Bab el-Mandeb"
+  },
+  {
+    "id": "geografia-fera-057",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual estreito fica ao sul do Mar de Mármara e dá acesso ao Egeu?",
+    "resposta": "Dardanelos"
+  },
+  {
+    "id": "geografia-fera-058",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual lago cambojano se expande quando o rio que o liga ao Mekong inverte seu curso na cheia?",
+    "resposta": "Tonlé Sap"
+  },
+  {
+    "id": "geografia-fera-059",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que rio atravessa a garganta de Batoka depois de despencar nas Cataratas Vitória?",
+    "resposta": "Zambeze"
+  },
+  {
+    "id": "geografia-fera-060",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual rio entra no Mar Cáspio por um grande delta depois de passar por Astracã?",
+    "resposta": "Volga"
+  },
+  {
+    "id": "geografia-fera-061",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual lago andino, dividido entre Peru e Bolívia, tem o rio Desaguadero como escoadouro?",
+    "resposta": "Titicaca"
+  },
+  {
+    "id": "geografia-fera-062",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que corpo d'água da Ásia Central recebia os rios Amu Dária e Syr Dária antes de sofrer forte retração?",
+    "resposta": "Mar de Aral"
+  },
+  {
+    "id": "geografia-fera-063",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual lago de água doce ocupa um longo vale tectônico entre Congo, Tanzânia, Burundi e Zâmbia?",
+    "resposta": "Tanganica"
+  },
+  {
+    "id": "geografia-fera-064",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "No sistema dos Grandes Lagos, qual tem a maior profundidade máxima?",
+    "resposta": "Lago Superior"
+  },
+  {
+    "id": "geografia-fera-065",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual dos cinco Grandes Lagos fica inteiro em território dos Estados Unidos?",
+    "resposta": "Lago Michigan"
+  },
+  {
+    "id": "geografia-fera-066",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual pico disputado por alpinistas na fronteira sino-paquistanesa é o segundo mais alto do planeta?",
+    "resposta": "K2"
+  },
+  {
+    "id": "geografia-fera-067",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual travessia marítima separa a Terra do Fogo da Península Antártica?",
+    "resposta": "Passagem de Drake"
+  },
+  {
+    "id": "geografia-fera-068",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que curso d'água cruza a linha do Equador duas vezes antes de chegar ao Atlântico africano?",
+    "resposta": "Rio Congo"
+  },
+  {
+    "id": "geografia-fera-069",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual rio atravessa Kiev e chega ao Mar Negro por um estuário que compartilha com o Bug Meridional?",
+    "resposta": "Dniepre"
+  },
+  {
+    "id": "geografia-fera-070",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que cadeia montanhosa forma parte do limite entre a Espanha e a França?",
+    "resposta": "Pireneus"
+  },
+  {
+    "id": "geografia-fera-071",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual deserto, cujo nome significa 'areias negras', ocupa grande parte do Turcomenistão?",
+    "resposta": "Karakum"
+  },
+  {
+    "id": "geografia-fera-072",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual planície salina do altiplano boliviano abriga uma ilha de cactos chamada Incahuasi?",
+    "resposta": "Salar de Uyuni"
+  },
+  {
+    "id": "geografia-fera-073",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a curva que liga pontos de igual profundidade em uma carta náutica?",
+    "resposta": "Isóbata"
+  },
+  {
+    "id": "geografia-fera-074",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país põe um mapa cor de cobre da própria ilha sobre dois ramos de oliveira na bandeira?",
+    "resposta": "Chipre"
+  },
+  {
+    "id": "geografia-fera-075",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país mediterrâneo traz a Cruz de Jorge no canto da sua bandeira branca e vermelha?",
+    "resposta": "Malta"
+  },
+  {
+    "id": "geografia-fera-076",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país do Himalaia traz um dragão branco sobre campos diagonais amarelo e laranja?",
+    "resposta": "Butão"
+  },
+  {
+    "id": "geografia-fera-077",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país põe uma estrela branca de doze pontas abaixo de uma faixa que simboliza o Equador?",
+    "resposta": "Nauru"
+  },
+  {
+    "id": "geografia-fera-078",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual ilha ao sul da Índia tem na bandeira um leão com espada ao lado de faixas verde e laranja?",
+    "resposta": "Sri Lanka"
+  },
+  {
+    "id": "geografia-fera-079",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país ocupa um enclave que fica completamente cercado pelo território sul-africano?",
+    "resposta": "Lesoto"
+  },
+  {
+    "id": "geografia-fera-080",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual república encravada no nordeste da Itália tem o Monte Titano como marco geográfico?",
+    "resposta": "San Marino"
+  },
+  {
+    "id": "geografia-fera-081",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual principado, entre Suíça e Áustria, só tem vizinhos que também não possuem litoral?",
+    "resposta": "Liechtenstein"
+  },
+  {
+    "id": "geografia-fera-082",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual país centro-asiático, de capital Tashkent, só faz fronteira com países sem litoral?",
+    "resposta": "Uzbequistão"
+  },
+  {
+    "id": "geografia-fera-083",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual limite máximo, contado das linhas de base, a Convenção do Mar admite para o mar territorial?",
+    "resposta": "12 milhas náuticas"
+  },
+  {
+    "id": "geografia-fera-084",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Pela Convenção do Mar, qual é o limite geral da faixa costeira de direitos econômicos exclusivos?",
+    "resposta": "200 milhas náuticas"
+  },
+  {
+    "id": "geografia-fera-085",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual termo designa um território isolado da parte principal de seu Estado por território estrangeiro?",
+    "resposta": "Exclave"
+  },
+  {
+    "id": "geografia-fera-086",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que cidade do Benim é a capital oficial, embora o governo se concentre em Cotonou?",
+    "resposta": "Porto-Novo"
+  },
+  {
+    "id": "geografia-fera-087",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade da Tanzânia recebeu a função de capital que antes cabia a Dar es Salaam?",
+    "resposta": "Dodoma"
+  },
+  {
+    "id": "geografia-fera-088",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade se tornou a capital oficial da Costa do Marfim em 1983, no lugar de Abidjan?",
+    "resposta": "Yamoussoukro"
+  },
+  {
+    "id": "geografia-fera-089",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual cidade planejada do centro da Nigéria substituiu Lagos como capital federal em 1991?",
+    "resposta": "Abuja"
+  },
+  {
+    "id": "geografia-fera-090",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Ásia Central é vizinha das montanhas Ala-Too e se chamava Frunze no período soviético?",
+    "resposta": "Bishkek"
+  },
+  {
+    "id": "geografia-fera-091",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Armênia cresceu perto da fortaleza de Erebuni e está na bacia do rio Hrazdan?",
+    "resposta": "Erevã (Yerevan)"
+  },
+  {
+    "id": "geografia-fera-092",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Geórgia é atravessada pelo rio Kura e tem nome ligado a águas quentes?",
+    "resposta": "Tbilisi"
+  },
+  {
+    "id": "geografia-fera-093",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital de um país do Cáucaso fica na península de Absheron, na margem do Cáspio?",
+    "resposta": "Baku"
+  },
+  {
+    "id": "geografia-fera-094",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Namíbia fica num planalto no interior do país, entre montanhas da região de Khomas?",
+    "resposta": "Windhoek"
+  },
+  {
+    "id": "geografia-fera-095",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital de Botsuana fica junto ao rio Notwane, perto da fronteira com a África do Sul?",
+    "resposta": "Gaborone"
+  },
+  {
+    "id": "geografia-fera-096",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital do Laos fica na margem do Mekong, diante da Tailândia?",
+    "resposta": "Vientiane"
+  },
+  {
+    "id": "geografia-fera-097",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual capital da Moldávia se estende às margens do rio Bîc, afluente do Dniestre?",
+    "resposta": "Chisinau"
+  },
+  {
+    "id": "geografia-fera-098",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual manguezal se estende pelo delta do Ganges, do Brahmaputra e do Meghna?",
+    "resposta": "Sundarbans"
+  },
+  {
+    "id": "geografia-fera-099",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual área costeira do norte europeu tem planícies de maré entre Países Baixos, Alemanha e Dinamarca?",
+    "resposta": "Mar de Wadden"
+  },
+  {
+    "id": "geografia-fera-100",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual parque andaluz protege pântanos perto da foz do rio Guadalquivir?",
+    "resposta": "Doñana"
+  },
+  {
+    "id": "geografia-fera-101",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que formação da Irlanda do Norte é conhecida pelas colunas de basalto de seção poligonal?",
+    "resposta": "Calçada dos Gigantes"
+  },
+  {
+    "id": "geografia-fera-102",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual geleira dá nome ao sítio dos Alpes suíços que também inclui a região de Jungfrau?",
+    "resposta": "Aletsch"
+  },
+  {
+    "id": "geografia-fera-103",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que enseada na costa oeste australiana é conhecida pelos estromatólitos de Hamelin Pool?",
+    "resposta": "Baía dos Tubarões"
+  },
+  {
+    "id": "geografia-fera-104",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que montanha submarina de topo achatado deve sua forma à antiga erosão por ondas, antes de afundar?",
+    "resposta": "Guyot"
+  },
+  {
+    "id": "geografia-fera-105",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que trecho inclinado do fundo oceânico faz a transição após a plataforma e antes do sopé continental?",
+    "resposta": "Talude"
+  },
+  {
+    "id": "geografia-fera-106",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a extensa superfície de baixo declive que recobre partes profundas do fundo marinho?",
+    "resposta": "Planície abissal"
+  },
+  {
+    "id": "geografia-fera-107",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual regime de Köppen recebe a sigla Csa e combina um verão quente e seco com chuvas no inverno?",
+    "resposta": "Clima mediterrâneo"
+  },
+  {
+    "id": "geografia-fera-108",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual regime de Köppen tem temperatura média abaixo de 0 °C até no mês mais quente?",
+    "resposta": "Clima glacial"
+  },
+  {
+    "id": "geografia-fera-109",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual faixa africana semiárida de transição separa o Saara das savanas ao sul?",
+    "resposta": "Sahel"
+  },
+  {
+    "id": "geografia-fera-110",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que formação vegetal de montanha se mantém úmida pelo contato frequente das copas com as nuvens?",
+    "resposta": "Floresta nebular"
+  },
+  {
+    "id": "geografia-fera-111",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama o terreno que permanece congelado por pelo menos dois anos seguidos?",
+    "resposta": "Permafrost"
+  },
+  {
+    "id": "geografia-fera-112",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Como se chama a formação costeira em que uma faixa de sedimentos une uma ilha ao continente?",
+    "resposta": "Tômbolo"
+  },
+  {
+    "id": "geografia-fera-113",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Na projeção de Mercator, em que região da Terra a ampliação das áreas fica mais intensa?",
+    "resposta": "Altas latitudes"
+  },
+  {
+    "id": "geografia-fera-114",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual é o nome da linha que separa o dia da noite na superfície do planeta em dado instante?",
+    "resposta": "Terminador"
+  },
+  {
+    "id": "geografia-fera-115",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual é a diferença horária teórica entre dois meridianos separados por quarenta e cinco graus?",
+    "resposta": "3 horas"
+  },
+  {
+    "id": "geografia-fera-116",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Quando uma cidade se espalha em direção a municípios periféricos, qual processo descreve essa expansão?",
+    "resposta": "Suburbanização"
+  },
+  {
+    "id": "geografia-fera-117",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual conceito relaciona a extensão de um território ao número de habitantes por unidade de área?",
+    "resposta": "Densidade demográfica"
+  },
+  {
+    "id": "geografia-fera-118",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual conceito reúne centros metropolitanos integrados por fluxos, como no corredor Tóquio–Osaka?",
+    "resposta": "Megalópole"
+  },
+  {
+    "id": "geografia-fera-119",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que processo se mede pelo aumento da proporção de habitantes que vivem em cidades?",
+    "resposta": "Urbanização"
+  },
+  {
+    "id": "geografia-fera-120",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Em uma pirâmide etária, que grupo é representado pelas barras no topo do gráfico?",
+    "resposta": "Pessoas idosas"
+  },
+  {
+    "id": "geografia-fera-121",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Qual medida calcula a diferença entre o número de pessoas que chegam e o das que deixam uma região?",
+    "resposta": "Saldo migratório"
+  },
+  {
+    "id": "geografia-fera-122",
+    "tema": "geografia",
+    "nivel": "fera",
+    "pergunta": "Que elemento do relevo delimita bacias vizinhas ao separar as direções do escoamento?",
+    "resposta": "Divisor de águas"
+  }
+]

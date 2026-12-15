@@ -1,0 +1,800 @@
+[
+  {
+    "id": "racha-cuca-007",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Tenho uma boca estreita, e o que engulo vai parar num recipiente em vez de na minha barriga. Quem sou?",
+    "resposta": "Funil"
+  },
+  {
+    "id": "racha-cuca-008",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Abro dois bicos quando aperto minha cauda e, ao soltá-la, seguro roupa no alto. Quem sou?",
+    "resposta": "Pregador"
+  },
+  {
+    "id": "racha-cuca-009",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Numa fila de cinco, sou o único com o mesmo número de crianças à frente e atrás. Que lugar ocupo?",
+    "resposta": "Terceiro"
+  },
+  {
+    "id": "racha-cuca-010",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Fico na parede com minhas costas fixas; um empurrão no meu nariz ilumina o corredor. Quem sou?",
+    "resposta": "Interruptor"
+  },
+  {
+    "id": "racha-cuca-011",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Tenho uma barriga furada: guardo o macarrão, mas não a água que veio com ele. Quem sou?",
+    "resposta": "Escorredor"
+  },
+  {
+    "id": "racha-cuca-012",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Na mochila, só consigo juntar duas margens quando carrego uma fileira inteira de dentes. Quem sou?",
+    "resposta": "Zíper"
+  },
+  {
+    "id": "racha-cuca-013",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Carrego nas costas uma casa espiralada e deixo um caminho úmido por onde passo no jardim. Quem sou?",
+    "resposta": "Caracol"
+  },
+  {
+    "id": "racha-cuca-014",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Fico estendido diante da porta e recolho o que o sapato trouxe da rua. Quem sou?",
+    "resposta": "Capacho"
+  },
+  {
+    "id": "racha-cuca-015",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Sou uma subida que, em vez de mudar você de sala, põe os degraus para caminhar. Quem sou?",
+    "resposta": "Escada rolante"
+  },
+  {
+    "id": "racha-cuca-016",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Uma corda aberta vira círculo ao juntar as pontas. Quantas pontas livres ela tem depois disso?",
+    "resposta": "Nenhuma"
+  },
+  {
+    "id": "racha-cuca-017",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Fecho a tampa sobre a chama, e minha boquinha solta um apito quando a água começa a ferver. Quem sou?",
+    "resposta": "Chaleira"
+  },
+  {
+    "id": "racha-cuca-018",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Numa noite escura, meu prato se inclina para achar um sinal, mas nunca serviu comida. Quem sou?",
+    "resposta": "Antena parabólica"
+  },
+  {
+    "id": "racha-cuca-019",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Chego antes da encomenda: basta digitar minha sequência de letras e algarismos para achar o pacote. Quem sou?",
+    "resposta": "Código de rastreio"
+  },
+  {
+    "id": "racha-cuca-020",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Subo e desço em cima do fio enrolado na minha cintura e nunca dou um passo com os pés. Quem sou?",
+    "resposta": "Ioiô"
+  },
+  {
+    "id": "racha-cuca-021",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Tenho sulcos por onde me repartem depois de tirar minha embalagem, e derreto no calor. Quem sou?",
+    "resposta": "Barra de chocolate"
+  },
+  {
+    "id": "racha-cuca-022",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Meu braço vermelho desce na travessia e barra o carro até o trem passar. Quem sou?",
+    "resposta": "Cancela"
+  },
+  {
+    "id": "racha-cuca-023",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Cada uma de quatro gavetas tem um par de meias. Quantas peças elas guardam ao todo?",
+    "resposta": "Oito"
+  },
+  {
+    "id": "racha-cuca-024",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Sou uma ilha que cresce de noite no congelador, quando minha água já está parada num quadradinho. Quem sou?",
+    "resposta": "Cubo de gelo"
+  },
+  {
+    "id": "racha-cuca-025",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Uma mão me veste para carregar a assadeira que acabou de sair do forno. Quem sou?",
+    "resposta": "Luva térmica"
+  },
+  {
+    "id": "racha-cuca-026",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Tenho cauda colorida e subo no vento, embora meu corpo esteja preso ao fio que você segura. Quem sou?",
+    "resposta": "Pipa"
+  },
+  {
+    "id": "racha-cuca-027",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Sou uma porteira de três braços que gira para contar uma pessoa por vez na entrada do metrô. Quem sou?",
+    "resposta": "Catraca"
+  },
+  {
+    "id": "racha-cuca-028",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Sou a casinha que a ave não constrói: penduram-me com sementes para visitas de penas. Quem sou?",
+    "resposta": "Comedouro de pássaros"
+  },
+  {
+    "id": "racha-cuca-029",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Grudo no vidro quando espremem o ar de dentro de mim, mas nenhum adesivo encosta na janela. Quem sou?",
+    "resposta": "Ventosa"
+  },
+  {
+    "id": "racha-cuca-030",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Empilho dois copos iguais, um sobre o outro, sem encaixar. Em qual deles o fundo fica mais longe da mesa?",
+    "resposta": "No de cima"
+  },
+  {
+    "id": "racha-cuca-031",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Mexo meu único braço para os lados do vidro, mas não estou acenando. Quem sou?",
+    "resposta": "Limpador de para-brisa"
+  },
+  {
+    "id": "racha-cuca-032",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Meus ombros carregam uma camisa molhada pelo pescoço, mas a barra nunca encosta em mim. Quem sou?",
+    "resposta": "Cabide"
+  },
+  {
+    "id": "racha-cuca-033",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Minhas duas paredes seguram lanche sem apertá-lo, e me fecham pela boca para eu ir à escola. Quem sou?",
+    "resposta": "Lancheira"
+  },
+  {
+    "id": "racha-cuca-034",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Passo o dia no rosto e trago duas janelas para que as imagens embaçadas voltem a ficar nítidas. Quem sou?",
+    "resposta": "Óculos de grau"
+  },
+  {
+    "id": "racha-cuca-035",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Depois do almoço, sou a caixa que engole prato, garfo e copo sujos, mas devolve tudo sem cozinhar. Quem sou?",
+    "resposta": "Lava-louças"
+  },
+  {
+    "id": "racha-cuca-036",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Deixo o caldo correr para a tigela e retenho as sementes na minha malha. Quem sou?",
+    "resposta": "Peneira"
+  },
+  {
+    "id": "racha-cuca-037",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Num dado comum, faces opostas somam sete. Qual fica embaixo quando o topo mostra o 5?",
+    "resposta": "2"
+  },
+  {
+    "id": "racha-cuca-038",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Faço uma roupa cheia de bolinhas de ar para o que é frágil viajar numa caixa. Quem sou?",
+    "resposta": "Plástico-bolha"
+  },
+  {
+    "id": "racha-cuca-039",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Só saio para passear quando arrastam meu nariz pelo tapete; o que encontro vai para dentro de mim. Quem sou?",
+    "resposta": "Aspirador de pó"
+  },
+  {
+    "id": "racha-cuca-040",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Numa panela há vários grãos mudos. Quando o óleo esquenta, eu estalo, cresço e fico branca. Quem sou?",
+    "resposta": "Pipoca"
+  },
+  {
+    "id": "racha-cuca-041",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "No museu, sou uma caixinha com vidro que deixa passar os olhos, mas não os dedos dos visitantes. Quem sou?",
+    "resposta": "Vitrine"
+  },
+  {
+    "id": "racha-cuca-042",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Encolho enrolada, cresço esticada e mostro quantos centímetros de pano a costureira precisa. Quem sou?",
+    "resposta": "Fita métrica"
+  },
+  {
+    "id": "racha-cuca-043",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Levo a cera derretida até a chama de uma vela, mas pareço apenas um fio. Quem sou?",
+    "resposta": "Pavio"
+  },
+  {
+    "id": "racha-cuca-044",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Três crianças vestiram um par de luvas cada. Quantas mãos ficaram cobertas?",
+    "resposta": "Seis"
+  },
+  {
+    "id": "racha-cuca-045",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Guardo sementes num salão com gomos, e só mostro minha barriga colorida depois de cortado. Quem sou?",
+    "resposta": "Pimentão"
+  },
+  {
+    "id": "racha-cuca-046",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Toda vez que a linha forma um casaco, o que sobra de mim volta para o cesto um pouco menor. Quem sou?",
+    "resposta": "Novelo"
+  },
+  {
+    "id": "racha-cuca-047",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Viajo presa à mala, dizendo o nome de quem é o dono sem precisar abri-la. Quem sou?",
+    "resposta": "Etiqueta de bagagem"
+  },
+  {
+    "id": "racha-cuca-048",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "A maçaneta fica numa ponta e eu seguro a oposta: sem mim, a porta sai inteira da parede. Quem sou?",
+    "resposta": "Dobradiça"
+  },
+  {
+    "id": "racha-cuca-049",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Fico no canteiro com braços abertos e roupa velha, embora nunca tenha aprendido a andar. Quem sou?",
+    "resposta": "Espantalho"
+  },
+  {
+    "id": "racha-cuca-050",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Entro na abertura certa da fechadura, e uma volta minha basta para liberar a saída. Quem sou?",
+    "resposta": "Chave"
+  },
+  {
+    "id": "racha-cuca-051",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Meu bico chato procura comida na água, e meu grasnado parece dois quás seguidos. Quem sou?",
+    "resposta": "Pato"
+  },
+  {
+    "id": "racha-cuca-052",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Entro girando na rolha e a puxo para fora sem virar a garrafa de ponta-cabeça. Quem sou?",
+    "resposta": "Saca-rolhas"
+  },
+  {
+    "id": "racha-cuca-053",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Fico no criado-mudo e uso um chapéu que suaviza a luz da minha lâmpada. Quem sou?",
+    "resposta": "Abajur"
+  },
+  {
+    "id": "racha-cuca-054",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Sou uma tábua de metal cheia de furinhos; empurram queijo contra mim e ele sai em tiras. Quem sou?",
+    "resposta": "Ralador"
+  },
+  {
+    "id": "racha-cuca-055",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Fico esticado acima da calçada para proteger a vitrine e quem passa do sol forte. Quem sou?",
+    "resposta": "Toldo"
+  },
+  {
+    "id": "racha-cuca-056",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Meu nariz recebe a água e devolve gotinhas em fila sobre dezenas de vasos, sem precisar de nuvem. Quem sou?",
+    "resposta": "Regador"
+  },
+  {
+    "id": "racha-cuca-057",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Do alto da mesa, giro sem passear e faço um redemoinho que não molha ninguém. Quem sou?",
+    "resposta": "Ventilador"
+  },
+  {
+    "id": "racha-cuca-058",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Troque a primeira letra de LAGO por P e ache o que já foi quitado. Que palavra resulta?",
+    "resposta": "Pago"
+  },
+  {
+    "id": "racha-cuca-059",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Sou um conjunto de pequenas celas de seis lados em que as abelhas depositam mel. Quem sou?",
+    "resposta": "Favo"
+  },
+  {
+    "id": "racha-cuca-060",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "No conserto, abraço uma emenda com minhas muitas voltas e deixo os fios sem pontas à mostra. Quem sou?",
+    "resposta": "Fita isolante"
+  },
+  {
+    "id": "racha-cuca-061",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Parece que estou com a casa inteira amarrada quando abraço um presente com duas orelhas. Quem sou?",
+    "resposta": "Laço"
+  },
+  {
+    "id": "racha-cuca-062",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Empresto degraus pra alcançar a prateleira e fico achatada para guardar quando juntam minhas pernas. Quem sou?",
+    "resposta": "Escada dobrável"
+  },
+  {
+    "id": "racha-cuca-063",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Minhas peças guardam pedaços da figura, e só mostro o desenho inteiro quando combinam bordas. Quem sou?",
+    "resposta": "Quebra-cabeça"
+  },
+  {
+    "id": "racha-cuca-064",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Unem duas folhas comigo, mas não deixo pontinhos no papel: meus braços de metal só abraçam. Quem sou?",
+    "resposta": "Clipe"
+  },
+  {
+    "id": "racha-cuca-065",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Uma porta só abre com três algarismos iguais. Qual é o menor código possível sem zero no início?",
+    "resposta": "111"
+  },
+  {
+    "id": "racha-cuca-066",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Minhas costelas sustentam uma casa de pano que os viajantes erguem antes de dormir ao ar livre. Quem sou?",
+    "resposta": "Barraca"
+  },
+  {
+    "id": "racha-cuca-067",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Meu estojo tem pastilhas que não molham o pincel até ganharem um pingo de água. Que material guardo?",
+    "resposta": "Aquarela"
+  },
+  {
+    "id": "racha-cuca-068",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Sou uma bolsinha verde em que vários grãos arredondados de ervilha crescem enfileirados. Quem sou?",
+    "resposta": "Vagem"
+  },
+  {
+    "id": "racha-cuca-069",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Corro sem roda na beira da areia; meu corpo de lado chega antes que minha cabeça. Quem sou?",
+    "resposta": "Caranguejo"
+  },
+  {
+    "id": "racha-cuca-070",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Ao girarem meu tubo, arranjo pedacinhos coloridos em novos mosaicos sem que ninguém os toque. Quem sou?",
+    "resposta": "Caleidoscópio"
+  },
+  {
+    "id": "racha-cuca-071",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "No teatro, sou o pano que faz o palco sumir de uma só vez sem ninguém desligar a luz. Quem sou?",
+    "resposta": "Cortina"
+  },
+  {
+    "id": "racha-cuca-072",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Numa competição de juntar pares, nove cartões idênticos formam quantas duplas completas?",
+    "resposta": "Quatro"
+  },
+  {
+    "id": "racha-cuca-073",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Sou o pequeno cofre do prédio que só se abre para tirar cartas entregues a um morador. Quem sou?",
+    "resposta": "Caixa postal"
+  },
+  {
+    "id": "racha-cuca-074",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Começo no canto do envelope; quando chego ao destino, já ganhei um desenho por cima de mim. Quem sou?",
+    "resposta": "Selo postal"
+  },
+  {
+    "id": "racha-cuca-075",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Fico na ponta da prateleira, com a base pesada, para que os volumes de papel não caiam de lado?",
+    "resposta": "Aparador de livros"
+  },
+  {
+    "id": "racha-cuca-076",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Quando tiro minha roupa cor de terra, o que sobra vai para a frigideira em camadas que fazem chorar. Quem sou?",
+    "resposta": "Cebola"
+  },
+  {
+    "id": "racha-cuca-077",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Meu dono só precisa encostar o polegar para a seta na tela correr, mas eu fico preso ao controle. Quem sou?",
+    "resposta": "Botão direcional"
+  },
+  {
+    "id": "racha-cuca-078",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Sou uma pele transparente que descola da tela quando já está cheia de marcas e arranhões. Quem sou?",
+    "resposta": "Película protetora"
+  },
+  {
+    "id": "racha-cuca-079",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Troco o T de TRAMA por D. Que palavra que também dá nome a um gênero de teatro resulta?",
+    "resposta": "Drama"
+  },
+  {
+    "id": "racha-cuca-080",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Entro entre a mesa e o fundo fervente do recipiente tirado do fogão. Quem sou?",
+    "resposta": "Descanso de panela"
+  },
+  {
+    "id": "racha-cuca-081",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Na gaveta, minhas duas pernas de tecido se encontram na cintura e não têm pés. Quem sou?",
+    "resposta": "Calça"
+  },
+  {
+    "id": "racha-cuca-082",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Carrego cinco pontas desenhadas pelo meu próprio corpo, mas vivo no fundo e não brilho no céu. Quem sou?",
+    "resposta": "Estrela-do-mar"
+  },
+  {
+    "id": "racha-cuca-083",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Na massa de pão, faço bolhas antes de ela assar e aumentar de tamanho. Quem sou?",
+    "resposta": "Fermento"
+  },
+  {
+    "id": "racha-cuca-084",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Minhas linhas mal aparecem na varanda até o orvalho desenhar gotinhas entre seus nós. Quem sou?",
+    "resposta": "Teia de aranha"
+  },
+  {
+    "id": "racha-cuca-085",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "No estojo, minha barriga diminui toda vez que faço desaparecer um erro. Quem sou?",
+    "resposta": "Borracha"
+  },
+  {
+    "id": "racha-cuca-086",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Bia tem quatro vasos alinhados. Regou todos menos o primeiro e o último. Quantos ficaram secos?",
+    "resposta": "Dois"
+  },
+  {
+    "id": "racha-cuca-087",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Meus dentes travam cada vez mais conforme me apertam ao redor dos fios; para soltar, me cortam. Quem sou?",
+    "resposta": "Abraçadeira plástica"
+  },
+  {
+    "id": "racha-cuca-088",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Sou o buraco na parede que recebe os pinos do abajur e não deixa nenhum deles do lado de fora. Quem sou?",
+    "resposta": "Tomada"
+  },
+  {
+    "id": "racha-cuca-089",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Aperte meu botão e minhas varetas seguram um teto de pano bem no alto de uma haste. Quem sou?",
+    "resposta": "Guarda-chuva"
+  },
+  {
+    "id": "racha-cuca-090",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Tenho casas no braço, seis cordas e um cabo que leva meu som ao amplificador. Quem sou?",
+    "resposta": "Guitarra elétrica"
+  },
+  {
+    "id": "racha-cuca-091",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Tenho um time inteiro em miniatura e só me movo empurrado de lado nos trilhos que cruzam a mesa. Quem sou?",
+    "resposta": "Boneco de pebolim"
+  },
+  {
+    "id": "racha-cuca-092",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Pedi um endereço ao livro, e ele me deu um assunto seguido de um número de página. Onde li isso?",
+    "resposta": "Índice"
+  },
+  {
+    "id": "racha-cuca-093",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Alterno copos em pé e invertidos, começando com um em pé. Como fica o sexto?",
+    "resposta": "De cabeça para baixo"
+  },
+  {
+    "id": "racha-cuca-094",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Visto só o travesseiro e tenho uma abertura na lateral: me tiram dele antes de lavar. Quem sou?",
+    "resposta": "Fronha"
+  },
+  {
+    "id": "racha-cuca-095",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Um líquido quente atravessa meus furinhos, mas as folhas que dão sabor à bebida ficam comigo. Quem sou?",
+    "resposta": "Infusor de chá"
+  },
+  {
+    "id": "racha-cuca-096",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Ao me torcer, faço aparecer letras no papel sem escrever nenhuma delas à mão. Quem sou?",
+    "resposta": "Carimbo"
+  },
+  {
+    "id": "racha-cuca-097",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Abraço a beirada do telhado e levo a água para o cano, sem deixar gotejar direto no chão. Quem sou?",
+    "resposta": "Calha"
+  },
+  {
+    "id": "racha-cuca-098",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Lanço do fundo da sala de cinema a claridade que forma todos os quadros na tela. Quem sou?",
+    "resposta": "Projetor"
+  },
+  {
+    "id": "racha-cuca-099",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Nado no lago antes de virar sapo: minhas patas começam a crescer quando ainda tenho cauda. Quem sou?",
+    "resposta": "Girino"
+  },
+  {
+    "id": "racha-cuca-100",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Ao amanhecer, o sol vem do leste. Para que ponto cardeal cai a projeção da casa no chão?",
+    "resposta": "Oeste"
+  },
+  {
+    "id": "racha-cuca-101",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Tenho um degrau que nunca muda de lugar, mas toda vez que alguém me pisa, faço a lixeira abrir. Quem sou?",
+    "resposta": "Pedal"
+  },
+  {
+    "id": "racha-cuca-102",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Na estante, troco a foto da família por outra sozinho, sem que ninguém tire a moldura do lugar. Quem sou?",
+    "resposta": "Porta-retrato digital"
+  },
+  {
+    "id": "racha-cuca-103",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Meu cabelo no topo parece linha de costura, enquanto meus dentes amarelos crescem em fileiras. Quem sou?",
+    "resposta": "Espiga de milho"
+  },
+  {
+    "id": "racha-cuca-104",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Visto dois dedos como anéis e divido uma folha em duas sem partir o lápis do desenho. Quem sou?",
+    "resposta": "Tesoura"
+  },
+  {
+    "id": "racha-cuca-105",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Sem prateleiras, guardo coisas aos andares; quem me abre vai puxando um andar de cada vez. Quem sou?",
+    "resposta": "Gaveteiro"
+  },
+  {
+    "id": "racha-cuca-106",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Tenho dobras como sanfona e, quando me apertam, sopro ar nas brasas sem precisar de boca. Quem sou?",
+    "resposta": "Fole"
+  },
+  {
+    "id": "racha-cuca-107",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Diante do espelho, levanto a mão direita. Qual das mãos da pessoa refletida parece levantar?",
+    "resposta": "Esquerda"
+  },
+  {
+    "id": "racha-cuca-108",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Levo uma porção de sopa até o prato, e meu cabo comprido mantém a mão longe da panela. Quem sou?",
+    "resposta": "Concha de cozinha"
+  },
+  {
+    "id": "racha-cuca-109",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Sou uma ponte curta por onde a água atravessa sob a estrada, sem tomar nem uma gota de sol. Quem sou?",
+    "resposta": "Bueiro"
+  },
+  {
+    "id": "racha-cuca-110",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Sou uma bolinha colorida com um furo no meio para o fio passar antes que eu vire colar. Quem sou?",
+    "resposta": "Miçanga"
+  },
+  {
+    "id": "racha-cuca-111",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Saio do rolo em folha prateada e viro embrulho para uma batata que vai ao forno. Quem sou?",
+    "resposta": "Papel-alumínio"
+  },
+  {
+    "id": "racha-cuca-112",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Nasço de uma folha dobrada: só voo pela sala quando me lançam pelo meu corpo estreito. Quem sou?",
+    "resposta": "Aviãozinho de papel"
+  },
+  {
+    "id": "racha-cuca-113",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Num tipo de letra, sou o pequeno remate na ponta do traço, que enfeita sem mudar o som. Quem sou?",
+    "resposta": "Serifa"
+  },
+  {
+    "id": "racha-cuca-114",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Dos três copos, só o do meio está cheio. Qual deixo em pé para virar o maior número sem derramar?",
+    "resposta": "O central"
+  },
+  {
+    "id": "racha-cuca-115",
+    "nivel": "racha-cuca",
+    "numero": 1,
+    "pergunta": "Tenho corpo de papelão e uma tampa para servir no copo a bebida branca do café da manhã. Quem sou?",
+    "resposta": "Caixa de leite"
+  },
+  {
+    "id": "racha-cuca-116",
+    "nivel": "racha-cuca",
+    "numero": 2,
+    "pergunta": "Não sou a pessoa no túnel, mas devolvo o fim de cada frase que ela grita. Quem sou?",
+    "resposta": "Eco"
+  },
+  {
+    "id": "racha-cuca-117",
+    "nivel": "racha-cuca",
+    "numero": 3,
+    "pergunta": "Escureço sem tinta quando a frigideira me aquece; por dentro continuo sendo a mesma fatia de pão. Quem sou?",
+    "resposta": "Torrada"
+  },
+  {
+    "id": "racha-cuca-118",
+    "nivel": "racha-cuca",
+    "numero": 4,
+    "pergunta": "Que abertura na ponta oposta à do metal que costura recebe a linha antes do primeiro ponto?",
+    "resposta": "Olho da agulha"
+  },
+  {
+    "id": "racha-cuca-119",
+    "nivel": "racha-cuca",
+    "numero": 5,
+    "pergunta": "Pareço só um palito parado no galho, até alguém notar que o palito tem pernas. Quem sou?",
+    "resposta": "Bicho-pau"
+  },
+  {
+    "id": "racha-cuca-120",
+    "nivel": "racha-cuca",
+    "numero": 6,
+    "pergunta": "Nino foi o quarto. Se desclassificarem os três que chegaram antes dele, que colocação ele ocupa?",
+    "resposta": "Primeiro"
+  }
+]
